@@ -1,12 +1,12 @@
 # Informe: mercados BTC 5 min de Polymarket
 
-Generado: 2026-11-22 13:21 UTC. Simulación con datos históricos públicos; no es asesoramiento financiero.
+Generado: 2026-11-29 14:14 UTC. Simulación con datos históricos públicos; no es asesoramiento financiero.
 
 ## Datos
-- Mercados resueltos: 12090 (2026-09-30 18:15 → 2026-11-22 13:10 UTC)
-- Con precio de Polymarket y de BTC al inicio: 11700
-- Exploración: 8463 mercados hasta 2026-11-09 22:55; prueba: 3627 mercados posteriores
-- Frecuencia histórica de 'Up': 49.1%
+- Mercados resueltos: 14116 (2026-09-30 18:15 → 2026-11-29 14:00 UTC)
+- Con precio de Polymarket y de BTC al inicio: 13619
+- Exploración: 9881 mercados hasta 2026-11-14 21:05; prueba: 4235 mercados posteriores
+- Frecuencia histórica de 'Up': 49.2%
 
 ## Supuestos de coste
 - Comisión taker: 0.07 × p × (1 − p) por acción (≈ 1.75 céntimos a p = 0,50).
@@ -23,14 +23,14 @@ Acierto con IC 95%; 'Necesario' = acierto mínimo para cubrir precio, comisión 
 
 | Estrategia | n | Acierto | Necesario | P&L medio (¢) | Total |
 |---|---|---|---|---|---|
-| siempre_up | 3461 | 47.2% (45.5%–48.8%) | 51.8% | -4.63 (-6.24 a -3.02) | -160.2 |
-| momentum_prev5 | 3458 | 52.1% (50.4%–53.7%) | 54.2% | -2.12 (-3.73 a -0.51) | -73.2 |
-| reversion_prev5 | 3458 | 47.9% (46.3%–49.6%) | 51.1% | -3.17 (-4.78 a -1.56) | -109.7 |
-| continuacion_m1 | 3367 | 67.6% (66.0%–69.2%) | 69.0% | -1.41 (-2.87 a +0.04) | -47.6 |
-| continuacion_m2 | 3285 | 74.2% (72.7%–75.7%) | 76.0% | -1.81 (-3.15 a -0.46) | -59.3 |
-| continuacion_m3 | 2642 | 76.7% (75.1%–78.3%) | 78.5% | -1.79 (-3.18 a -0.41) | -47.4 |
-| favorito_m2 | 3284 | 77.7% (76.3%–79.1%) | 79.0% | -1.27 (-2.62 a +0.07) | -41.7 |
-| desfavorito_m2 | 3284 | 22.3% (20.9%–23.7%) | 25.2% | -2.95 (-4.29 a -1.60) | -96.8 |
+| siempre_up | 4021 | 48.7% (47.2%–50.3%) | 51.5% | -2.81 (-4.30 a -1.31) | -112.9 |
+| momentum_prev5 | 4018 | 51.1% (49.6%–52.7%) | 54.3% | -3.11 (-4.61 a -1.61) | -125.0 |
+| reversion_prev5 | 4018 | 48.9% (47.3%–50.4%) | 51.0% | -2.17 (-3.67 a -0.67) | -87.1 |
+| continuacion_m1 | 3927 | 68.0% (66.5%–69.4%) | 69.3% | -1.32 (-2.68 a +0.04) | -51.8 |
+| continuacion_m2 | 3786 | 73.4% (72.0%–74.8%) | 75.1% | -1.70 (-2.97 a -0.43) | -64.3 |
+| continuacion_m3 | 3067 | 75.9% (74.3%–77.4%) | 77.4% | -1.53 (-2.83 a -0.22) | -46.8 |
+| favorito_m2 | 3783 | 76.8% (75.4%–78.1%) | 78.5% | -1.68 (-2.95 a -0.41) | -63.5 |
+| desfavorito_m2 | 3783 | 23.2% (21.9%–24.6%) | 25.8% | -2.57 (-3.84 a -1.31) | -97.4 |
 
 ## Resultados — Exploración
 
@@ -38,14 +38,14 @@ Acierto con IC 95%; 'Necesario' = acierto mínimo para cubrir precio, comisión 
 
 | Estrategia | n | Acierto | Necesario | P&L medio (¢) | Total |
 |---|---|---|---|---|---|
-| siempre_up | 8241 | 49.8% (48.7%–50.8%) | 52.5% | -2.73 (-3.77 a -1.68) | -224.6 |
-| momentum_prev5 | 8225 | 51.6% (50.6%–52.7%) | 55.2% | -3.57 (-4.61 a -2.53) | -293.8 |
-| reversion_prev5 | 8225 | 48.4% (47.3%–49.4%) | 50.1% | -1.71 (-2.75 a -0.67) | -140.5 |
-| continuacion_m1 | 7874 | 66.6% (65.6%–67.6%) | 67.9% | -1.28 (-2.26 a -0.31) | -101.0 |
-| continuacion_m2 | 7830 | 72.3% (71.3%–73.3%) | 74.0% | -1.74 (-2.63 a -0.85) | -136.0 |
-| continuacion_m3 | 6584 | 75.5% (74.4%–76.5%) | 77.0% | -1.48 (-2.36 a -0.61) | -97.7 |
-| favorito_m2 | 7906 | 76.0% (75.1%–76.9%) | 78.1% | -2.06 (-2.95 a -1.18) | -163.1 |
-| desfavorito_m2 | 7907 | 24.0% (23.1%–24.9%) | 26.2% | -2.23 (-3.11 a -1.34) | -176.2 |
+| siempre_up | 9600 | 49.2% (48.2%–50.2%) | 52.4% | -3.22 (-4.18 a -2.26) | -309.1 |
+| momentum_prev5 | 9584 | 51.8% (50.8%–52.8%) | 55.1% | -3.23 (-4.19 a -2.26) | -309.1 |
+| reversion_prev5 | 9584 | 48.2% (47.2%–49.2%) | 50.2% | -2.06 (-3.02 a -1.09) | -197.3 |
+| continuacion_m1 | 9183 | 66.7% (65.7%–67.7%) | 68.0% | -1.25 (-2.15 a -0.35) | -114.6 |
+| continuacion_m2 | 9127 | 72.6% (71.6%–73.5%) | 74.4% | -1.84 (-2.66 a -1.02) | -167.9 |
+| continuacion_m3 | 7634 | 75.9% (75.0%–76.9%) | 77.3% | -1.36 (-2.17 a -0.55) | -103.9 |
+| favorito_m2 | 9203 | 76.4% (75.5%–77.3%) | 78.2% | -1.83 (-2.64 a -1.01) | -168.2 |
+| desfavorito_m2 | 9204 | 23.6% (22.7%–24.5%) | 26.0% | -2.45 (-3.27 a -1.63) | -225.6 |
 
 ## Veredicto
 Ninguna regla supera el criterio. Con estos costes, no hay ventaja demostrable.
@@ -55,16 +55,16 @@ Si la frecuencia real de 'Up' coincide con el precio, el mercado está bien cali
 
 | Tramo de precio Up | n | Precio medio | Frecuencia real Up |
 |---|---|---|---|
-| [0.0, 0.1) | 1404 | 5.3% | 5.6% |
-| [0.1, 0.2) | 1381 | 14.9% | 14.9% |
-| [0.2, 0.3) | 1171 | 24.8% | 21.6% |
-| [0.3, 0.4) | 1041 | 34.9% | 34.4% |
-| [0.4, 0.5) | 940 | 44.9% | 45.2% |
-| [0.5, 0.6) | 955 | 54.9% | 53.3% |
-| [0.6, 0.7) | 1007 | 64.9% | 62.8% |
-| [0.7, 0.8) | 1104 | 75.1% | 76.1% |
-| [0.8, 0.9) | 1245 | 85.0% | 86.9% |
-| [0.9, 1.0) | 1406 | 94.8% | 95.2% |
+| [0.0, 0.1) | 1664 | 5.2% | 5.3% |
+| [0.1, 0.2) | 1581 | 14.8% | 15.1% |
+| [0.2, 0.3) | 1344 | 24.8% | 22.1% |
+| [0.3, 0.4) | 1197 | 34.8% | 34.3% |
+| [0.4, 0.5) | 1107 | 44.9% | 44.8% |
+| [0.5, 0.6) | 1121 | 54.9% | 53.9% |
+| [0.6, 0.7) | 1181 | 65.0% | 63.3% |
+| [0.7, 0.8) | 1282 | 75.1% | 75.9% |
+| [0.8, 0.9) | 1455 | 85.1% | 87.1% |
+| [0.9, 1.0) | 1629 | 94.9% | 95.3% |
 
 ## Estrategias
 - `siempre_up` (entrada minuto 0): Control: comprar siempre Up al inicio
