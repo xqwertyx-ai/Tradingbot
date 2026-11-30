@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-11-30T08:51:53+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Apertura de Europa: Asia rebota con fuerza (Nikkei +2,3%, Kospi cerca de +6% tras la inyección de capital en Corea) y el Ibex sube tras la victoria electoral del PP y Vox. De fondo siguen la subida de la Fed en diciembre casi descontada, el dólar cerca de máximos de 20 meses y los flujos negativos en cripto. Es solo observación, sin hipótesis nuevas.",
+  "titulares": [
+   "US growth and inflation reignite rate-hike expectations: What it means for stocks, the Dollar and Gold",
+   "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+   "El IBEX-35 se dispara más de un 1% en la apertura tras la victoria electoral del PP y Vox"
+  ],
+  "coste_usd": 0.0445
+ }
+]
