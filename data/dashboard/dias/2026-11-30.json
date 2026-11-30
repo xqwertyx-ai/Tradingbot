@@ -12,5 +12,20 @@
    "El IBEX-35 se dispara más de un 1% en la apertura tras la victoria electoral del PP y Vox"
   ],
   "coste_usd": 0.0445
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-11-30T21:54:16+00:00",
+  "hora_madrid": "22:54",
+  "clima": "mixto",
+  "resumen": "Cierre de EE. UU. con rebote tecnológico (NDX +1,3%, SMH +2,1%) tras el peor noviembre desde 2008, pese a que la subida de la Fed del 9-dic está descontada al 100% y el PCE está en máximos de 3 años. Lo más llamativo desde la apertura de Europa es el Brent (-7,7%, -2,6σ) sin titular que lo explique, el dólar en máximos con EUR/USD en mínimos de 52 semanas y Bitcoin en mínimos con su peor mes desde 2022.",
+  "titulares": [
+   "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders",
+   "Fed’s Preferred Inflation Gauge Accelerates to 3-Year High",
+   "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere"
+  ],
+  "coste_usd": 0.0787,
+  "resumen_dia": "Asia abrió con fuerza (Nikkei +2,1%, Hang Seng +2,1%, Shanghái +3,7% con movimiento anómalo, Kospi disparado tras la inyección de capital). Europa cerró plana (Ibex +0,0%, Euro Stoxx +0,0%, DAX -0,3%): el Ibex ya había recogido la victoria del PP y Vox y cierra noviembre en +4%. En EE. UU. hubo rebote de riesgo liderado por semiconductores y tecnología (S&P +0,6%, NDX +1,3%, SMH +2,1%), con el dólar al alza (DXY +0,4%) y la Fed dando por segura una subida en diciembre. El Brent se hundió un 7,7% sin causa clara en los titulares. Las criptomonedas siguieron débiles (BTC -1,9% y mínimos de 52 semanas, peor mes desde 2022), con las mineras de bitcoin y valores de IA subiendo en sentido contrario."
  }
 ]
