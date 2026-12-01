@@ -17,13 +17,13 @@ Precios...
   precios: 400/504
   precios: 500/504
   precios: 504/504
-  última sesión: 2026-11-30
-Anuncios desde 2026-10-12 en los datos: 934 (con fecha pasada: 450)
-Eventos con reacción reciente: 446; señales de compra: 37
+  última sesión: 2026-12-01
+Anuncios desde 2026-10-12 en los datos: 934 (con fecha pasada: 453)
+Eventos con reacción reciente: 447; señales de compra: 37
 ticker    anuncio           hora   reaccion    entrada       ra    ra_hi  sig_ra
   IDXX 2026-11-02 antes_apertura 2026-11-02 2026-11-03 0.223273 0.084453       1
    GEN 2026-10-28    tras_cierre 2026-10-29 2026-10-30 0.161931 0.084510       1
-   VRT 2026-10-28 antes_apertura 2026-10-28 2026-10-29 0.161402 0.084365       1
+   VRT 2026-10-28 antes_apertura 2026-10-28 2026-10-29 0.161402 0.084366       1
   CVNA 2026-10-28    tras_cierre 2026-10-29 2026-10-30 0.160636 0.084510       1
   REGN 2026-10-30 antes_apertura 2026-10-30 2026-11-02 0.151002 0.084251       1
   NCLH 2026-10-29 antes_apertura 2026-10-29 2026-10-30 0.138315 0.084510       1
