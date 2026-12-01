@@ -12,5 +12,20 @@
    "El Ibex 35 arranca al alza un 0,5% y roza los 19.500 puntos con el petróleo disparado"
   ],
   "coste_usd": 0.0417
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-01T21:54:01+00:00",
+  "hora_madrid": "22:54",
+  "clima": "mixto",
+  "resumen": "En el cierre de EE. UU. dominó el rebote tecnológico (SMH +4%, NDX +1,7%, NVDA +2,7%), pese a que el 10 años superó el 5% con apuestas crecientes de subida de la Fed. Desde la revisión anterior, la inflación flash de la eurozona salió más suave de lo esperado, pero el euro cayó a mínimos de 52 semanas y el dólar subió. El Brent cerró con una fuerte caída (-3,8%) tras una mañana en la que los titulares lo daban al alza.",
+  "titulares": [
+   "US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount",
+   "Apollo’s Slok Says Fed Risks ‘Big Mistake’ With a December Hike",
+   "Eurozone Inflation Cools Quicker Than Expected"
+  ],
+  "coste_usd": 0.086,
+  "resumen_dia": "Asia cerró con fuerza el día 30 (Nikkei +2,3%, Shanghái +1,9%) y los titulares apuntan a un respaldo en Corea con una ampliación de capital para estabilizar los mercados y a exportaciones de chips muy altas. Europa abrió y cerró en positivo (Ibex +0,4%, Euro Stoxx +0,7%, DAX +0,7%) con la inflación de la eurozona por debajo de lo previsto, aunque un alza del BCE en diciembre sigue siendo probable. En EE. UU. subieron las bolsas (S&P +0,8%, NDX +1,7%), con los semiconductores al frente, mientras el 10 años superaba el 5% (+13 pb), el dólar tocaba máximos de 52 semanas y EUR/USD mínimos de 52 semanas. El Brent cayó un 3,8%, el oro un 1% y el cripto se movió poco (BTC +1,3%) tras un noviembre con salidas récord de los ETF de bitcoin. El trasfondo sigue siendo una subida de la Fed casi descontada para el 9-dic, con riesgo de sorpresa en ambas direcciones."
  }
 ]
