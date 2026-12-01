@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-01T08:52:19+00:00",
+  "hora_madrid": "09:52",
+  "clima": "mixto",
+  "resumen": "Apertura europea con tono algo positivo: el Ibex sube (titulares: +0,5-0,84%; tabla: +0,4%) y Asia muestra fuerza en chips (exportaciones surcoreanas de chips +265%). El trasfondo no cambia: Fed al 100% de subida el 9-dic, dólar en máximos de 52 semanas, noviembre muy flojo para cripto y a la espera del IPC flash de la eurozona. Solo observación, sin hipótesis.",
+  "titulares": [
+   "South Korea exports more than double in November as chip shipments surge 265%",
+   "Odds Fed will hike benchmark rate on Dec. 9 are 100%: Futures traders",
+   "El Ibex 35 arranca al alza un 0,5% y roza los 19.500 puntos con el petróleo disparado"
+  ],
+  "coste_usd": 0.0417
+ }
+]
