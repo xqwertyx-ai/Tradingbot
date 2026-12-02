@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-02T08:51:36+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "En la apertura de Europa domina la reacción a la muerte de Warren Buffett (sin impacto fundamental claro), los buenos resultados de Inditex y un tono hawkish de la Fed con el dólar firme, tras un rally de tres días en los futuros del S&P. Europa abre con movimientos contenidos y sin cambios grandes frente a la revisión anterior.",
+  "titulares": [
+   "Inditex se anota casi un 2% en bolsa tras batir récords de beneficios y ventas",
+   "ES: S&P 500 Futures Slip After Three-Day Rally as Fed Rate Hike Fears Resurface",
+   "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook"
+  ],
+  "coste_usd": 0.0329
+ }
+]

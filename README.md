@@ -2,80 +2,74 @@
 
 # 📊 Radar de mercados
 
-**martes 1 dic 2026 · revisión de cierre EE. UU. · 22:54 (Madrid)**
+**miércoles 2 dic 2026 · revisión de apertura Europa · 09:51 (Madrid)**
 
 <sub>Proyecto de I+D · simulación (paper trading) · no es asesoramiento financiero</sub>
 
 </div>
 
 > **Clima:** 🟡 mixto  
-> En el cierre de EE. UU. dominó el rebote tecnológico (SMH +4%, NDX +1,7%, NVDA +2,7%), pese a que el 10 años superó el 5% con apuestas crecientes de subida de la Fed. Desde la revisión anterior, la inflación flash de la eurozona salió más suave de lo esperado, pero el euro cayó a mínimos de 52 semanas y el dólar subió. El Brent cerró con una fuerte caída (-3,8%) tras una mañana en la que los titulares lo daban al alza.  
-> **Decisión:** no operar hoy — Las hipótesis nuevas tienen EV neto ≈ 0 y confianza por debajo de 55%, sin ventaja clara frente al descuento del mercado.
+> En la apertura de Europa domina la reacción a la muerte de Warren Buffett (sin impacto fundamental claro), los buenos resultados de Inditex y un tono hawkish de la Fed con el dólar firme, tras un rally de tres días en los futuros del S&P. Europa abre con movimientos contenidos y sin cambios grandes frente a la revisión anterior.  
+> **Decisión:** no operar hoy — Revisión de apertura de Europa: solo observación; las decisiones se toman con los cierres de EE. UU.
 
 | Activo | Último | Día | 1 mes | Tendencia |
 |---|--:|--:|--:|---|
 | **S&P 500** | 7.404 | 🔵▲ +0.8% | 🔴▼ -2.3% | ➡️ lateral |
 | **Nasdaq 100** | 27.524 | 🔵▲ +1.7% | 🔴▼ -3.0% | ↘️ bajista |
-| **IBEX 35** | 19.469 | 🔵▲ +0.4% | 🔵▲ +2.7% | ↗️ alcista |
-| **Nikkei 225** | 60.071 | 🔵▲ +2.3% | 🔴▼ -6.1% | ↘️ bajista |
+| **IBEX 35** | 19.544 | 🔵▲ +0.4% | 🔵▲ +3.9% | ↗️ alcista |
+| **Nikkei 225** | 60.633 | 🔵▲ +0.5% | 🔴▼ -4.2% | ↘️ bajista |
 | **Bono EE. UU. 10a (%)** | 5.054 | ▲ +13 pb | ▲ +12 pb | ➡️ lateral |
-| **EUR/USD** | 1.086 | 🔴▼ -0.7% | 🔴▼ -2.7% | ↘️ bajista |
-| **Brent** | 92.04 | 🔴▼ -3.8% | 🔴▼ -21.8% | ↘️ bajista |
-| **Oro** | 3.631 | 🔴▼ -1.0% | 🔴▼ -6.9% | ↘️ bajista |
-| **Bitcoin** | 60.283 | 🔵▲ +1.3% | 🔴▼ -18.2% | ↘️ bajista |
+| **EUR/USD** | 1.087 | 🔴▼ -0.2% | 🔴▼ -2.9% | ↘️ bajista |
+| **Brent** | 95.83 | 🔵▲ +1.1% | 🔴▼ -8.5% | ➡️ lateral |
+| **Oro** | 3.648 | 🔵▲ +0.6% | 🔴▼ -8.1% | ↘️ bajista |
+| **Bitcoin** | 60.000 | 🔵▲ +0.6% | 🔴▼ -18.9% | ↘️ bajista |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mapa-dark.png"><img alt="Cambio del día por activo" src="assets/mapa-light.png" width="100%"></picture>
 
 ## 🕒 Hoy, sesión a sesión
 
-> **Resumen del día:** Asia cerró con fuerza el día 30 (Nikkei +2,3%, Shanghái +1,9%) y los titulares apuntan a un respaldo en Corea con una ampliación de capital para estabilizar los mercados y a exportaciones de chips muy altas. Europa abrió y cerró en positivo (Ibex +0,4%, Euro Stoxx +0,7%, DAX +0,7%) con la inflación de la eurozona por debajo de lo previsto, aunque un alza del BCE en diciembre sigue siendo probable. En EE. UU. subieron las bolsas (S&P +0,8%, NDX +1,7%), con los semiconductores al frente, mientras el 10 años superaba el 5% (+13 pb), el dólar tocaba máximos de 52 semanas y EUR/USD mínimos de 52 semanas. El Brent cayó un 3,8%, el oro un 1% y el cripto se movió poco (BTC +1,3%) tras un noviembre con salidas récord de los ETF de bitcoin. El trasfondo sigue siendo una subida de la Fed casi descontada para el 9-dic, con riesgo de sorpresa en ambas direcciones.
-
-- **09:52 · apertura Europa** 🟡 Apertura europea con tono algo positivo: el Ibex sube (titulares: +0,5-0,84%; tabla: +0,4%) y Asia muestra fuerza en chips (exportaciones surcoreanas de chips +265%). El trasfondo no cambia: Fed al 100% de subida el 9-dic, dólar en máximos de 52 semanas, noviembre muy flojo para cripto y a la espera del IPC flash de la eurozona. Solo observación, sin hipótesis.
-- **22:54 · cierre EE. UU.** 🟡 En el cierre de EE. UU. dominó el rebote tecnológico (SMH +4%, NDX +1,7%, NVDA +2,7%), pese a que el 10 años superó el 5% con apuestas crecientes de subida de la Fed. Desde la revisión anterior, la inflación flash de la eurozona salió más suave de lo esperado, pero el euro cayó a mínimos de 52 semanas y el dólar subió. El Brent cerró con una fuerte caída (-3,8%) tras una mañana en la que los titulares lo daban al alza.
+- **09:51 · apertura Europa** 🟡 En la apertura de Europa domina la reacción a la muerte de Warren Buffett (sin impacto fundamental claro), los buenos resultados de Inditex y un tono hawkish de la Fed con el dólar firme, tras un rally de tres días en los futuros del S&P. Europa abre con movimientos contenidos y sin cambios grandes frente a la revisión anterior.
+- <sub>cierre EE. UU. · prevista ~22:15</sub>
 
 ## 📰 Noticias clave
 
-- **[macro]** [US 10-Year Yield Tops 5% as Wagers on Fed Rate Hikes Mount](https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkZrd0FHcEs0MXNIUlVQckg0X0hneFU0cTBiamtxbDd3TmFDN3hFR0VjWFdDT3k3bDRGbUZTUDJhYWRGc1JZQmFQcmFnVnBLaFVPOWp6YnBUME1VYU9kVEhFY1Jia0ZNR0RjUENXWTUtU2ZoMDd1TXY2LVFmaFpOTkh5Ump3QlpZa3pmNVYyVlBza2RLYlJwTjNmRWxoN0tyQzJTY1hsWUszOTNxc3VLTHpNbw?oc=5) <sub>Bloomberg.com · 01/12 21:34 · ●●●●●</sub>  
-  Parcialmente esperada: las apuestas de subida de tipos llevan días creciendo, pero superar el 5% en el 10 años es un nivel simbólico nuevo (+2,3σ hoy). **Impacto:** Presiona a activos de duración larga (small caps, tecnología, cripto) y apoya al dólar; hoy la bolsa lo ignoró gracias al rebote de chips.
-- **[macro]** [Eurozone Inflation Cools Quicker Than Expected](https://news.google.com/rss/articles/CBMilAFBVV95cUxNd3VDaExyOFdnLWNqQlhPa2JyVjhzQ18wbDRGdkdHQ0JKeXhaYk1KS1MtSXIwcjZRN0VRWUszNVREUExrQW4xQzF5b0loWktWRjJ5STVEMmtSZjJKUi00S3RwM2paTGl5X291SDNqa0owTHhnaGVEUWRLQWljSWJnM2RxajlNT3NVM3k4OWNGcWJUNjg2?oc=5) <sub>WSJ · 01/12 11:29 · ●●●●</sub>  
-  Sorpresa moderada a la baja en la inflación flash de la eurozona; Reuters (44) mantiene que la subida de diciembre sigue siendo probable. **Impacto:** Debería aliviar a los bonos europeos y al Euro Stoxx; el euro cayó igualmente al dominar el diferencial con la Fed.
-- **[macro]** [El euro cede hasta los 1,08 dólares y se encamina a su año más bajista desde 2015 por temor a una subida de tipos más agresiva de la Fed](https://news.google.com/rss/articles/CBMiugJBVV95cUxOQVpMZFVBdTU1NjViQzBzZENtR3VGdjJKLTFNR3h6MG5MeEV1QVFla3Aya1hxNnRWTDBDMmZDc1hMUmNLNzdqVzk2RWVzRkYzcFF6Tk5SclN1Ym91X1IweWZvTHl4V0RpbmR3cVhtUjA2X3NHb05lSUpkV0REODJmdEV3NG5fck1sb0tQczVXaGpqU245cnhWa2NYb2hDTlJPZ1VDUG04NDZPZjhFbjRRcmdvNUIwNENIVkNqTi1BX0N0ZTlCLWh1OXZLNkJ1LTYwMTlvNmF5N3pVekpVWFNodWxPZlBKVXBTNWlMdjE3TkRIdTl5b3E2aURUV25ac2dTeWNFQlVOejU5U1RPZENvZDJPLXhlbkNPNXgtS0RpSFNCUkhXM2lDTnNLZk9PdkRpSHE0NklvZzlBd9IBpAJBVV95cUxPRlVCMXpLaHF0MEV6aWFJck9RNjE4eEFrQk8zbi1rVXl3ejlha1pmaWRPNHFuNldsWGJOLTJteC1fc3NNZXh3U1dfRXo2aF9ZUHRwTjR5VHo5QzlXS2hWRlVrZURxZzVCQllmY0JjRDhVQjlPX084R1p3WG5LRDNab1JUcWNJaXk1NldjV1hCT1lkTHlQMkFNX3IwMGh5YkZZRTZmMHZrSVBNRTZWdkFieklreDFzektUbmlkS2dXb2sxWjBUOTB0bXBlblpfVWZheV90aWZKb3I5RnhhT3hQXzVOdmYxV1Z5S2Rja093MHh3ZU5uS21pcjhObERMYWl4NXFlSXNMaFNEbHdPZ3poUHEwRDFYWVNiS0N5V0c2M0VLTDVQ?oc=5) <sub>El Economista · 01/12 19:20 · ●●●●</sub>  
-  Continuación de una tendencia ya conocida (EUR/USD en mínimos de 52 semanas, -2,3σ hoy); la razón es el diferencial de tipos con la Fed. **Impacto:** EUR/USD bajista por diferencial de tipos; DXY en máximos y sobrecomprado (RSI 71), lo que aumenta el riesgo de rebote.
-- **[macro]** [Apollo’s Slok Says Fed Risks ‘Big Mistake’ With a December Hike](https://news.google.com/rss/articles/CBMirwFBVV95cUxQODJuWnozZ043VGNoSEx2ZlNLXzVYY3FZMTlFb0Y0TURkS3o3NkVJcW1PNmN6R0VZWk1aTzRPRHpKYmxvNXNWN29FSjV5dDlwdU1kdlMxYk9TcUVST016SFQ1ZjRRM0U4RXdKakVGdjVkS1YwdDlVdS15SExKX1BEUHdRb3czMElhUC1BY0lSMXk2SnJENDdBNmhJSFRwbHl4dnFCMkdseHJCcHNjbC1N?oc=5) <sub>Bloomberg.com · 01/12 16:31 · ●●●</sub>  
-  Opinión de un economista (Apollo), no un dato; el mercado ya descuenta la subida de diciembre. **Impacto:** Alimenta el debate de que la Fed pueda sorprender menos de lo temido; riesgo de movimiento brusco en renta variable y dólar alrededor del 9-dic.
-- **[cripto]** [Bitcoin ETF Outflows Hit A Record $6.2 Billion In November](https://news.google.com/rss/articles/CBMinAFBVV95cUxOaVF3c1ZlMTAtbmN0UnpncXFPd2poTDYzRkZ6VFpqMUFJZVZzSkhTZHVMT09YTEFvc1p2Z2dubHNhUFlub1d6dVJJc3VudjlybE1OWU9hN2pDWk5PbnhkQ2VJTnczVVYwOHAwOHozTS1EaHNlRHF6Ry1NZjNucEllSFhkM2tmYkw2MV9DVE1yWXNkYUt6S3lnUldieUM?oc=5) <sub>Yahoo Finance · 01/12 15:22 · ●●●</sub>  
-  Dato de noviembre ya conocido; confirma la debilidad de la demanda institucional. **Impacto:** Presión estructural sobre BTC/ETH; el titular 28 apunta a perder los 60.000 $, un nivel clave que BTC está testando.
-- **[sectorial]** [US Futures Rally as Nvidia’s Surge Ripples Across the AI Complex](https://news.google.com/rss/articles/CBMitgFBVV95cUxNOVhzaGdvRDJVdENKMXctUU5iVTBQenZYZWtidG95TUNNczdRYWc5S2xkUklKM2tWeWR0cERJbXlsMVR2YllnMlhOeXNJUzBWSFA1NEZvZjVWLVo0V1hoeXo5UUZ5ZkdjV2U5OE54VmdaQWlsNkQ5dlhlbG54bDI3WW5pSDlMaVNQODMxMHM1UUtZSGdfUHpURjZhRzR2a1NOZDJHOVhTNFZEXzh2WEJ4S3BtZGU2QQ?oc=5) <sub>Bloomberg.com · 01/12 17:31 · ●●●</sub>  
-  Rebote tras un mes muy duro (NVDA -23% a 1m, SMH -10,6%); no se identifica un catalizador nuevo en los titulares. **Impacto:** Impulsa a SMH, XLK y ASML; en tendencia bajista, puede ser un rebote técnico más que un cambio de tendencia.
+- **[macro]** [ES: S&P 500 Futures Slip After Three-Day Rally as Fed Rate Hike Fears Resurface](https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUkFhcF9VMWhSMnJEWUNwTHdON2RIRUlPSVVFUkRHMFVsNDFQdUNuZ1VURnNUdF9MRXZZYnJoT05KQi0zNEVkbzUwd3ZhcWliSko2V0F1SGNsMk5OMTdXLTQydnBaSGNOMTl0ZFd0VlRHNjlFWDh5amNjZHRfSVNzOW90a1lKdklNVGhYcWlHQVFmTVBMTEp5cEMxeGJjQ08waThEcV80dnhhcEhLLXB1dGllcDJ3V3pFaXQwMENFc3paUV9GUnlQMUxZN3UwWFc1LXNiWk1Udw?oc=5) <sub>TradingView · 02/12 08:40 · ●●●●</sub>  
+  El temor a una subida de la Fed vuelve tras tres días de rally; ya era un escenario conocido, con el FOMC del 9-dic. **Impacto:** Futuros del S&P presionados; un dólar fuerte y tipos altos penalizan activos de larga duración (tecnología, small caps, cripto) y respaldan a financieras.
+- **[macro]** [U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook](https://news.google.com/rss/articles/CBMitAFBVV95cUxORHhZUFZsVnd4X19SU2tJYnVtUngwMmxfdGY3bFhTM2NXVWwxeEhDMFVINjVjYnRjWG1jcTlSM3l0OE5YRXh3SlB1U291RHhQUXdmNFZTVWNTVFBia0xOcG9XTmVIUWpTcTdNb1UxdjJNZWhEWGwzSXVpWDdSa3dvMkdoVjVFbmNFclhnbXFwX1ZaNWtLYkUwcjdEWFFLSEtRbkg0ZHBiT0IwNXl6UlJ5MWV5Rmk?oc=5) <sub>WSJ · 02/12 08:30 · ●●●●</sub>  
+  El 10 años sube a 5,05% (+2,3σ hoy), confirmando el escenario de tipos altos. **Impacto:** Presión sobre valoraciones de crecimiento, oro y cripto; apoyo al dólar y a la banca.
+- **[resultados]** [Inditex se anota casi un 2% en bolsa tras batir récords de beneficios y ventas](https://news.google.com/rss/articles/CBMisgFBVV95cUxOb0pxOU5zT3dJTEd1M09MbmxsQ3cyZ25KUnZBQllZaHFFUHVabTFDTHNIbmRjeEluZkpUdGtYaWVfMkUzYmg5TzVNVzA1eTFuZ3lUSG1iWW1yMkRTbWJiN3Bud213M0k4NWNDX21adktic21kSEhfUzl6bUxGSzZVTkFxdUhKSXI4UkZVSlR2elI2bi1OUFF2cVBrNjJSRWZDTl8yQ1YxR1NvNWhTVHBOVHRR0gG3AUFVX3lxTE5abEtmNVpNWXVDbHVwVlRweTI0UXhuOVJfTS00ZVZIUy04bGlrRDd3MHdYVHdjREhub0YzWWJCVzZwNnRMelpDVWlJWWROeURVSnQ5NkVrZW1aNTN2ZHVmZ01obEx0S1hwMUpMSWR6MEJoSDZOTnBObXZhck9zdzBHZ3lDNDg0QnlwWXRzaFcyRjZ0R18za0FkQzF3OHVmNUxWVVhJd0twMUF5SGRpUGF5dVZBdmtFQQ?oc=5) <sub>Demócrata · 02/12 09:12 · ●●●</sub>  
+  Resultados récord de Inditex; parte del avance se descuenta en la apertura (+2,5%), con sorpresa positiva moderada. **Impacto:** ITX.MC sube por beneficios y ventas récord; arrastre limitado sobre el IBEX y el consumo europeo.
+- **[geopolítica]** [Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade](https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html) <sub>CNBC · 02/12 07:43 · ●●●</sub>  
+  El petróleo esquiva el bloqueo de EE. UU. a Irán y el Senado demócrata busca limitar los fondos para la guerra; riesgo geopolítico persistente. **Impacto:** Brent y XLE sensibles a titulares sobre suministro; dirección incierta, con riesgo de volatilidad.
+- **[cripto]** [Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more](https://news.google.com/rss/articles/CBMiWEFVX3lxTE5sSnI4TjEycFRuUkRhRkZlYktaNmZkaGtra2ZLbzd6MkhMNGF3SVFPemN4UnlJMkV1ZjFnR2FHS0wzY0xUNzc3UU5GRUVUOW90YXRjQnNaR1Q?oc=5) <sub>Cryptonews.net · 02/12 06:58 · ●●●</sub>  
+  Salidas récord de $6,2 bn de los ETF de bitcoin en noviembre; dato conocido que confirma la debilidad. **Impacto:** BTC-USD presionado en torno a los 60.000 $; demanda marginal débil.
+- **[ruido]** [Warren Buffett, the billionaire sage of investing, dies at age 96](https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html) <sub>CNBC · 02/12 02:10 · ●●</sub>  
+  Fallecimiento de Warren Buffett a los 96 años; evento sorpresa en lo humano, pero Berkshire ya tenía sucesión. **Impacto:** Efecto probable limitado en el mercado, quizá algo de volatilidad en Berkshire; sin activo de la tabla directamente afectado.
 
-**Divergencias precio-noticia:** Los titulares de la mañana (31, 53) hablaban de petróleo disparado, pero el Brent cerró con -3,8%: hubo una reversión intradía sin causa clara en los titulares. · XLE sube un 1,4% el mismo día en que el Brent cae un 3,8%: las petroleras no siguen al crudo. · El 10 años superó el 5% con apuestas de subida de la Fed y, aun así, NDX +1,7% y SMH +4%: el mercado de renta variable ignora el tipo en una jornada de rebote. · La inflación de la eurozona sorprendió a la baja (45) y, sin embargo, el euro cayó un 0,7%: el efecto del diferencial con la Fed domina al dato europeo. · MSFT cae un 2,4% mientras XLK sube un 2,3%, sin explicación en los titulares seleccionados.
+**Divergencias precio-noticia:** El 10 años sube con fuerza y el dólar en máximos, pero Nasdaq +1,7% y SMH +4% en el último cierre: el rebote tecnológico choca con la presión de tipos. · El oro sube +0,6% con dólar en máximos y rendimientos al alza, contrario al mecanismo habitual. · Titulares de inflación a la baja en Europa y Suiza, pero los rendimientos suben y se mantiene el sesgo hawkish de la Fed: la desinflación no se traduce en alivio.
 
 ## 🎯 Hipótesis de hoy
+
+_Revisión de apertura Europa: solo observación. Las hipótesis se registran con precios de cierre de EE. UU. Estas son las registradas en el cierre del 2026-12-01._
 
 | Activo | Idea | Plazo | Objetivo / stop | Prob. | EV neto |
 |---|---|--:|--:|--:|--:|
 | 🔴▼ **Russell 2000** | Las small caps, muy sensibles a la financiación, han subido un 3,6% en 5 días con el 10 años sobre el 5% y una subida de la Fed el 9-dic; en tendencia bajista, se espera que devuelvan el rebote antes o durante el FOMC. | 6 ses. | +3.0% / −2.0% | 43% | +0.1% 👀 |
 | 🔴▼ **Bitcoin** | Salidas récord de los ETF en noviembre, tendencia bajista y un 10 años >5% mantienen la demanda marginal débil; la ruptura de los 60.000 $ podría acelerar ventas. | 7 ses. | +6.0% / −4.0% | 42% | -0.0% 👀 |
 
-<details><summary>Argumentos en contra</summary>
-
-- **Russell 2000** · La subida ya está descontada al 100% y una Fed menos dura de lo temido (la tesis de Apollo) podría provocar un rally de small caps; la jornada fue risk-on. Sesgos: Sesgo de narrativa (tipos altos = malo para small caps); el rebote puede tener inercia. Con objetivo/stop de 1,5:1 la probabilidad base es ~40%, solo sumo unos puntos por la confluencia.
-- **Bitcoin** · Las salidas de noviembre ya están en el precio, BTC subió un 1,3% hoy, el soporte puede aguantar y un rebote por cierre de cortos es posible (ETH tiene abierta una hipótesis alcista por sobreventa). Sesgos: Anclaje en previsiones de analistas (28, 24), que son de poco valor predictivo; riesgo de seguir la tendencia justo antes de un rebote. Coste del 0,2% reduce el margen.
-
-</details>
-
 <sub>Prob.: probabilidad de tocar el objetivo antes que el stop · EV: valor esperado neto de costes · ✅ se opera en simulación (EV ≥ 1% y prob. ≥ 55%) · 👀 solo se mide</sub>
 
 ## 👀 Valores a vigilar
 
-- **Bitcoin** — Soporte de 60.000 $: su pérdida o defensa condiciona a ETH y SOL.
-- **EUR/USD** — Mínimos de 52 semanas con RSI 26 y diferencial de tipos con la Fed; riesgo de rebote brusco en el FOMC.
-- **Brent** — Reversión intradía con -3,8% pese a titulares alcistas; falta catalizador claro.
-- **NVIDIA** — Sube un 2,7% tras caer un 23% en un mes: ver si el rebote de chips se sostiene.
-- **Inditex** — Resultados de Inditex a la vista según los titulares (48, 42); la fecha no consta en el mensaje.
-- **Shanghái Compuesto** — movimiento anómalo hoy (+2.0σ)
-- **Bono EE. UU. 10a (%)** — movimiento anómalo hoy (+2.3σ)
-- **Índice dólar** — en máximos de 52 semanas, sobrecompra (RSI 71)
+- **Bono EE. UU. 10a (%)** — Con el 10 años por encima del 5% y un movimiento anómalo, condiciona a tecnología, small caps y cripto.
+- **Semiconductores (SMH)** — Rebote de +4% en tendencia bajista: comprobar si se mantiene a la apertura de EE. UU.
+- **Bitcoin** — Rondando los 60.000 $, con salidas récord de ETF.
+- **Inditex** — Seguir si mantiene la subida tras los resultados récord.
+- **Brent** — Sensible a titulares sobre Irán y el bloqueo.
+- **DAX** — cruza al alza su media de 50 sesiones
+- **EUR/USD** — en mínimos de 52 semanas, sobreventa (RSI 27)
+- **Índice dólar** — en máximos de 52 semanas
+- **Iberdrola** — en máximos de 52 semanas
 
 ## 🧪 Test en vivo: deriva tras resultados
 
@@ -133,21 +127,21 @@ Aún sin operaciones cerradas (cada una dura unos 2 meses). Abiertas: 37.
 |---|--:|--:|--:|--:|--:|--:|---|---|
 | S&P 500 | 7.404 | 🔵▲ +0.8% | 🔵▲ +2.3% | 🔴▼ -2.3% | 🔴▼ -3.0% | 49 | ➡️ lateral | — |
 | Nasdaq 100 | 27.524 | 🔵▲ +1.7% | 🔵▲ +2.9% | 🔴▼ -3.0% | 🔴▼ -5.3% | 50 | ↘️ bajista | — |
-| IBEX 35 | 19.469 | 🔵▲ +0.4% | 🔵▲ +2.4% | 🔵▲ +2.7% | 🔴▼ -2.7% | 53 | ↗️ alcista | — |
-| Euro Stoxx 50 | 6.137 | 🔵▲ +0.7% | 🔵▲ +2.2% | 🔴▼ -0.6% | 🔴▼ -3.8% | 49 | ➡️ lateral | — |
+| IBEX 35 | 19.544 | 🔵▲ +0.4% | 🔵▲ +4.9% | 🔵▲ +3.9% | 🔴▼ -2.5% | 54 | ↗️ alcista | — |
+| Euro Stoxx 50 | 6.162 | 🔵▲ +0.4% | 🔵▲ +4.5% | 🔵▲ +0.3% | 🔴▼ -3.6% | 51 | ➡️ lateral | — |
 | Russell 2000 | 2.766 | 🔵▲ +0.5% | 🔵▲ +3.6% | 🔴▼ -1.6% | 🔴▼ -5.3% | 52 | ↘️ bajista | — |
-| DAX | 25.559 | 🔵▲ +0.7% | 🔵▲ +2.2% | 🔴▼ -1.6% | 🔴▼ -1.7% | 49 | ➡️ lateral | — |
-| Nikkei 225 | 60.071 | 🔵▲ +2.3% | 🔵▲ +6.4% | 🔴▼ -6.1% | 🔴▼ -8.8% | 48 | ↘️ bajista | — |
-| Hang Seng | 22.902 | 🔵▲ +0.9% | 🔵▲ +2.3% | 🔴▼ -1.7% | 🔴▼ -10.4% | 45 | ↘️ bajista | — |
-| Shanghái Compuesto | 3.674 | 🔵▲ +1.9% | 🔵▲ +3.8% | 🔵▲ +2.1% | 🔴▼ -5.5% | 55 | ➡️ lateral | movimiento anómalo hoy (+2.0σ) |
+| DAX | 25.605 | 🔵▲ +0.2% | 🔵▲ +3.7% | 🔴▼ -1.0% | 🔴▼ -1.7% | 50 | ➡️ lateral | cruza al alza su media de 50 sesiones |
+| Nikkei 225 | 60.633 | 🔵▲ +0.5% | 🔵▲ +6.4% | 🔴▼ -4.2% | 🔴▼ -8.3% | 50 | ↘️ bajista | — |
+| Hang Seng | 22.663 | 🔴▼ -0.6% | 🔵▲ +3.2% | 🔴▼ -3.7% | 🔴▼ -10.5% | 42 | ↘️ bajista | — |
+| Shanghái Compuesto | 3.668 | 🔵▲ +0.4% | 🔵▲ +5.5% | 🔵▲ +1.7% | 🔴▼ -7.3% | 54 | ➡️ lateral | — |
 | Bono EE. UU. 10a (%) | 5.054 | ▲ +13 pb | ▲ +14 pb | ▲ +12 pb | ▲ +26 pb | 55 | ➡️ lateral | movimiento anómalo hoy (+2.3σ) |
-| EUR/USD | 1.086 | 🔴▼ -0.7% | 🔴▼ -0.4% | 🔴▼ -2.7% | 🔴▼ -6.3% | 26 | ↘️ bajista | movimiento anómalo hoy (-2.3σ), en mínimos de 52 semanas, sobreventa (RSI 26) |
-| Índice dólar | 104.75 | 🔵▲ +0.3% | 🔵▲ +0.4% | 🔵▲ +2.8% | 🔵▲ +5.1% | 71 | ↗️ alcista | en máximos de 52 semanas, sobrecompra (RSI 71) |
-| Brent | 92.04 | 🔴▼ -3.8% | 🔵▲ +3.0% | 🔴▼ -21.8% | 🔴▼ -2.8% | 41 | ↘️ bajista | — |
-| Oro | 3.631 | 🔴▼ -1.0% | 🔴▼ -0.6% | 🔴▼ -6.9% | 🔴▼ -17.4% | 37 | ↘️ bajista | — |
-| Bitcoin | 60.283 | 🔵▲ +1.3% | 🔴▼ -0.4% | 🔴▼ -18.2% | 🔴▼ -27.9% | 32 | ↘️ bajista | — |
-| Ethereum | 1.677 | 🔵▲ +0.8% | 🔴▼ -0.7% | 🔴▼ -18.2% | 🔴▼ -37.4% | 32 | ↘️ bajista | — |
-| Solana | 73.09 | 🔵▲ +0.9% | 🔵▲ +3.0% | 🔴▼ -12.2% | 🔴▼ -38.6% | 40 | ↘️ bajista | — |
+| EUR/USD | 1.087 | 🔴▼ -0.2% | 🔴▼ -0.9% | 🔴▼ -2.9% | 🔴▼ -6.6% | 27 | ↘️ bajista | en mínimos de 52 semanas, sobreventa (RSI 27) |
+| Índice dólar | 104.69 | 🔴▼ -0.0% | 🔵▲ +0.9% | 🔵▲ +2.9% | 🔵▲ +5.2% | 70 | ↗️ alcista | en máximos de 52 semanas |
+| Brent | 95.83 | 🔵▲ +1.1% | 🔵▲ +4.8% | 🔴▼ -8.5% | 🔵▲ +0.2% | 47 | ➡️ lateral | — |
+| Oro | 3.648 | 🔵▲ +0.6% | 🔵▲ +2.4% | 🔴▼ -8.1% | 🔴▼ -17.4% | 39 | ↘️ bajista | — |
+| Bitcoin | 60.000 | 🔵▲ +0.6% | 🔵▲ +0.2% | 🔴▼ -18.9% | 🔴▼ -28.2% | 31 | ↘️ bajista | — |
+| Ethereum | 1.680 | 🔵▲ +1.1% | 🔵▲ +1.1% | 🔴▼ -18.3% | 🔴▼ -37.4% | 32 | ↘️ bajista | — |
+| Solana | 72.86 | 🔵▲ +0.6% | 🔵▲ +1.8% | 🔴▼ -12.6% | 🔴▼ -38.3% | 40 | ↘️ bajista | — |
 | Semiconductores (SMH) | 467.13 | 🔵▲ +4.0% | 🔵▲ +1.5% | 🔴▼ -10.6% | 🔴▼ -14.3% | 47 | ↘️ bajista | — |
 | Financieras (XLF) | 56.84 | 🔴▼ -0.1% | 🔵▲ +2.1% | 🔵▲ +0.6% | 🔴▼ -0.6% | 51 | ↗️ alcista | — |
 | Energía (XLE) | 63.09 | 🔵▲ +1.4% | 🔵▲ +5.4% | 🔴▼ -9.9% | 🔴▼ -2.6% | 50 | ➡️ lateral | — |
@@ -156,17 +150,17 @@ Aún sin operaciones cerradas (cada una dura unos 2 meses). Abiertas: 37.
 | Apple | 351.19 | 🔴▼ -0.8% | 🔵▲ +0.6% | 🔵▲ +1.9% | 🔵▲ +8.0% | 52 | ↗️ alcista | — |
 | Microsoft | 475.46 | 🔴▼ -2.4% | 🔴▼ -3.5% | 🔴▼ -8.9% | 🔴▼ -5.1% | 34 | ➡️ lateral | — |
 | ASML | 1.332 | 🔵▲ +1.2% | 🔴▼ -3.7% | 🔴▼ -14.9% | 🔴▼ -20.0% | 40 | ↘️ bajista | — |
-| Banco Santander | 10.95 | 🔵▲ +0.9% | 🔵▲ +4.8% | 🔵▲ +5.4% | 🔴▼ -15.2% | 51 | ➡️ lateral | — |
-| BBVA | 22.27 | 🔵▲ +0.5% | 🔵▲ +1.5% | 🔵▲ +3.2% | 🔴▼ -12.3% | 47 | ➡️ lateral | — |
-| Inditex | 57.70 | 🔴▼ -0.2% | 🔴▼ -1.0% | 🔵▲ +0.3% | 🔵▲ +1.6% | 48 | ↗️ alcista | — |
-| Iberdrola | 23.40 | 🔴▼ -0.5% | 🔵▲ +2.4% | 🔵▲ +5.2% | 🔵▲ +18.5% | 65 | ↗️ alcista | — |
+| Banco Santander | 10.93 | 🔴▼ -0.2% | 🔵▲ +9.0% | 🔵▲ +6.8% | 🔴▼ -15.1% | 50 | ➡️ lateral | — |
+| BBVA | 22.25 | 🔴▼ -0.1% | 🔵▲ +4.6% | 🔵▲ +3.4% | 🔴▼ -12.4% | 46 | ➡️ lateral | — |
+| Inditex | 59.12 | 🔵▲ +2.5% | 🔵▲ +2.9% | 🔵▲ +5.3% | 🔵▲ +2.9% | 56 | ↗️ alcista | — |
+| Iberdrola | 23.50 | 🔵▲ +0.4% | 🔵▲ +3.4% | 🔵▲ +6.4% | 🔵▲ +18.1% | 66 | ↗️ alcista | en máximos de 52 semanas |
 
 </details>
 
 ## ✅ Historial de hipótesis
 
-Registradas: **88** · abiertas: **8** · cerradas: **80**
-- Acierto (todas): **49%** (IC 95%: 38–60%, n = 80) · retorno neto medio -0.05%
+Registradas: **88** · abiertas: **6** · cerradas: **82**
+- Acierto (todas): **49%** (IC 95%: 38–59%, n = 82) · retorno neto medio +0.02%
 - Acierto (operadas): **0%** (IC 95%: 0–79%, n = 1) · retorno neto medio -0.55%
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/historial-dark.png"><img alt="Acierto acumulado" src="assets/historial-light.png" width="100%"></picture>
