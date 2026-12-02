@@ -12,5 +12,20 @@
    "U.S. Treasury Yields Rise Amid Equity Optimism, Fed Rate Hike Outlook"
   ],
   "coste_usd": 0.0329
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-02T21:53:25+00:00",
+  "hora_madrid": "22:53",
+  "clima": "mixto",
+  "resumen": "Al cierre de EE. UU. el S&P 500 queda plano (-0,0%) con el Nasdaq 100 cayendo (-0,6%) y los semiconductores lastrados (SMH -2,5%, NVDA -3,2%). Europa cierra claramente al alza, con Inditex tirando del IBEX. Tras el cierre, Salesforce se hunde (~-10%) por sus previsiones y Snowflake sube con fuerza. Persiste el sesgo hawkish: subida de la Fed esperada el 9-dic, Waller abre la puerta a 50 pb, el 10 años supera el 5% y el dólar se mantiene firme.",
+  "titulares": [
+   "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+   "Will the Fed ‘shock people’ at its December 2026 meeting? Fed’s Waller thinks a half-point hike may be needed"
+  ],
+  "coste_usd": 0.0687,
+  "resumen_dia": "Asia cerró floja o mixta (Nikkei +0,5%, Hang Seng -0,4%, Shanghái -0,6%, datos del 1-dic). Europa tuvo una sesión sólida (Euro Stoxx 50 +1,2%, IBEX +0,9% con cinco subidas seguidas, DAX +0,9%), apoyada en los resultados récord de Inditex y en un rebote cíclico. En EE. UU. el S&P 500 acabó plano y el Nasdaq 100 cayó un 0,6%, con los chips castigados (SMH -2,5%, NVDA -3,2%) y el 10 años sobre el 5%. Las small caps y las financieras resistieron. El dólar se mantuvo firme (EUR/USD en mínimos), el oro rebotó un 1,6%, el Brent cayó un 1,8% y las criptomonedas siguieron débiles con Bitcoin en torno a 59-60 mil dólares. La muerte de Warren Buffett generó mucho ruido mediático, pero sin impacto fundamental claro. Tras el cierre, Salesforce cayó ~10% y Snowflake subió."
  }
 ]
