@@ -1,6 +1,5 @@
-Resultados: refrescando 16 empresas
+Resultados: refrescando 11 empresas
   resultados: 50/503 (fallos 0)
-Crumb fetch rate-limited (HTTP 429), continuing without crumb
   resultados: 100/503 (fallos 0)
   resultados: 150/503 (fallos 0)
   resultados: 200/503 (fallos 0)
@@ -18,9 +17,9 @@ Precios...
   precios: 400/504
   precios: 500/504
   precios: 504/504
-  última sesión: 2026-12-02
-Anuncios desde 2026-10-12 en los datos: 939 (con fecha pasada: 454)
-Eventos con reacción reciente: 448; señales de compra: 36
+  última sesión: 2026-12-03
+Anuncios desde 2026-10-12 en los datos: 939 (con fecha pasada: 461)
+Eventos con reacción reciente: 453; señales de compra: 36
 ticker    anuncio           hora   reaccion    entrada       ra    ra_hi  sig_ra
   IDXX 2026-11-02 antes_apertura 2026-11-02 2026-11-03 0.223273 0.084567       1
    GEN 2026-10-28    tras_cierre 2026-10-29 2026-10-30 0.161931 0.084624       1
