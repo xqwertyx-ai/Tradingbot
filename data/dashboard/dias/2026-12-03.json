@@ -12,5 +12,20 @@
    "Sterling Slides as Fed Hike Bets Push GBP/USD Below 1.3000"
   ],
   "coste_usd": 0.036
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-03T21:53:18+00:00",
+  "hora_madrid": "22:53",
+  "clima": "mixto",
+  "resumen": "En esta revisión de cierre de EE. UU. el cripto se confirma como el epicentro: Bitcoin cae un 8,9% (-4,5σ) hasta mínimos de dos años tras el aviso de grandes tecnológicas y agencias de EE. UU. sobre criptografía e IA. El mercado da por casi segura una subida de la Fed el 9-dic y el dólar sigue en máximos. Las bolsas aguantan mejor de lo esperado: el Nasdaq sube un 0,9% y los semiconductores un 3%, mientras el oro sube y el Brent se hunde.",
+  "titulares": [
+   "Bitcoin hits 2-year low after Big Tech encryption warning",
+   "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+   "A Dec. 9 Fed Rate Hike Looks Almost Certain. Here's What Could Still Surprise Stock Investors."
+  ],
+  "coste_usd": 0.0725,
+  "resumen_dia": "Asia (datos al 2-dic) cerró dispar: Nikkei +0,5%, Hang Seng -0,6% y Shanghái +0,4%. La apertura europea fue defensiva, con el mercado descontando una Fed restrictiva (hasta se habló de 50 pb el 9-dic), el dólar en máximos y Bitcoin cayendo. Europa terminó casi plana: Euro Stoxx +0,2%, DAX 0,0%, IBEX -0,3% con los bancos castigados por el desplome del bitcoin. En EE. UU. el S&P 500 cerró en +0,1% y el Nasdaq en +0,9%, impulsado por semiconductores y tecnología, pese a la caída de MSFT (-2%) y de NVDA (-0,8%). Lo más llamativo fueron los extremos: Bitcoin -8,9%, Brent -5,5%, oro +2,1% y dólar al alza con la subida de la Fed ya descontada."
  }
 ]
