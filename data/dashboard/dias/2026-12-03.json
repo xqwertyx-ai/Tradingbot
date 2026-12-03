@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-03T08:51:23+00:00",
+  "hora_madrid": "09:51",
+  "clima": "risk-off",
+  "resumen": "Desde el cierre de EE. UU. la sesión asiática y la apertura europea llegan con tono defensivo: el mercado vuelve a descontar una Fed restrictiva (incluso se habla de 50 pb el 9-dic), el dólar sigue en máximos y el Brent cae un 3,7%. El cripto es lo más llamativo: Bitcoin cae un 4,9% hasta mínimos de 52 semanas por el aviso de EE. UU. sobre criptografía e IA y por la repreciación de tipos.",
+  "titulares": [
+   "Crypto market loses $20B as Bitcoin price crashes to $56K amid AI security fears",
+   "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+   "Sterling Slides as Fed Hike Bets Push GBP/USD Below 1.3000"
+  ],
+  "coste_usd": 0.036
+ }
+]
