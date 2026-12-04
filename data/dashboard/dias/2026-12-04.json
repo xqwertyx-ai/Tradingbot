@@ -12,5 +12,20 @@
    "India surprises with outsized hike, stays hawkish as inflation risks grow"
   ],
   "coste_usd": 0.0395
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-04T21:53:21+00:00",
+  "hora_madrid": "22:53",
+  "clima": "risk-off",
+  "resumen": "Desde la apertura de Europa (risk-off por el desplome cripto) el castigo se ha extendido a EE. UU.: el Nasdaq 100 cae un 2,6% y SMH un 6%, por las dudas sobre los ingresos de OpenAI y Nvidia. El informe de empleo de noviembre (-6.000) apenas ha movido al bono (-5 pb, 10 años en 5,02%) porque la subida de 25 pb de la Fed el 9-dic sigue descontada. BTC cae un 9,1% hasta ~47.900 $, rompe los 50.000 por primera vez en cerca de tres años y ETH y SOL lo acompañan.",
+  "titulares": [
+   "Bitcoin crashes below $50K for first time in 34 months",
+   "Bitcoin falls below $50,000 as NSA quantum computing warning rattles crypto markets",
+   "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed"
+  ],
+  "coste_usd": 0.0788,
+  "resumen_dia": "Asia y Europa abrieron en risk-off por el desplome de BTC (miedo a un ataque de IA o computación cuántica a la criptografía) y el sesgo restrictivo de la Fed. Los datos asiáticos son del 3-dic: Nikkei +1,6% y Hang Seng -0,6%. Europa cerró con ligeras caídas o planas (IBEX -0,6% tras la rebaja de Citi a la bolsa española, Euro Stoxx -0,3%) y el DAX subió un 0,4%. En EE. UU. el empleo sorprendió a la baja (-6.000), pero la Fed sigue vista subiendo 25 pb el 9-dic, con dos subidas más en 2027. La tecnología lideró la caída: SMH -6%, XLK -3,8%, Nasdaq 100 -2,6%, MSFT -3,7%. El oro rebotó un 1,2% y el Brent cedió un 1,6%. Tras el cierre llegó la noticia del fallecimiento de Warren Buffett, que podría afectar a la apertura del lunes."
  }
 ]
