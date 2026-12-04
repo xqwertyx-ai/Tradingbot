@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-04T08:51:25.380381+00:00",
- "modo": "apertura Europa",
- "evento": "europa-apertura",
+ "generado": "2026-12-04T10:40:32.349945+00:00",
+ "modo": "actualización",
+ "evento": "manual",
  "activos": [
   {
    "ticker": "^GSPC",
@@ -63,21 +63,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 19581.5,
+   "last": 19563.30078125,
    "date": "2026-12-04",
-   "chg_1d": -0.0004338948443083357,
-   "chg_5d": 0.010053356161064508,
-   "chg_1m": 0.004900954531458446,
-   "chg_3m": -0.020782994408857114,
-   "vol20_ann": 0.19790258587130338,
-   "ma50": 19285.6720703125,
-   "ma200": 18868.710576171874,
-   "dist_ma50": 0.015339259560618768,
-   "dist_ma200": 0.03777626568337222,
-   "rsi14": 54.412064099506615,
-   "from_high": -0.03127100672766048,
-   "from_low": 0.17335290769092482,
-   "z_1d": -0.037887158737868215,
+   "chg_1d": -0.001362900395610045,
+   "chg_5d": 0.009114603666212417,
+   "chg_1m": 0.003966990724109554,
+   "chg_3m": -0.021693087327605665,
+   "vol20_ann": 0.19799553873073414,
+   "ma50": 19285.3080859375,
+   "ma200": 18868.619580078124,
+   "dist_ma50": 0.014414739659523779,
+   "dist_ma200": 0.03681674741618801,
+   "rsi14": 54.02211593426884,
+   "from_high": -0.03217135199528709,
+   "from_low": 0.1722623831530694,
+   "z_1d": -0.11900676928921315,
    "trend": "alcista",
    "flags": []
   },
@@ -89,21 +89,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 6193.0,
+   "last": 6211.02001953125,
    "date": "2026-12-04",
-   "chg_1d": -0.004502446818163142,
-   "chg_5d": 0.01704654164062558,
-   "chg_1m": -0.006184673262293328,
-   "chg_3m": -0.03433090414835438,
-   "vol20_ann": 0.22139132466878156,
-   "ma50": 6182.678603515625,
-   "ma200": 6132.058344726563,
-   "dist_ma50": 0.0016694053089718608,
-   "dist_ma200": 0.00993820538675183,
-   "rsi14": 52.107551707742616,
-   "from_high": -0.05467992268556243,
-   "from_low": 0.12573805402702365,
-   "z_1d": -0.4168558357133574,
+   "chg_1d": -0.001605807814183069,
+   "chg_5d": 0.020005882597278868,
+   "chg_1m": -0.0032929290998083838,
+   "chg_3m": -0.03152105819841555,
+   "vol20_ann": 0.22080031667309788,
+   "ma50": 6183.03900390625,
+   "ma200": 6132.148444824219,
+   "dist_ma50": 0.004525447050766074,
+   "dist_ma200": 0.012861980660889172,
+   "rsi14": 53.23633971621041,
+   "from_high": -0.051929287087873255,
+   "from_low": 0.1290136590198605,
+   "z_1d": -0.1486725741381246,
    "trend": "lateral",
    "flags": []
   },
@@ -141,21 +141,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 25755.349609375,
+   "last": 25868.83984375,
    "date": "2026-12-04",
-   "chg_1d": -0.0022210045147991186,
-   "chg_5d": 0.0123464647205207,
-   "chg_1m": -0.021639504080786964,
-   "chg_3m": -0.00970027802086637,
-   "vol20_ann": 0.20955554432878204,
-   "ma50": 25599.2696484375,
-   "ma200": 25017.124970703124,
-   "dist_ma50": 0.006097047418968993,
-   "dist_ma200": 0.029508772072585954,
-   "rsi14": 51.59401886291484,
-   "from_high": -0.037970109583990275,
-   "from_low": 0.15490957072632083,
-   "z_1d": -0.20759475752291,
+   "chg_1d": 0.0021756809804289734,
+   "chg_5d": 0.016807341365270734,
+   "chg_1m": -0.017328385665811297,
+   "chg_3m": -0.005336549737092633,
+   "vol20_ann": 0.20953066073305254,
+   "ma50": 25601.539453125,
+   "ma200": 25017.692421875,
+   "dist_ma50": 0.010440793652835456,
+   "dist_ma200": 0.03402181973948859,
+   "rsi14": 53.258108523637944,
+   "from_high": -0.03373095152964467,
+   "from_low": 0.15999864774727302,
+   "z_1d": 0.20335841848579528,
    "trend": "lateral",
    "flags": []
   },
@@ -271,25 +271,54 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 1.0810810327529907,
+   "last": 1.07991361618042,
    "date": "2026-12-04",
-   "chg_1d": -0.0030702362858419097,
-   "chg_5d": -0.014702702820159286,
-   "chg_1m": -0.037751384548129874,
-   "chg_3m": -0.07024873669374998,
-   "vol20_ann": 0.05555490809086677,
-   "ma50": 1.1130885887145996,
-   "ma200": 1.1461133909225465,
-   "dist_ma50": -0.028755623124814722,
-   "dist_ma200": -0.05674164413802807,
-   "rsi14": 23.054435581457454,
-   "from_high": -0.10042168888028313,
+   "chg_1d": -0.004146781237227448,
+   "chg_5d": -0.01576668633183731,
+   "chg_1m": -0.03879047870164687,
+   "chg_3m": -0.07125273824429834,
+   "vol20_ann": 0.05598881265396427,
+   "ma50": 1.1130652403831482,
+   "ma200": 1.1461075538396834,
+   "dist_ma50": -0.029784080034083726,
+   "dist_ma200": -0.05775543267078287,
+   "rsi14": 22.413712844883335,
+   "from_high": -0.10139310785528088,
    "from_low": 0.0,
-   "z_1d": -1.039816060337415,
+   "z_1d": -1.404416249348237,
    "trend": "bajista",
    "flags": [
     "en mínimos de 52 semanas",
-    "sobreventa (RSI 23)"
+    "sobreventa (RSI 22)"
+   ]
+  },
+  {
+   "ticker": "DX-Y.NYB",
+   "name": "Índice dólar",
+   "group": "Macro",
+   "key": false,
+   "level": false,
+   "fuente": "Yahoo",
+   "calidad": "sin contraste",
+   "last": 105.20899963378906,
+   "date": "2026-12-04",
+   "chg_1d": 0.001608898674683168,
+   "chg_5d": 0.011527713421139785,
+   "chg_1m": 0.03643973421056956,
+   "chg_3m": 0.061002377453431844,
+   "vol20_ann": 0.05495393245535388,
+   "ma50": 102.62058029174804,
+   "ma200": 100.33524520874023,
+   "dist_ma50": 0.025223199232378146,
+   "dist_ma200": 0.0485746998964256,
+   "rsi14": 74.00742010668338,
+   "from_high": 0.0,
+   "from_low": 0.09342130844986762,
+   "z_1d": 0.5263134988739723,
+   "trend": "alcista",
+   "flags": [
+    "en máximos de 52 semanas",
+    "sobrecompra (RSI 74)"
    ]
   },
   {
@@ -300,21 +329,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 91.45999908447266,
+   "last": 90.80999755859375,
    "date": "2026-12-04",
-   "chg_1d": -0.015924287906777912,
-   "chg_5d": -0.04170162673012345,
-   "chg_1m": -0.03339678260814172,
-   "chg_3m": -0.050062315703525595,
-   "vol20_ann": 0.36706773962041206,
-   "ma50": 101.40599990844727,
-   "ma200": 95.70349994659423,
-   "dist_ma50": -0.09808098961554734,
-   "dist_ma200": -0.044340080190270914,
-   "rsi14": 39.61372800226349,
-   "from_high": -0.2272074333446512,
-   "from_low": 0.5522743028983672,
-   "z_1d": -0.5427965887792774,
+   "chg_1d": -0.02291806355562942,
+   "chg_5d": -0.048512204153127625,
+   "chg_1m": -0.04026638213267131,
+   "chg_3m": -0.05681347413850757,
+   "vol20_ann": 0.3710661480813045,
+   "ma50": 101.39299987792968,
+   "ma200": 95.70024993896484,
+   "dist_ma50": -0.10437606473895789,
+   "dist_ma200": -0.05109968243019192,
+   "rsi14": 38.63379539011201,
+   "from_high": -0.23269963050780562,
+   "from_low": 0.5412423689866397,
+   "z_1d": -0.7811870014060415,
    "trend": "bajista",
    "flags": []
   },
@@ -326,21 +355,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 3672.60009765625,
+   "last": 3668.39990234375,
    "date": "2026-12-04",
-   "chg_1d": -0.02606799629616341,
-   "chg_5d": 0.00906693018863547,
-   "chg_1m": -0.09830589303799409,
-   "chg_3m": -0.17960058581532423,
-   "vol20_ann": 0.345709948575805,
-   "ma50": 3981.4959912109375,
-   "ma200": 4383.225498046875,
-   "dist_ma50": -0.07758287192466551,
-   "dist_ma200": -0.16212385164926446,
-   "rsi14": 41.973273606957626,
-   "from_high": -0.3094539400773938,
-   "from_low": 0.044717585389842274,
-   "z_1d": -1.6225516925901136,
+   "chg_1d": -0.027181840583011097,
+   "chg_5d": 0.007912903592360632,
+   "chg_1m": -0.0993371219386816,
+   "chg_3m": -0.18053884146042842,
+   "vol20_ann": 0.3466134237116405,
+   "ma50": 3981.4119873046875,
+   "ma200": 4383.204497070313,
+   "dist_ma50": -0.07861836101338471,
+   "dist_ma200": -0.16307808481313857,
+   "rsi14": 41.7839724731318,
+   "from_high": -0.31024368800715163,
+   "from_low": 0.04352278666731291,
+   "z_1d": -1.6918807623189032,
    "trend": "bajista",
    "flags": []
   },
@@ -352,25 +381,25 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "ok",
-   "last": 50630.03125,
+   "last": 51428.73046875,
    "date": "2026-12-04",
-   "chg_1d": -0.040387100175111934,
-   "chg_5d": -0.15559595320485942,
-   "chg_1m": -0.2581601429593974,
-   "chg_3m": -0.4008082552280988,
-   "vol20_ann": 0.4590637906230585,
-   "ma50": 70702.295625,
-   "ma200": 71052.4810546875,
-   "dist_ma50": -0.2838983401820766,
-   "dist_ma200": -0.287427680237778,
-   "rsi14": 16.182201149478743,
-   "from_high": -0.4776603508000433,
+   "chg_1d": -0.025249008128357397,
+   "chg_5d": -0.1422753046523343,
+   "chg_1m": -0.2464574657216474,
+   "chg_3m": -0.39135588147648737,
+   "vol20_ann": 0.4493990429839639,
+   "ma50": 70718.269609375,
+   "ma200": 71056.47455078125,
+   "dist_ma50": -0.2727659945184493,
+   "dist_ma200": -0.27622738400853364,
+   "rsi14": 16.878315932178438,
+   "from_high": -0.46942033475742717,
    "from_low": 0.0,
-   "z_1d": -1.7338775752465798,
+   "z_1d": -1.083977032298932,
    "trend": "bajista",
    "flags": [
     "en mínimos de 52 semanas",
-    "sobreventa (RSI 16)"
+    "sobreventa (RSI 17)"
    ]
   },
   {
@@ -381,25 +410,25 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "ok",
-   "last": 1541.77001953125,
+   "last": 1574.3800048828125,
    "date": "2026-12-04",
-   "chg_1d": -0.042946536936622315,
-   "chg_5d": -0.06822124199543,
-   "chg_1m": -0.20015619213405678,
-   "chg_3m": -0.42215791069186615,
-   "vol20_ann": 0.410144649147738,
-   "ma50": 2032.9444482421875,
-   "ma200": 2085.989680786133,
-   "dist_ma50": -0.24160740306290118,
-   "dist_ma200": -0.2608927868951808,
-   "rsi14": 22.671514535721315,
-   "from_high": -0.5404180382366743,
-   "from_low": 0.0,
-   "z_1d": -1.6009121934646147,
+   "chg_1d": -0.022703894379175527,
+   "chg_5d": -0.048513184850393354,
+   "chg_1m": -0.18323869177562035,
+   "chg_3m": -0.40993596978683833,
+   "vol20_ann": 0.39220892283182635,
+   "ma50": 2033.5966479492188,
+   "ma200": 2086.152730712891,
+   "dist_ma50": -0.22581500787262976,
+   "dist_ma200": -0.2453189156745934,
+   "rsi14": 24.28506136501278,
+   "from_high": -0.530697417877549,
+   "from_low": 0.006111485642615211,
+   "z_1d": -0.8463299707818878,
    "trend": "bajista",
    "flags": [
     "en mínimos de 52 semanas",
-    "sobreventa (RSI 23)"
+    "sobreventa (RSI 24)"
    ]
   },
   {
@@ -410,25 +439,23 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "ok",
-   "last": 66.41999816894531,
+   "last": 67.4000015258789,
    "date": "2026-12-04",
-   "chg_1d": -0.03451782628267264,
-   "chg_5d": -0.06900850679940818,
-   "chg_1m": -0.14950924219022466,
-   "chg_3m": -0.44003778448026787,
-   "vol20_ann": 0.4188235322597409,
-   "ma50": 85.3244415283203,
-   "ma200": 87.10120670318604,
-   "dist_ma50": -0.22155953230705128,
-   "dist_ma200": -0.2374388291165228,
-   "rsi14": 28.844317559546553,
-   "from_high": -0.5474021979722159,
-   "from_low": 0.06802070137653415,
-   "z_1d": -1.2646770534190863,
+   "chg_1d": -0.020272481546350307,
+   "chg_5d": -0.055272059738803114,
+   "chg_1m": -0.13696055473656754,
+   "chg_3m": -0.43177574193143375,
+   "vol20_ann": 0.40723352645357774,
+   "ma50": 85.34404159545899,
+   "ma200": 87.1061067199707,
+   "dist_ma50": -0.21025533516020944,
+   "dist_ma200": -0.22623104092395163,
+   "rsi14": 30.13070822751348,
+   "from_high": -0.5407242790087166,
+   "from_low": 0.08377896547586894,
+   "z_1d": -0.7427507751379183,
    "trend": "bajista",
-   "flags": [
-    "sobreventa (RSI 29)"
-   ]
+   "flags": []
   },
   {
    "ticker": "SMH",
@@ -646,21 +673,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 10.736000061035156,
+   "last": 10.72599983215332,
    "date": "2026-12-04",
-   "chg_1d": -0.010141956439258193,
-   "chg_5d": -0.015226596927667702,
-   "chg_1m": -0.008130108520979284,
-   "chg_3m": -0.16981132632040052,
-   "vol20_ann": 0.3554902428797083,
-   "ma50": 11.270720024108886,
-   "ma200": 11.298790011405945,
-   "dist_ma50": -0.04744328329777736,
-   "dist_ma200": -0.04980975394733966,
-   "rsi14": 46.911121482324056,
-   "from_high": -0.17109324125280645,
-   "from_low": 0.16127638658006394,
-   "z_1d": -0.4531531744247059,
+   "chg_1d": -0.01106397645973678,
+   "chg_5d": -0.016143880773744623,
+   "chg_1m": -0.009054002511236559,
+   "chg_3m": -0.17058461960511606,
+   "vol20_ann": 0.3558685451721696,
+   "ma50": 11.27052001953125,
+   "ma200": 11.298740010261536,
+   "dist_ma50": -0.048313670215243354,
+   "dist_ma200": -0.050690623696806214,
+   "rsi14": 46.73866342143549,
+   "from_high": -0.17186534047617152,
+   "from_low": 0.16019469604403103,
+   "z_1d": -0.4943499890299916,
    "trend": "bajista",
    "flags": []
   },
@@ -672,21 +699,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 21.940000534057617,
+   "last": 21.93000030517578,
    "date": "2026-12-04",
-   "chg_1d": -0.021845731807907942,
-   "chg_5d": 0.003659648740731214,
-   "chg_1m": -0.02228163939840999,
-   "chg_3m": -0.13553974548693715,
-   "vol20_ann": 0.29689611292564444,
-   "ma50": 22.936600112915038,
-   "ma200": 21.71362504005432,
-   "dist_ma50": -0.043450187645563854,
-   "dist_ma200": 0.010425504428012822,
-   "rsi14": 43.66354230860134,
-   "from_high": -0.13656038308508278,
-   "from_low": 0.22604079199892047,
-   "z_1d": -1.1888609154297172,
+   "chg_1d": -0.011271415534726659,
+   "chg_5d": -0.014382008756144704,
+   "chg_1m": -0.04235804932370335,
+   "chg_3m": -0.13491124358301343,
+   "vol20_ann": 0.2911130589495385,
+   "ma50": 22.87600009918213,
+   "ma200": 21.725575037002564,
+   "dist_ma50": -0.04135337427455987,
+   "dist_ma200": 0.009409429569760208,
+   "rsi14": 43.41039414510802,
+   "from_high": -0.13695393794308697,
+   "from_low": 0.22548196391140873,
+   "z_1d": -0.6121172654495599,
    "trend": "lateral",
    "flags": []
   },
@@ -698,25 +725,23 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 60.060001373291016,
+   "last": 59.63999938964844,
    "date": "2026-12-04",
-   "chg_1d": 0.022471904274870225,
-   "chg_5d": 0.02456503697790069,
-   "chg_1m": 0.01693193323311082,
-   "chg_3m": 0.043432938505106655,
-   "vol20_ann": 0.2022085396298712,
-   "ma50": 56.77240005493164,
-   "ma200": 54.75129999160767,
-   "dist_ma50": 0.057908443454537384,
-   "dist_ma200": 0.09696028007548807,
-   "rsi14": 60.209899705009725,
-   "from_high": -0.003980064126137273,
-   "from_low": 0.23886142616329975,
-   "z_1d": 1.639499707645347,
-   "trend": "alcista",
-   "flags": [
-    "en máximos de 52 semanas"
-   ]
+   "chg_1d": -0.0003352406606574876,
+   "chg_5d": 0.017053206180225988,
+   "chg_1m": -0.006993039860790917,
+   "chg_3m": 0.055201679168709106,
+   "vol20_ann": 0.1831282138205028,
+   "ma50": 56.89200004577637,
+   "ma200": 54.75979997634888,
+   "dist_ma50": 0.04830203441012748,
+   "dist_ma200": 0.08912011028906885,
+   "rsi14": 58.37110646867585,
+   "from_high": -0.010945271239845566,
+   "from_low": 0.2301980188281436,
+   "z_1d": -0.024239081644996933,
+   "trend": "lateral",
+   "flags": []
   },
   {
    "ticker": "IBE.MC",
@@ -726,29 +751,155 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 23.90999984741211,
+   "last": 23.93000030517578,
    "date": "2026-12-04",
-   "chg_1d": 0.008435291887903595,
-   "chg_5d": 0.03015944810647353,
-   "chg_1m": 0.05006584834124328,
-   "chg_3m": 0.202716340883895,
-   "vol20_ann": 0.15707553704491087,
-   "ma50": 22.19379997253418,
-   "ma200": 20.679524965286255,
-   "dist_ma50": 0.07732789684514607,
-   "dist_ma200": 0.15621610687618315,
-   "rsi14": 71.41129223716469,
+   "chg_1d": 0.009278837165674902,
+   "chg_5d": 0.03102116540731803,
+   "chg_1m": 0.05094421713182684,
+   "chg_3m": 0.2037224001700111,
+   "vol20_ann": 0.15750791824692742,
+   "ma50": 22.194199981689454,
+   "ma200": 20.679624967575073,
+   "dist_ma50": 0.07820963697355121,
+   "dist_ma200": 0.15717767332324373,
+   "rsi14": 71.63359723809157,
    "from_high": 0.0,
-   "from_low": 0.3500847590881775,
-   "z_1d": 0.8828430779062875,
+   "from_low": 0.35121409047144136,
+   "z_1d": 0.9711290695800169,
    "trend": "alcista",
    "flags": [
     "en máximos de 52 semanas",
-    "sobrecompra (RSI 71)"
+    "sobrecompra (RSI 72)"
    ]
   }
  ],
  "titulares": [
+  {
+   "title": "NATO Split on Countering Russian Hybrid Attacks as War Creeps Toward Its Borders",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaHRYd0hWc3FwdkQyRzBUX0xJUTdpaDNfSHRaWGc4MERWVS1fXzJoTzFuc0tQSGpjaUExcF82Mk1jRHdVcW1tQlAtZjFqNHN6Y3FWZnZKclNMNlhvUE5NbU5GRDJDZlFuSGZNY0JieUVpNEM0bUNDUGZzVFduYlMxbUk1cXlaWllhX0NQb2pwQXIzTEZaRzhWS0Nob21VZVJCYXpJakg0YklRSnRaOGhNckF4SWRTaV9CTnBDaDVUSQ?oc=5",
+   "source": "WSJ",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T10:36:09+00:00",
+   "category": "geopolítica",
+   "score": 3
+  },
+  {
+   "title": "Crypto Plunge: AI Goes From Bitcoin’s Protector to Its Predator",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMDFUTTBSNUxvZVZibU1KS3ByclJYRDJSNFZrUkVCcUdlcW9kbEVEMDlzYm9hUFFVOWotRld4WHpiSVAzd3ZjX25FRVhHNFpIT1NhVFhFVVYxaEVVRm9HUXBhLVNIb2RmaGpZRmpRXzRubnZFT09BUWxYQzVtV1dTLTFMMHBGeUM0UU42c2hGcnRVcnpCdVBMUUJZSW8tT2JTZmZ3anprV3A1RXNwWHF0LVhDYnZWT00?oc=5",
+   "source": "Bloomberg.com",
+   "feed": "Google News · crypto",
+   "published": "2026-12-04T10:30:25+00:00",
+   "category": "cripto",
+   "score": 3
+  },
+  {
+   "title": "Adiós a Warren Buffett: el legado del Oráculo de Omaha",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbGdVWU5XWEloR1RjdHBNM3E1UTZBYzFTQWxfa0dNeW4yRTBrdkVJZm01aXV2WkgxLVBjYTA0a1doRTI4WW5yV0JVZGpBSFI5OU0yZ1BjUUg4SGVlZU9FRi0xb3kwNWZjWjZqMVBHaEc2NHNYOHFlZWNsYW0wdU9sZGFFWmp5Zkk2aERtTzE1S3g0OGJ0Ul92ZFVjMjVFM0MtTHdHQjBB?oc=5",
+   "source": "www.ocu.org",
+   "feed": "Google News · mercados ES",
+   "published": "2026-12-04T10:27:01+00:00",
+   "category": "geopolítica",
+   "score": 3
+  },
+  {
+   "title": "Bolsa india, rupia, swaps y tipos interbancarios a las 15: 30 horas (hora estándar de la India)",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeVFEVlNPZkNLSklfUEtIUjdVTllrTDBsVWYzZENTdDJPVm1tRl9hRFYxOGZrVVUxU0pHRXF4QmZBRk5hMVJMcGQ4ZDBxdVl6RW03em5MWnYtcmFWamg0VXF6QmRXNVhoRWY3RDlMbThzVHpuSlhFZUpoOWpZVGZXNUpLMGRZSU9HRWEzdU56RFhFS2REREJEbWwzSEpzNnBxX3EtcWlVc29VSGo4Z2E1bHcyTE82ZGRXenVTY1I3MHYzdHRPem1RakUxWGVpVUZIRVNHeFlxdGFGellOYUhF?oc=5",
+   "source": "MarketScreener España",
+   "feed": "Google News · mercados ES",
+   "published": "2026-12-04T10:13:32+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkxoVnZZb3p2UFlpUkN1Tm96aHhlYzNhX01LTHlrLXVkWkxjX2pZcFpObEtXU1dtdHBtNDVLTmhweXdvWW1kcw?oc=5",
+   "source": "Bloomberg.com",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T10:12:00+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "Fed rate decisions since the 1980s: What happened to stocks next?",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUNYQ0dQQl8yckRMZVZNTExWWWt1eGVQckp6QlZUbnhMb08wcXlCQlBDbGl2SXUyUzg3X21QUkpqbVRCd01jYkMxdkkyQm9sMVhuZ0NqOV9KeVNfNFg4WlRhejdJcURZRUNpU1kySE9HRVZFYTJWWmtvazBKU0dfUk1YUlhabUtUajkyRnNTb1NTQ1JuSHQyMlpvbXVGTDRGZ1h0NUc1b3J4Vy1CcjJWcC1Wc1p4bGk1MHNsV3hEYy1ac2Jjcnc?oc=5",
+   "source": "KVIA",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T10:11:34+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "Wall St Week Ahead Fed interest rate outlook set to test US stock market's rebound",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+   "source": "Reuters",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T10:02:26+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+   "source": "Reuters",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T09:42:03+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "Según se informa, la empresa de tecnología financiera MoMo, respaldada por Warburg, estaría barajando la posibilidad de salir a bolsa en Vietnam — Bloomberg News",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBWS2pwS3pVYzl2VlFuYS04Q1owNTU5MmNJLUVVZnRQU25TZTFSVkpoMXpFUDYtYlJkSkExN0UtRXk2NWlRSnFKWnk4N1RvUnZ5WDBoVHpLbVA0RXJxSXNwSUhjSDEzcmFiT3U0QkR1WUt4WHZpWWFj?oc=5",
+   "source": "TradingView",
+   "feed": "Google News · mercados ES",
+   "published": "2026-12-04T09:30:13+00:00",
+   "category": "geopolítica",
+   "score": 3
+  },
+  {
+   "title": "Inflation Fell All 8 Times Gas Price Gains Faded",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQQVpUT3NjOWt6WUMxZkhxMHhCWU5QenB2WFVBVU1XTmJnU2U5Tk5Scy03T1pObUcwSmdfVlZhWDN6TkZid29vbnJkd1F3dTBhaUFUS0VSZkh2cVV6X1A1QXkxUk1PWm4xZjFxRjl1SVRRbmNrdXNna3ZJR1NiQnVLbjZDSGJOMGxZRVdKWG01LVV2OTZYV1ZnX2ZtUllwcWJzQ0hYMzcyZVVNelBISG1remxGVXRzZw?oc=5",
+   "source": "Trefis",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T09:28:28+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FNTl0azRJWkpTSEtaN2RBVzhDRHpmcDdoRkNBb0NKcFc2TTZBTGFIOUlDVkYxdDNSdmo1cHozVDlPU0ktLU5tc3luYklTWFNSOVZGWDdEUkU0Ty1mVnd5eVVua0dhZS0tNW9kYlUxONIBdEFVX3lxTE9aUzhwMjhEM2xnbUhpdGV1UFVzN2g4enNvSWRnVkl1bTZDTndyNGFYcW5VS01MUktJdUlIYzNhUGd6Qjk3OC1pUFlneHczQWthVXd2d1Bic1gtOVVFR1RfZEVoUnJQRjZhMXBxSDFzS1JXS3I5?oc=5",
+   "source": "CNBC",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T09:13:38+00:00",
+   "category": "resultados",
+   "score": 3
+  },
+  {
+   "title": "Fed holds interest rates steady as inflation hits 3-year high - ABC News",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE9meWdub2FOS2dVY0pKYUxReEZrZGJhMnIyNG9JTEJpZlhISXFXMlZGZk1kSjRPWlRPejV6aTdXSHZnWWFkeHBvZVEydk9Sa1dLallzVGtIenB2OV9yR2daTDNrb2psQW5uZ2JSYnlOMUxmYzExZ1NBT1V3OGVlaERaZ1pPaVYwTDUyNVJCR1lJUkpoRFhhMzJha09TOVXSAaQBQVVfeXFMUGc0WHV5TzVaUnlTZjZ2Y1h3RHdSSnc0LWZoTzF3Uzk4WFkyQVByY1kxNkNoeDREX3Z6TDRSOUsyMmFvbHBGUWNlWUlXZGxJZFN6RFB5NWREWWtlRXUyMXJyUUlMTXo0cmh4NlpfT1pMUklyOGJLb1F5SDdteTItMzl5NVQybXk5U2ZQWkRGYmhnU0dJZ2hoTEFjb3FLaktRcjZNbDc?oc=5",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T08:54:54+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "Bitcoin plunges to two-year-low as investors rattled by AI warnings",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVk0xYUhhakt2SnJEU0NVTkFEZlFlM3ZuSGgyZlZXZlVRUGR3X2FWUDR0ODREcjVyZ2Q3VkJudHR6cDNOV0hvb0tzNkxKdW1TYWtQNDJ1Wm1nNEN3Q29oeUJXTXdZeDBoQmtiM0YwcGVnNlZublNTUlZfQTRFc2lIX1NJXzVwSzhjQnBkZUtCX291LU5xNWlobzlWMFo0RFU?oc=5",
+   "source": "Yahoo Finance",
+   "feed": "Google News · crypto",
+   "published": "2026-12-04T08:48:40+00:00",
+   "category": "geopolítica",
+   "score": 3
+  },
+  {
+   "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5",
+   "source": "WSJ",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T08:43:00+00:00",
+   "category": "macro",
+   "score": 3
+  },
   {
    "title": "Coinbase CEO Suddenly Declares ‘Code Red’ As Massive $1 Trillion Crypto Crash Accelerates Bitcoin Price Panic",
    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNQ3dsbkFWNmkyU1kzNEw2MWktRi1vMG1zTWQwSXRHeXQ4Q0FVMnZZZTE4Vkc1aUhUMEhBYWU5aDNheXZzQV9qNVNYRlFTRjBxNzFoQmZtOEhVOEtKT3ZndUF1Ujc1cTllVFV1MXEzajBxem9Yd2pGQzNWUkItZy11Q0VxcWs5SVNZNkl0WE04aGlERmItRHFpeWNudDB6QTduLTViMlljbGh0N2VnWnBzbkpSanJacHQ2TUYwSGFNVHVaVVVLZGhEWV9VSU9pOUpTUXJvMnJVREJuSzY5UE9EVDhOZlNNREYzNUVGRXdfNVg2eFBn?oc=5",
@@ -759,20 +910,11 @@
    "score": 3
   },
   {
-   "title": "Bitcoin plunges to two-year-low as investors rattled by AI warnings",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSXdydlQyZ0ZTTFV5d3JfWW5aN0tWSy0yZ3dzZGRnTGZWZ2I0WDFicXFaZTl0SktmR3h4b2k3TEV1T0pFVTFzYVdxc0Q5RGd3eDlOemJmVERiVGhHeUxXZlFRdXA5NndacnN1bUJDX0gyRlhKaVNlZkdhWlhrMnZMTkdYb1FpbElmclE?oc=5",
-   "source": "Yahoo Finance UK",
+   "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+   "source": "Reuters",
    "feed": "Google News · crypto",
-   "published": "2026-12-04T08:22:13+00:00",
-   "category": "geopolítica",
-   "score": 3
-  },
-  {
-   "title": "S&P 500 Could Plunge 20% to 6,500, Fund Manager Warns — But He’s Buying Nvidia and 5 Other Stocks",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSlBPMXRzX2tuVS1ENGhHR3BQeDVxdWtKOEd1X3pqM1gzdjNYSGVnNXBaU0plQUJ4V1BBZ1AyeXZDWVgzdFVydGczQnVqQUFYZEJrVW93X3BoWE5yc1FMNjNtRDFwcncyVE0yM1AyZHZ4ckw5b1pNaklLQ3R3cFFISHhKWmk5VnlMZkNPQmpTOFQ5ZUVrYnJWZGNTbjFZZlQ3ZkN2czJsVzNnV0RkNEhtMzFITTdRanAtYnBOT2VsaFd0ZTFKX3JSeFplXzMxTV9Zelk4c0FoSk5aNTdQdnNCcQ?oc=5",
-   "source": "Benzinga",
-   "feed": "Google News · markets",
-   "published": "2026-12-04T08:12:57+00:00",
+   "published": "2026-12-04T08:13:30+00:00",
    "category": "geopolítica",
    "score": 3
   },
@@ -786,12 +928,12 @@
    "score": 3
   },
   {
-   "title": "Deutsche Asset Mgmt Forecasts Fed to Hike Rates by 25 bps in Dec, Says Deteriorating Financial Conditions Complicate Outlook",
-   "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxONjBCUFpBQ05MbGY4MElUdGtQMDBvMENJdkJaME5SZWNNRmdNSGI2cmV4eVB5UTlCLXFuWng2VFp1aWQ0S0N1MWo3bEY5ejk4d3FwR0oxZnpsOHlCTGZFY09lcGwzbjYtcW91N0psV1FKYVZ0S2tJVWhiVVhJTXlROGN5RG1rZmVRRVBMUVl3b285WXAzakZuX1lxRGg5R3o2Y0hYdkRJa3VVVW9PZmozMWJkREVWX2xsS2hlU2dTRjBheU1GaXN5SVEwZVZNRzl3YUhLVWxmejR3TThzaHNCQVVuZTI1VE1HSEZ6QWlWOHJNWktndENaNVJiM3M3UzVDQzAzOEVmcHFXOUdE?oc=5",
-   "source": "TradingView",
+   "title": "Amundi is bullish on China's economy, but wary of its stocks",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5",
+   "source": "Reuters",
    "feed": "Google News · markets",
-   "published": "2026-12-04T08:11:20+00:00",
-   "category": "macro",
+   "published": "2026-12-04T08:01:48+00:00",
+   "category": "geopolítica",
    "score": 3
   },
   {
@@ -822,24 +964,6 @@
    "score": 3
   },
   {
-   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
-   "source": "Reuters",
-   "feed": "Google News · markets",
-   "published": "2026-12-04T07:06:00+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
-   "title": "Wall Street NFP Preview: The Jobs Market Isn't Breaking, but the Fed May Be Pushing Its Luck",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQamxEZ0tZaVZ1MlY4N0l6MnpsejhRcjFyRUlPRk1wSEdUSTlRbk54ZFdPOVlKOFRPdEQxYWRRSjFTNEpTcnVVSmVLRFpkMUZocEJaOGE4UmlPeWRhb01EQzJ1Y2tqY1g4aE5kUFFfU0lCNDNhRHFrUm5sRTdNd0poaU13?oc=5",
-   "source": "The Dark Side Of The Boom",
-   "feed": "Google News · markets",
-   "published": "2026-12-04T07:01:57+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
    "title": "Ask Ethan: Did the Universe begin with inflation or the Big Bang?",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ud1VyY3I3U0ZxLThvdUJVRHFENkpRNm91cHo4a2xUSm5lS1NyejJfWWRWR0xvTkZiQnhuWDE1NmVDMlRjOGxUb0VoaUpGQ3A2bnpFRzRlZzZta05SRG9VYU1QQWZKTDRuMnExekJJT2Vtejl6bEVoTU9KWG5lUlk?oc=5",
    "source": "Big Think",
@@ -849,12 +973,12 @@
    "score": 3
   },
   {
-   "title": "Zero Debt at 15x Earnings: Inside the Payroll Stock Wall Street Missed",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeTRPdndhalp0a21pb01MY0ZZRzZyVVJacnY5WF9WR2F2SUt4VE1oUm01Y1BCSXVwNXlGRWd2aUw5ZHdKRE01WU5qUkZqUGh3ZHVRRF9YaTFpaVVRWEZyRnlVRzNuT3dfaTJxbjJ2T1NHMTdrRlNLLVBraWVxNzRScklHMDdZMVpmVGpmOUR2Sk13SDBndFFpci0tUWs3Y0hwV2tDSm1qRUFFTEItRTk1dG9ucU05eFEzTklrVVVrYzVlMzly?oc=5",
-   "source": "Investing.com",
-   "feed": "Google News · markets",
-   "published": "2026-12-04T06:48:09+00:00",
-   "category": "macro",
+   "title": "¿Qué nos revela el reciente desplome del precio de Bitcoin?",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPM2FILUFOZ0thNXo5SmxwZE9LcmZKZEFiYjZrVkZiYmhXUndJU1JmZkFLUnd1ZzB5bVQ3LTJIVHFoQXdMbkNveUl6dVE0b0lGMTJ5MjZEaUtZRGhIRnJzUUdZcUZBWUhyWGJzVVlqUGhSc214anpxaEFQZGNDMlozTTYyYldSbzhaQ1I4cTdtRDdNNnFuX3ZQTnRPakF4M0nSAZ8BQVVfeXFMTzNhSC1BTmdLYTV6OUpscGRPS3JmSmRBYmI2a1ZGYmJoV1J3SVNSZmZBS1J3dWcweW1UNy0ySFRxaEF3TG5Db3lJenVRNG9JRjEyeTI2RGlLWURoSEZyc1FHWXFGQVlIclhic1VZalBoUnNteGp6cWhBUGRjQzJaM002MmJXUm84WkNSOHE3bUQ3TTZxbl92UE50T2pBeDNJ?oc=5",
+   "source": "Estrategias de Inversión",
+   "feed": "Google News · mercados ES",
+   "published": "2026-12-04T06:50:00+00:00",
+   "category": "cripto",
    "score": 3
   },
   {
@@ -876,15 +1000,6 @@
    "score": 3
   },
   {
-   "title": "Soft-Data Stress Signal Flashes, Making Fed's Pivot Timing a 33% Downside Risk for US Stocks",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2ejc0UlcxZjJrT3V5dVhIaUhjOG9EQk1LSXR2ODJkVGdub1Z6cVVfeUZ0X1I3SUFUWVhXUF9TM0ZVU3ZZc0VwTjFhWGE0Ni1lVHNaLW9HSVFPVzlwZld1UkVnUDBienBqY0ZsMlNkTWViYWE3NkE?oc=5",
-   "source": "BigGo Finance",
-   "feed": "Google News · markets",
-   "published": "2026-12-04T06:35:00+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
    "title": "Asian Markets Turn Lower as Crypto Crash Revives AI Fears",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPNWNObzZJMTluRTBqM0hueUNScWRfaWxxY2VTeWhvWFNGcTJ6NEZEN25Qc2Vvd0x1S012QXBwM3liaENEWnd0VEhKal9NUGxjWlUwTHVuQUVtZWlRQ0E4OVB0Rk8wS2VFcFY1dUczOW9sMXNEY25oZHZLZXIySDNZV05jZUtzOE54eFpIWU16cmVaTl9fQ19ENWdCSENuUQ?oc=5",
    "source": "WSJ",
@@ -894,29 +1009,11 @@
    "score": 3
   },
   {
-   "title": "La bolsa y la rupia indias suben tras elevar los tipos el banco central en 50 puntos básicos contra la inflación; la renta fija cae",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVlpZTUpDem1vRk9kemlmTFFEWWdQX0hoc3RVLUFWalRlaGZrbk5pRHAwQmdNTnZjT1dSc19YMDc2eEEzeU5ac2hkdGJpNTFXU2hRcDFPT044TWFKMEsyVTJRcDByX0lXdmFIZmdvYVl6SUFGc0ZlSTV0RWdIRnhfYjE3djJUdThfblJDRVNjLVFhblExOFFZZXBXbHVyeDhHcDF1dDBzb0FMdnlJaGlVLXR5N3hBRy02akVYcG42bHNEMU9YbUZhLU5xMVNFd0IyTFl3bjFRcjRuZFVpYmE2NF9fbS1VLWdFcDhz?oc=5",
-   "source": "MarketScreener España",
-   "feed": "Google News · mercados ES",
-   "published": "2026-12-04T06:13:41+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
    "title": "La bolsa hoy: IBEX 35, Euro Dólar, empleo EEUU, cripto-crash y datos macro",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOckFEVjZCTnJrWHpyZ2dTdURRaFA1MGdYUzdqa2drX1JUZUpMeHFIQ3hPVmNqS0JhQXZqNHMtaXJ0Tk42SXRnbXB6NHM0N0dReFpnNTVkSU1SU0pjb1dURllwVTFDQW9pdUYzYnpnRHdCakpvaFJBRXBiTloxVUFJSjViYV9WdTRVNzdJdzZxdGlueWVoY1YyVXFrNzJKeDd3eFJpaGdhUHQ0bEtvV3djNVNQSkNNaVBKLUV3TG5OSUpRVEk?oc=5",
    "source": "Investing.com España",
    "feed": "Google News · mercados ES",
    "published": "2026-12-04T06:12:00+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
-   "title": "Traders Eye Jobs Data as Test for Rate Volatility And Fed Path",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdi1mZ1VNZmpwVWJwc1dvbjJEZmJfX0U5bHJReFByNUZDMVdQb2VhMUZpcEtoVVJJRnNVWW0wVk1LVS16eU1BVERpUHppNlFIM0xFMHNVYnNMeDh4VjJ6WGE0dlEtM3R2NXh2OUJqNlA2V0RBQkxoVnZZb3p2UFlpUkN1Tm96aHhlYzNhX01LTHlrLXVkWkxjX2pZcFpObEtXU1dtdHBtNDVLTmhweXdvWW1kcw?oc=5",
-   "source": "Bloomberg.com",
-   "feed": "Google News · markets",
-   "published": "2026-12-04T06:05:00+00:00",
    "category": "macro",
    "score": 3
   },
@@ -939,20 +1036,29 @@
    "score": 3
   },
   {
-   "title": "Fed rate cut bets could turn the Japanese yen around by Q2 2027: Economist",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGV1akU1dk5vY2hmZFBPSDVabzFBYW52VG80UGwwTnRxbnZWVGNVVVFDTUUxNURUaDhhQWcxdmpmbkJRQTNSSEhUcjdGLU9qQ0NCdVlpbWNJdXQ0b0lSRzJYUXQwTkJRdTRtRHpQWnlJNFdMUTJTQTJDb0VVZWI2ZTBBdkpJNnZlV3J2YzBtLXprR2FtS3JIMDdpTll5c21wZEx4djZsc1RxY3o4Q0lIdg?oc=5",
-   "source": "CNBC",
+   "title": "VIEW India raises policy rate by a surprise 50 bps as inflation risks grow",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFBHT2w1Z1J1SVlLdUxLemlyMUR6ZDZmNF9YQXdiTEVYN01GSFVXVnM3UEdwYzBnLUNtYTRhUFNGSGtMeHZwc2Vjem5LWm91R2JnQW1SNG5WUTZsMm9XU0VMZGU2cWlqbEYxNGYwRnpoa1dSZEsyMGExT1RLc1ZvcWUzLVIzRlZhTWR4XzViX1g3TXFlRUhucTM4bUZTR0RNZVNBZ2gxM0kyT0J0Z0FQTjFGNTB2ejhP?oc=5",
+   "source": "Reuters",
    "feed": "Google News · markets",
-   "published": "2026-12-04T05:38:23+00:00",
+   "published": "2026-12-04T05:41:57+00:00",
    "category": "macro",
    "score": 3
   },
   {
-   "title": "\"No asumir riesgos también tiene un coste\": dónde buscar rentabilidad cuando la inflación sigue acechando",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWTBTMG9kU0ZkeGNsRXFkMmdCcGZEa29fMDY2YkxkYk5lSDdfZXpsQ3VsMGU0R3YzZ3ZvOWdJbnNWeXMzQjI3ZDYwcmdYNnRrVkY2dnRiQ3FCT0xvbEJNbWtSNC1aVkhDTkE1TnJ1d0ZmdS1WTmRNV0Jkd05hY2ZtM1dZZ1hTcUdCay1Ra29vWC1XeGJ3ZUZUV0IyV0NEaVXSAZ8BQVVfeXFMT1kwUzBvZFNGZHhjbEVxZDJnQnBmRGtvXzA2NmJMZGJOZUg3X2V6bEN1bDBlNEd2M2d2bzlnSW5zVnlzM0IyN2Q2MHJnWDZ0a1ZGNnZ0YkNxQk9Mb2xCTW1rUjQtWlZIQ05BNU5ydXdGZnUtVk5kTVdCZHdOYWNmbTNXWWdYU3FHQmstUWtvb1gtV3hid2VGVFdCMldDRGlV?oc=5",
-   "source": "Estrategias de Inversión",
-   "feed": "Google News · mercados ES",
-   "published": "2026-12-04T05:30:00+00:00",
+   "title": "Dollar heads for sixth weekly gain as bets on Fed tightening grow",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVkxLcU9neHJPb2VjaWJmdkxVbUFxcFRIRXRkZUJiWm16ZTFYUGJ4T3l0QUx2ZWJ2UkVHQ1hQWGFUZG1KeFpUVDZscFJ3c2J1MkV1eUZRNVpIRUxqU2FqWFBPS3JlenBGY0NXUnFMRndTQTlBcW0tamJuTmFWU081T2VmRG9lOXB0T0tUZTZiS3ZTU2xyajZGRk9wcXpzX0FVbTk5NdIBqgFBVV95cUxPQjJUOGt4NFlCVGJSNlYwdVgydGtBVGxJM0k4dGJKSkZKUkdJRzNfNjRUeDUyR0dWeWFJRENZZWU5RjZ1TlF3NHpkaDVEZU5fbXdvOTBKYjdvcU4tS3I2RGhzUHdFdXA1bWRrdWJNU1FCUFp1X0o2SFNtVWFDaG12VWVDZWQxTHF2blpITFpHTWppaTVEUU42LTRra0lkNWUtaVB6c0pvcjhlUQ?oc=5",
+   "source": "CNBC",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T05:41:47+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "Fed rate cut bets could turn the Japanese yen around by Q2 2027: Economist",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaGV1akU1dk5vY2hmZFBPSDVabzFBYW52VG80UGwwTnRxbnZWVGNVVVFDTUUxNURUaDhhQWcxdmpmbkJRQTNSSEhUcjdGLU9qQ0NCdVlpbWNJdXQ0b0lSRzJYUXQwTkJRdTRtRHpQWnlJNFdMUTJTQTJDb0VVZWI2ZTBBdkpJNnZlV3J2YzBtLXprR2FtS3JIMDdpTll5c21wZEx4djZsc1RxY3o4Q0lIdg?oc=5",
+   "source": "CNBC",
+   "feed": "Google News · markets",
+   "published": "2026-12-04T05:08:23+00:00",
    "category": "macro",
    "score": 3
   },
@@ -962,24 +1068,6 @@
    "source": "WSJ",
    "feed": "Google News · markets",
    "published": "2026-12-04T05:05:00+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
-   "title": "India central bank surprises with outsized 50-basis-point hike as inflation risks grow",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbjFlTW1GNGx0T0pydTlfVi1BWVJjVnU0aG0tekdqZC1HbW50TGxnQUh2MVZ5bU5CUHZpSHdHNkNqWFl0V1Z0NzI4SWxTLTdfTjVTaHhBcG9Bb09ZRlo3UzBDZW5NZ2VlQi1adDRqLXpJTG5DNDIzWUxuTks2Nmo4cTZBc2hyYVczempDT1pvVWZWaEp3Z1RNWjBZTHB5TDVObjZOVmhsdDAyY0NObERfV2haWkRRQQ?oc=5",
-   "source": "The Mighty 790 KFGO",
-   "feed": "Google News · markets",
-   "published": "2026-12-04T05:04:26+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
-   "title": "India raises policy rate by a surprise 50 bps as inflation risks grow",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOREpxVXQ0NE8xenY1dlk4aFNuSklBNlN5MDhiM1pnWENUdVRRN0M4WXJPS1RCYjlSRHJlR19wSzJTam0xdnVFMVJySHVsbXVSczJWYXltbEZYbUY3SWlwNWo5dmJmTjJSVXIwZVM5bldvS0hkdDVxblBQT0JyRFJTbnFmb2JKcVRubWpUZXdNd0NLaGRKd09yOVk1N2lWb2s?oc=5",
-   "source": "The Mighty 790 KFGO",
-   "feed": "Google News · markets",
-   "published": "2026-12-04T05:04:26+00:00",
    "category": "macro",
    "score": 3
   },
@@ -994,7 +1082,7 @@
   },
   {
    "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5QVNnWW9PZkR0dU9hTkZBWjNQRXF0Mll2a1JiNWRtR1Z0Nk9aSDNyejl5U2xGQlhJc0hpZDVYMUZKdVBTc2h2dmJHZzN4VkRBTzFqelltR0JCczRoYkJTaUpIQzJXdS1CMXFUaXNYNHhYY1BFY1dlbUFB?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB5QVNnWW9PZkR0dU9hTkZBWjNQRXF0Mll2a1JiNWRtR1Z0Nk9aSDNyejl5U2xGQlhJc0hpZDVYMUZKdVBTc2h2dmJHZzN4VkRBTzFqelltR0JCczRoYkJTaUpIQzJXdS1CMXFUaXNYNHhYY1BFY1dlbUFB0gF_QVVfeXFMTmVrZ2VvQU5JbVAwUVdDc2tpU1pWdGhXZEhuWjdpQkVsQU02ZnZ3dHhMdzVuUjl6QS1tdWh4aDVGTkV0Skd0SEEwZ2oyODgxR0R3VHVNa1JFQjFCQmJ0cjY2OHAzOU02a2RpRmdfbnZHSG4xTWNTZkFEMTF4MTU3SQ?oc=5",
    "source": "CNBC",
    "feed": "Google News · markets",
    "published": "2026-12-04T04:39:00+00:00",
@@ -1029,11 +1117,11 @@
    "score": 3
   },
   {
-   "title": "Bitcoin plunges to 2-year low as AI encryption warnings spark ‘panic’",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUEpsX3NkTHVHMVBwY2lKOXoxa3dQUEIxcTNXOTlfQzJodnkxVGd6em1NSzV5VjhQVUhLbFNLdDJpcjY2ZFJ5cW5HRmpvaVJYaFNRLXVaRld6dnF6eU9EcFpkTHcta1FiMXh5TXZtZjBpOHBULVFRNzNXMW5fTEJMVThGV0U1NkpXekROWE1Cd01Pd08xa0M5SjlOaU80MDVObTBHRUJfeE8yZ2F3TmxRN2RUa2I0OEM4T2ZFZW9vSdIBvwFBVV95cUxPbmVGS1V3eG1uMTlKMkFrNXRnNkVJUXd5a3NDd2xPSzR0U0FhM3NCeVZBaWNWWDZZNUgxX2lneVdoOUQ1emt6aHUwMWZKOGgzZEY1d2dqSDVHRDBvZXFCNGlJSHlCT3BhcG85VGZEWkFGWVNJdnhKSHNhM0RSUDllNkdPNDhtRXFqcWxGX05qeGlQTnFfcHpsSllBY0o5WG45QzVRaWU0NkJVTk9TU0htQjRrZU5YcUE0YnQySWtWWQ?oc=5",
-   "source": "South China Morning Post",
+   "title": "Elizabeth Warren won't tell Bitcoin investors not to worry",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNR2hDalByRmFQTDItNXc3OFRwWm5hbFR6MU9CRFFzZ1pjb01HNmRSQ19IZExnckVSSFA5ZnE2d1FpcW5meGJNZTg3MlNOTnc2ZkF5MmlSc2lPLWZUYTBqcWY0b00ySUwyVW9ta2tYSEg0UTlGUFFLSF90VzQ3RDBDOEg3Xzhfc3VEWWFz?oc=5",
+   "source": "Yahoo Finance Singapore",
    "feed": "Google News · crypto",
-   "published": "2026-12-04T02:00:40+00:00",
+   "published": "2026-12-04T02:30:00+00:00",
    "category": "geopolítica",
    "score": 3
   },
@@ -1065,48 +1153,12 @@
    "score": 3
   },
   {
-   "title": "Bitcoin Plunges Below $52,000 on Quantum Computing Fears. Here's Why Investors Should Be Concerned.",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNURlbTBTZFlGdWJxSzdDalNUbXRiMlhsc2c0TmhMUVcxU1lnU28ySDFxMEFaWTVDS1RZbmhNMjJUOTZzSVJQMGE2ZndwdzZST25hamhYUG9lZkx1Z2Jrbnlhd3dpZzNxbFdGYlNUakduaGlwZEhSaWNBZE9ucWFyYS1FWmZvaG82d3BlWklsdjNZMTRzQjJJYTIyQUhqSlRiS2U5M1NzQ3VYOHlCMjZEVUdZYw?oc=5",
-   "source": "Nasdaq",
-   "feed": "Google News · crypto",
-   "published": "2026-12-03T23:50:00+00:00",
-   "category": "cripto",
-   "score": 3
-  },
-  {
-   "title": "La inflación se siente en los mercados de alimentos en Perú: \"Ha subido el precio de todo\"",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNc1VQX1dQSS1ZZHZkRkhNMkVWNHFldU9lVWNUTXhXdzFPR1YxY3V3Wnd5djFTQmZlakVSSTQyN2FUaWhaSkhKWkNZcDYtSTNjVUptaGRiTDRKc3J3cXBpNFBUNWw2SXNrbmVlU1Zxa2FpRnpXeU1KWkNrOHFUVUJZa3RvZF9hRGdTWUlNZmNTc1lqelFVaDI3ak9ITmE2WDVsdmZMN2xrN0zSAa4BQVVfeXFMUDgxSWhlVXhXM1huVTBUUzFjaWpwTlZHU09XenB0eE9fa1ktSkE2a1ZiUE44SjNMTWt5VDA0dFBFWm53NF9LVDhIc2tQSDdPdnVzRVpaQ2tsY0tIX1ZiN1Rlb1lwV04xeWctMFVUaUFGdnRNMHpWeVQwb01LN0JhUWhqSUZDVXAwZk5rZWdWVHJCNWdBZHVoamQzeGZkTWhsZ1AxQjFMeTBaVFl6aDRB?oc=5",
-   "source": "ABC",
-   "feed": "Google News · mercados ES",
-   "published": "2026-12-03T23:39:24+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
-   "title": "Amundi is bullish on China's economy, but wary of its stocks",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTDd3M211Szl5UDhoUkI5MmREZFQ0V1Y5R214MDdzWWhvRHpoNmtWR1NBZmlKU000aHhreHRrUHp2OU1pMGE5dEE2djZVXzNwXy1PSlF5STdkNFUyVC1jSTc2bXU1XzZoUldyZ0tqWk14QklWTWJtc2s5aGFET21wdHJJYzJpYlplQ0ZZajdvLXFPZGU2aFVuc0lnWkJEcUtQdHFF?oc=5",
-   "source": "Reuters",
-   "feed": "Google News · markets",
-   "published": "2026-12-03T23:28:24+00:00",
-   "category": "geopolítica",
-   "score": 3
-  },
-  {
    "title": "Bitcoin plummets on cryptography fears sparked by AI warnings",
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WSVpjcnhFb1ZPWmpmT2loNlZ4aE56OU1rbWJPVXdKc3EwYmVlX1dkTEliRWtXamxxT0lPWWZQU25SdVBUWHJNTzhSMElqT3BMWV9WalR6VDRQMFIyZXJKSllsS01RTUF1dUI1djZ3?oc=5",
    "source": "Axios",
    "feed": "Google News · crypto",
    "published": "2026-12-03T23:22:55+00:00",
    "category": "geopolítica",
-   "score": 3
-  },
-  {
-   "title": "Bank Groups to Drop Suit Against Fed After Stress Test Changes",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQTQ5Z1BGaHRPT2NsRV9zRV9pNllzM3ZZcDhCcGlsSFZmYzkyb1ltVGFjWHRsd1ZVLWZCaGlUSmk4cnRJY3dwX2kyZ3pqTkQwWGlWQmRGUVhGcVBZYTVQM3NtLWxUU2VaWXZHYkxOc2Q0aFZ4TFFPQWtYazhjS3B2N3AwcHhxMkhIMUMxWXVjWDBmZWJQVncyc2NhX2tldlROSDVSNFFXLUJzWDRjUVRjaFVnSQ?oc=5",
-   "source": "Bloomberg.com",
-   "feed": "Google News · markets",
-   "published": "2026-12-03T23:12:44+00:00",
-   "category": "macro",
    "score": 3
   },
   {
@@ -1124,15 +1176,6 @@
    "source": "NBC News",
    "feed": "Google News · markets",
    "published": "2026-12-03T23:00:41+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
-   "title": "La inflación en Perú se siente en los mercados de alimentos: \"Ha subido el precio de todo\"",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMFVudkJOcElwek5vUng3M3l0X0dwUGxJdW4xSWY3d1AzcTB4NDBFaEdMMlg0UHZZTEFrRk1GVjdyeUVQYUwzQmhFTUtrTGlRNHJ0X3Jfc0VLdUdpY0hJdnZUSHNIdDloQ0pFa1hCaFFGSTM1YzdjeTNsZjhvaWZhVUJXMHNTUXBORF9qclpyM0VHNWhIYWU3UW1MTnBQaHBsVFNLR3ZaWTfSAa4BQVVfeXFMT0ZrWjc0OHBxTFNfbTlPU0Y2MEVRUjlSSlJNMlFvNzF2VWE1MkVVYjRobUF4YWNMMm00MlJfOWFrOFRsZng5cHpPUXZ4YVl0bG5kdXdxZlRXRm9WRzhqaVN0REFzR2c0RUFfX1VaU2dIWUk0SEk0UTJTN09EM05zTXlXZ1FpdFZ5NHRMRlA0UU5UVFpnYk9FYnJIc0RTOEJZakNMc0lZWjNsLUdWZTF3?oc=5",
-   "source": "ABC",
-   "feed": "Google News · mercados ES",
-   "published": "2026-12-03T22:54:26+00:00",
    "category": "macro",
    "score": 3
   },
@@ -1182,15 +1225,6 @@
    "score": 3
   },
   {
-   "title": "One Government Warning Sent Cybersecurity Stocks Surging and Bitcoin Plunging More Than 10%. Here's What Investors Should Do",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbVlXUFF0VVhrUjY4c09mQk1OcmFXbFRod3dETWctS0hXYW9aNVhydmRmeE51Zng2SGlXYno2ZTlMQkZyVU9UbGxPUTIzZkEyMU9ZTy03X2hVYlRHTXg3ZXR1czc4RkpPekc5WElvVXNSemxzV3NpZ05oR3FGMFJhSjhjTkItYU5aY0x4dHZUS1JmaUZJSzlZeXJyNUlMdVZDVWswT2l6Qld0UQ?oc=5",
-   "source": "Yahoo Finance",
-   "feed": "Google News · markets",
-   "published": "2026-12-03T21:59:41+00:00",
-   "category": "geopolítica",
-   "score": 3
-  },
-  {
    "title": "Crypto Leaders Call For Teamwork, Cool Heads After Quantum Warnings",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPa0t2blRHQXhJbEh1cFJJbnUzM01NSFVtZUF4WDRDcUo4b1ZvbGMwVm02T0J1SUI1dnZPMTctRERBX0lTZ2sxMDN5ZEgwbnAyUVdBOEt4dExkNWxnUUxHdU9ET3pCd29malJteXZYZjNYOFJIWDZNMGxBMWRYdXJVakNFSnBOQ2E5Y3lLSXFlZFl4X21iOVl1aXg0eC1TdUlMLW11U2dhSy1jLXdBU09WR2IxZDAtZ09Zam5nQnVvcWc3RmFQNmtqc1BwMl9MRkdtQkFJ?oc=5",
    "source": "Investor's Business Daily",
@@ -1200,10 +1234,19 @@
    "score": 3
   },
   {
+   "title": "Best 1-Year CD rates of December 2026: Up to 4.85% APY",
+   "link": "https://www.cnbc.com/select/best-1-year-cds/",
+   "source": "CNBC",
+   "feed": "CNBC",
+   "published": "2026-12-03T21:33:21+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
    "title": "Strategy’s Plunge Rocks Wall Street’s Crypto Product Machine",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDlrLXVVaE5mZDlWZUh0NU1JZVdDS3lTZ09FU0NNeFljSGk0UEtMdmxORUlYYm5LYm5lUm9pSW5Ob3BYN0V1NVJqWWdfeFkyWGlUSnlKTXFmZDlvSWhaZHgxaUJ3OWxVanpEdFN0SldpWG1BSjk0MXBaRVB4WE94ZmlwT0ZEZ3Fucm1yRFZkTlFiZWFHZHhYQ1A4MlVpcjRmVzBjSVhZdnNSSmJ0cE5wbQ?oc=5",
    "source": "Bloomberg.com",
-   "feed": "Google News · markets",
+   "feed": "Google News · crypto",
    "published": "2026-12-03T21:16:15+00:00",
    "category": "cripto",
    "score": 3
@@ -1263,132 +1306,114 @@
    "score": 3
   },
   {
-   "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
-   "source": "Reuters",
-   "feed": "Google News · crypto",
-   "published": "2026-12-03T20:06:41+00:00",
-   "category": "geopolítica",
-   "score": 3
-  },
-  {
-   "title": "Bitcoin Crash: Ethereum, XRP, MSTR Stock Slump After Big Tech AI Warning",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMWhUbzFkbVRjZUNLZTNWRTV3Z051ZXJxMzQtVWlBZXVZeF94UGpjTEM5Zmc4QVJ1eU9ENVgxSnZCckZsRndLVzZpcW9MSEhobkMwVlY1UWZzTFpSeThIN3EwR3VNbkFuWmNkb2ZwQXF2Tjg5SzlSQU1mUVhZY2xNUmlEdVlUWVJyVW5QSkdn?oc=5",
-   "source": "Barron's",
-   "feed": "Google News · crypto",
-   "published": "2026-12-03T19:10:00+00:00",
-   "category": "geopolítica",
-   "score": 3
-  },
-  {
-   "title": "Gold rallies to over 2-week high on softer Fed rate outlook, crypto sell-off",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMDdGWjRzOHBDb3g4U3JFRVpaSUNsZUxTWVNhTTUyMHBmOEQzNjRnZ2I1WGpQZEVoR3hJdVcyd252bTFiYVlmbVNzRTQ4WGpkWlNKei1MWWxiUFZwcHFacW5hN0lOUTMyRG5yZC1jUWE1eEphNmowT1pGRHlIbktmLW5PNWNGUDZ0QkkyOWxoSkVOYVA2WmJiNTNHbE5YRzZxX2owSg?oc=5",
+   "title": "Dollar climbs on Fed rate hike expectations, safe-haven boost",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbl90aTdhRXRfaEFDQWdVZjlaN2FxLWcxVU9lOGg5UkItLUVIQUc1OHRkSFlsRDZGVGZSUHU2S1BMYWN4RjRCY0hCWHRYUTNCN2U1T2lka3p3VXRIMmJYUDZYakV2MVZiVHFIVWF2S3N1QlI5SVBjNWk1cWRiM0NkcHZ0a3otQWt0X0c5dEJsVmV0ZlNNQ0ctRVVEeVlIa01OOFYwakNZWQ?oc=5",
    "source": "Reuters",
    "feed": "Google News · markets",
-   "published": "2026-12-03T19:05:09+00:00",
+   "published": "2026-12-03T20:03:28+00:00",
    "category": "macro",
    "score": 3
   }
  ],
  "analisis": {
-  "resumen": "Desde el cierre de EE. UU., Asia y Europa abren con aversión al riesgo. El detonante es el desplome de las criptomonedas (BTC en mínimos de dos años, cerca de 50.000) tras las advertencias de big tech y del Gobierno sobre criptografía y computación cuántica/IA. A eso se suma el sesgo restrictivo de la Fed, con una subida de 25 pb descontada para el FOMC del 9-dic, y la subida sorpresiva de 50 pb del banco central de India. Es una revisión solo de observación, así que no se proponen hipótesis.",
+  "resumen": "Desde la apertura de Europa, Europa sigue plana (Euro Stoxx -0,2%, DAX +0,2%) frente a Asia, que cae con fuerza (Nikkei -2,7%). Lo nuevo es que el miedo a la IA pasa del cripto a la tecnología: CNBC informa de un desplome de las «neoclouds» tras una noticia del WSJ sobre debilidad de ingresos de OpenAI. El dólar acumula una sexta semana al alza y el mercado espera el dato de empleo y el FOMC.",
   "resumen_dia": "",
   "clima": "risk-off",
   "noticias": [
    {
+    "id": 10,
+    "categoria": "sectorial",
+    "rumor": false,
+    "novedad": "Sorpresa: es una información de prensa (WSJ) sobre debilidad de ingresos de OpenAI en el 4T, que no estaba descontada y llega tras un +3% de SMH y un +4,3% de ASML en el último cierre de EE. UU.",
+    "impacto": "Presiona a neoclouds, semiconductores (SMH, NVDA, ASML) y tecnología de EE. UU. (NDX, XLK), porque menos demanda de IA implica menos gasto en capex. El rebote del 3 de diciembre queda en entredicho de cara a la apertura de EE. UU.",
+    "importancia": 5
+   },
+   {
     "id": 1,
     "categoria": "cripto",
     "rumor": false,
-    "novedad": "Sorpresa: las advertencias sobre cifrado y computación cuántica/IA han provocado una caída de BTC de casi el 4% en 1d y del 26% en 1m, con RSI 16.",
-    "impacto": "BTC, ETH y SOL caen, y también las acciones ligadas al cripto (Coinbase, MSTR). El mecanismo es el riesgo percibido para la seguridad criptográfica. La sobreventa extrema sugiere rebote técnico, pero la causa sigue abierta.",
-    "importancia": 5
+    "novedad": "Continuación de un tema ya conocido (advertencias sobre criptografía/IA); lo nuevo es el enfoque de que la IA pasa de proteger a amenazar a Bitcoin.",
+    "impacto": "Mantiene la presión sobre BTC, ETH y SOL, que ya están en mínimos y sobrevendidos (RSI 17 en BTC). Hay riesgo de liquidaciones en futuros (unos 40.000 M$), pero también de rebote técnico.",
+    "importancia": 3
+   },
+   {
+    "id": 7,
+    "categoria": "macro",
+    "rumor": false,
+    "novedad": "Esperada en parte: el dólar lleva cinco semanas subiendo y está en máximos de 52 semanas (RSI 74), lo que ya descuenta en buena medida el endurecimiento de la Fed.",
+    "impacto": "Dólar fuerte con el 10 años en el 5%: presión sobre EUR/USD (en mínimos, RSI 22), oro, materias primas y small caps. Con el RSI en sobrecompra, un giro del dólar es posible si el empleo decepciona.",
+    "importancia": 4
+   },
+   {
+    "id": 11,
+    "categoria": "macro",
+    "rumor": false,
+    "novedad": "Inconsistente con el resto de titulares: las demás fuentes sitúan el FOMC el 9-dic y hablan de una subida descontada. Puede ser un artículo antiguo o mal fechado, así que no cambia por sí solo el escenario.",
+    "impacto": "Si fuera cierto, indicaría una Fed en pausa con inflación en máximos de tres años, lo que sería ambiguo para el dólar y los bonos. Hasta confirmarlo, el escenario base sigue siendo restrictivo.",
+    "importancia": 3
    },
    {
     "id": 4,
     "categoria": "macro",
     "rumor": false,
-    "novedad": "Esperada en gran parte: la subida de la Fed del 9-dic ya está muy descontada y el dólar lleva seis semanas al alza.",
-    "impacto": "Mantiene presión sobre la tecnología de larga duración y las small caps, y apoya al dólar (EURUSD en mínimos de 52 semanas). El riesgo está en que el tono del FOMC sea más duro de lo previsto.",
+    "novedad": "Esperada: el dato de empleo de EE. UU. es el evento macro del día y el mercado ya lo trata como prueba para la senda de la Fed.",
+    "impacto": "Un dato fuerte reforzaría la subida de la Fed, el dólar y el 10 años, con riesgo para NDX y small caps. Uno débil daría un respiro a la renta variable y al oro. Aumenta el riesgo de gap en la apertura de EE. UU.",
     "importancia": 4
    },
    {
-    "id": 5,
-    "categoria": "macro",
+    "id": 0,
+    "categoria": "geopolítica",
     "rumor": false,
-    "novedad": "Sorpresa: el banco central de India subió 50 pb, más de lo esperado.",
-    "impacto": "Refuerza el sesgo global de endurecimiento monetario y el riesgo de inflación. Impacto directo en la renta variable india, que subió. Por contagio, presiona la renta fija global y a los activos de duración larga.",
-    "importancia": 3
-   },
-   {
-    "id": 15,
-    "categoria": "sectorial",
-    "rumor": false,
-    "novedad": "El mercado reacciona a las noticias cripto y reaviva el temor a la rentabilidad de la IA. Nikkei -2,7%, Hang Seng -1,2% y Shanghái -1,2%.",
-    "impacto": "Nikkei y los índices asiáticos de tecnología sufren por el contagio risk-off. Para SMH, ASML y NVDA aumenta la volatilidad por la narrativa de IA, aunque ayer SMH y ASML subieron con fuerza.",
-    "importancia": 4
-   },
-   {
-    "id": 9,
-    "categoria": "macro",
-    "rumor": false,
-    "novedad": "Hoy se publica el informe de empleo (NFP), clave antes del FOMC; un dato sólido reforzaría la subida.",
-    "impacto": "Un empleo fuerte presionaría a bonos y renta variable y apoyaría al dólar. Uno débil podría rebajar las expectativas de subida de la Fed y aliviar a EURUSD, el oro y la tecnología.",
-    "importancia": 4
-   },
-   {
-    "id": 34,
-    "categoria": "resultados",
-    "rumor": false,
-    "novedad": "Los resultados de Inditex ya se reflejan en el precio: +2,2% en 1d y máximos de 52 semanas.",
-    "impacto": "ITX.MC está apoyado por el respaldo de la banca de Wall Street. Aporta sostén al IBEX frente a la debilidad de SAN y BBVA. Es difícil perseguirlo tras un movimiento ya descontado.",
-    "importancia": 2
+    "novedad": "Contexto sin catalizador concreto: divisiones en la OTAN sobre cómo responder a ataques híbridos rusos.",
+    "impacto": "Efecto limitado a corto plazo; solo podría apoyar a defensa europea y al Brent si hay escalada.",
+    "importancia": 1
    }
   ],
   "divergencias": [
-   "El oro cae un 2,6% en un día de aversión al riesgo y fuerte caída cripto, pese al titular de la víspera sobre su subida por refugio. Domina el dólar fuerte con tipos altos.",
-   "Ayer SMH (+3,0%), ASML (+4,3%) y XLK (+1,8%) subieron con fuerza, mientras hoy Asia cae por el temor a la IA: el rebote parece frágil.",
-   "El IBEX se mantiene plano (-0,0%) mientras el Euro Stoxx cae un 0,5% y el Nikkei un 2,7%; lo sostienen Inditex e Iberdrola frente a la banca.",
-   "Un dólar fuerte con riesgo de subida de la Fed coexiste con la baja del Brent (-1,6%), señal de preocupación por la demanda."
+   "Europa resiste (Euro Stoxx -0,2%, DAX +0,2%, IBEX -0,1%) mientras Asia cae mucho (Nikkei -2,7%, Hang Seng y Shanghái -1,2%): el castigo se ha concentrado en Asia y en cripto.",
+   "El oro cae un 2,7% en una jornada risk-off: no actúa como refugio frente a un dólar fuerte y un 10 años en el 5%.",
+   "NDX (+0,9%) y SMH (+3,0%) cerraron al alza el 3 de diciembre, pese a los titulares de pánico sobre IA y cripto: la reacción puede llegar en la apertura de EE. UU.",
+   "El Brent cae un 2,3% a la vez que XLE cerró -1,3%; es coherente con la aversión al riesgo, pero conviene vigilar si arrastra a las energéticas europeas."
   ],
   "hipotesis": [],
   "vigilar": [
    {
-    "ticker": "BTC-USD",
-    "motivo": "Sobreventa extrema (RSI 16) en mínimos de dos años: vigilar si rebota o si continúa la caída hacia nuevos mínimos."
-   },
-   {
-    "ticker": "EURUSD=X",
-    "motivo": "En mínimos de 52 semanas y sobrevendido; el NFP de hoy puede decidir si el dólar sigue subiendo."
+    "ticker": "SMH",
+    "motivo": "Subió un 3% en el último cierre y la noticia sobre OpenAI puede revertirlo; su volatilidad del 6% diaria genera gaps."
    },
    {
     "ticker": "^NDX",
-    "motivo": "Tras el rebote de ayer, Asia y el cripto reavivan el miedo a la IA; vigilar la apertura de EE. UU. y la reacción al empleo."
+    "motivo": "Hipótesis bajista abierta; la apertura de EE. UU. y el dato de empleo dirán si el miedo a la IA se extiende a la tecnología."
+   },
+   {
+    "ticker": "BTC-USD",
+    "motivo": "Mínimos de dos años y RSI 17: posible rebote técnico o nueva capitulación según las liquidaciones de futuros."
+   },
+   {
+    "ticker": "DX-Y.NYB",
+    "motivo": "Máximos de 52 semanas y sobrecompra; el empleo puede decidir si prolonga la sexta semana al alza o se gira."
    },
    {
     "ticker": "GC=F",
-    "motivo": "Cae con fuerza (-2,6%) con dólar fuerte; sensible al dato de empleo y al FOMC."
-   },
-   {
-    "ticker": "^N225",
-    "motivo": "Caída del 2,7% (más de 1σ) con tendencia bajista y riesgo de intervención sobre el yen y reuniones del BOJ."
+    "motivo": "Cae pese al risk-off; la hipótesis bajista abierta depende del dólar y del 10 años."
    }
   ],
   "decision": "no operar hoy",
-  "decision_motivo": "Es la revisión de apertura de Europa, solo observación; las decisiones se toman con los cierres de EE. UU. tras el NFP.",
+  "decision_motivo": "Es una revisión de actualización solo de observación; las decisiones se toman con los precios de cierre de EE. UU.",
   "modelo": "claude-sonnet-5-5",
   "uso": {
-   "tokens_entrada": 8794,
-   "tokens_salida": 2195,
-   "coste_usd": 0.0395
+   "tokens_entrada": 8953,
+   "tokens_salida": 3056,
+   "coste_usd": 0.0485
   }
  },
  "calidad": {
   "ok": 3,
-  "sin_contraste": 25,
+  "sin_contraste": 26,
   "dudoso": 0,
-  "sin_dato": 1,
+  "sin_dato": 0,
   "fuentes": {
-   "Yahoo": 28
+   "Yahoo": 29
   }
  }
 }
