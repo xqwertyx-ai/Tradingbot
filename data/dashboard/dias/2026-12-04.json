@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-04T08:51:25+00:00",
+  "hora_madrid": "09:51",
+  "clima": "risk-off",
+  "resumen": "Desde el cierre de EE. UU., Asia y Europa abren con aversión al riesgo. El detonante es el desplome de las criptomonedas (BTC en mínimos de dos años, cerca de 50.000) tras las advertencias de big tech y del Gobierno sobre criptografía y computación cuántica/IA. A eso se suma el sesgo restrictivo de la Fed, con una subida de 25 pb descontada para el FOMC del 9-dic, y la subida sorpresiva de 50 pb del banco central de India. Es una revisión solo de observación, así que no se proponen hipótesis.",
+  "titulares": [
+   "Bitcoin plunges to two-year-low as investors rattled by AI warnings",
+   "Deutsche Asset Mgmt Forecasts Fed to Hike Rates by 25 bps in Dec, Says Deteriorating Financial Conditions Complicate Outlook",
+   "India surprises with outsized hike, stays hawkish as inflation risks grow"
+  ],
+  "coste_usd": 0.0395
+ }
+]
