@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-07T08:51:28+00:00",
+  "hora_madrid": "09:51",
+  "clima": "risk-off",
+  "resumen": "En la apertura europea las bolsas del continente están planas o ligeramente a la baja (Reuters: la tecnología pesa) tras el golpe de EE. UU. del viernes (NVDA -7,8%, SMH -6%, NDX -2,6%). El foco está en el FOMC del miércoles (el mercado descuenta otra subida), el IPC y los resultados de Broadcom, mientras el cripto rebota con fuerza (BTC +4,4%) tras el desplome por los temores sobre cifrado e IA.",
+  "titulares": [
+   "European shares edge lower as tech weighs; GDP data, Fed in focus",
+   "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+   "November’s Job Loss May Not Stop a Fed Hike"
+  ],
+  "coste_usd": 0.0358
+ }
+]
