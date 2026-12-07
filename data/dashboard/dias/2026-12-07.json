@@ -12,5 +12,20 @@
    "November’s Job Loss May Not Stop a Fed Hike"
   ],
   "coste_usd": 0.0358
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-07T21:42:48+00:00",
+  "hora_madrid": "22:42",
+  "clima": "risk-off",
+  "resumen": "En el cierre de EE. UU. el golpe de la tecnología se ha extendido: NVDA -5,7%, SMH -4,0%, NDX -1,6% y Russell -1,7%, con el S&P 500 en -1,0%. El IBEX aguanta (+0,2%) y el 10 años se queda plano en 5,00% a la espera del FOMC del miércoles, donde se descuenta una subida de 25 pb. Los titulares nuevos añaden la caída de las expectativas de inflación del NY Fed, la presión de Trump y el foco en Micron y Broadcom como termómetro de la IA.",
+  "titulares": [
+   "Fed preview: Fed considers oversized hike as Trump presses for 'giant' cut",
+   "NY Fed: Near-term inflation expectations plunge",
+   "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings"
+  ],
+  "coste_usd": 0.0801,
+  "resumen_dia": "Asia cerró a la baja (Nikkei -2,7%, Hang Seng -1,2%, Shanghái -1,2%), arrastrada por el desplome cripto y los temores sobre la IA. Europa quedó mixta y tranquila: IBEX +0,2%, Euro Stoxx -0,2% y DAX -0,5%, con la atención puesta en la Fed. En EE. UU. las ventas se concentraron en semiconductores y tecnología (SMH -4,0%, NVDA -5,7%, NDX -1,6%), con el Russell en -1,7% y el S&P en -1,0%. Brent cayó un 2,3%, el oro subió un 0,5%, el dólar cedió un 0,2% y el 10 años se mantuvo en el 5,0%. Bitcoin rebotó un 2,4% desde mínimos de una caída con liquidaciones récord. Clima risk-off centrado en IA y tecnología, con la renta fija a la espera del FOMC."
  }
 ]
