@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-07T21:42:48.618351+00:00",
- "modo": "cierre",
- "evento": "usa-cierre",
+ "generado": "2026-12-07T21:53:58.006903+00:00",
+ "modo": "actualización",
+ "evento": "manual",
  "activos": [
   {
    "ticker": "^GSPC",
@@ -271,21 +271,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 1.087311029434204,
+   "last": 1.0874292850494385,
    "date": "2026-12-07",
-   "chg_1d": 0.005545200511491544,
-   "chg_5d": -0.005501834708137809,
-   "chg_1m": -0.03162996882772562,
-   "chg_3m": -0.06486905230833462,
-   "vol20_ann": 0.05766266020766782,
-   "ma50": 1.1120835113525391,
-   "ma200": 1.1456713908910752,
-   "dist_ma50": -0.02227573888601786,
-   "dist_ma200": -0.05093987850345094,
-   "rsi14": 33.72667858139026,
-   "from_high": -0.09523764649772859,
-   "from_low": 0.005545200511491544,
-   "z_1d": 1.8742975438137075,
+   "chg_1d": 0.005654563300163229,
+   "chg_5d": -0.005393673391640097,
+   "chg_1m": -0.03152464919910902,
+   "chg_3m": -0.0647673477522781,
+   "vol20_ann": 0.05783434395181197,
+   "ma50": 1.1120858764648438,
+   "ma200": 1.1456719821691512,
+   "dist_ma50": -0.02217148148107495,
+   "dist_ma200": -0.05083714887522983,
+   "rsi14": 33.90553386919882,
+   "from_high": -0.09513924482069414,
+   "from_low": 0.005654563300163229,
+   "z_1d": 1.9112625563082373,
    "trend": "bajista",
    "flags": [
     "en mínimos de 52 semanas"
@@ -299,21 +299,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 104.66999816894531,
+   "last": 104.66400146484375,
    "date": "2026-12-07",
-   "chg_1d": -0.002192596316377138,
-   "chg_5d": 0.0026822375795956255,
-   "chg_1m": 0.030723732382334834,
-   "chg_3m": 0.058984237627088376,
-   "vol20_ann": 0.053251493025675195,
-   "ma50": 102.68840026855469,
-   "ma200": 100.36805019378662,
-   "dist_ma50": 0.01929719320982959,
-   "dist_ma200": 0.04286172708200131,
-   "rsi14": 65.74727586884846,
-   "from_high": -0.0035224937486394436,
-   "from_low": 0.08781954729828101,
-   "z_1d": -0.7170229064870652,
+   "chg_1d": -0.002249762226904539,
+   "chg_5d": 0.002624792382386776,
+   "chg_1m": 0.030664680645049236,
+   "chg_3m": 0.05892356680228317,
+   "vol20_ann": 0.05329946654315023,
+   "ma50": 102.68828033447265,
+   "ma200": 100.36802021026611,
+   "dist_ma50": 0.019239986529483666,
+   "dist_ma200": 0.04280229146273662,
+   "rsi14": 65.6414403740614,
+   "from_high": -0.0035795834673113536,
+   "from_low": 0.08775722445453238,
+   "z_1d": -0.7357173040887469,
    "trend": "alcista",
    "flags": [
     "en máximos de 52 semanas"
@@ -327,21 +327,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 89.54000091552734,
+   "last": 89.51000213623047,
    "date": "2026-12-07",
-   "chg_1d": -0.02280908436688467,
-   "chg_5d": -0.06397660999678745,
-   "chg_1m": -0.08902228017598601,
-   "chg_3m": -0.08558003891053612,
-   "vol20_ann": 0.3724573564011524,
-   "ma50": 101.11379989624024,
-   "ma200": 95.79324993133545,
-   "dist_ma50": -0.11446309991899783,
-   "dist_ma200": -0.06527859760776922,
-   "rsi14": 36.63878256023971,
-   "from_high": -0.24343048525592892,
-   "from_low": 0.5196877749178339,
-   "z_1d": -0.8107076555953507,
+   "chg_1d": -0.023136474743356117,
+   "chg_5d": -0.06429020792850859,
+   "chg_1m": -0.08932748700290083,
+   "chg_3m": -0.08588639899895356,
+   "vol20_ann": 0.37267370324273746,
+   "ma50": 101.1131999206543,
+   "ma200": 95.79309993743897,
+   "dist_ma50": -0.11475453050174567,
+   "dist_ma200": -0.06559029622500889,
+   "rsi14": 36.596111543574004,
+   "from_high": -0.24368396036943674,
+   "from_low": 0.5191786306505366,
+   "z_1d": -0.82234415447029,
    "trend": "bajista",
    "flags": []
   },
@@ -353,21 +353,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 3803.300048828125,
+   "last": 3803.699951171875,
    "date": "2026-12-07",
-   "chg_1d": 0.005286390120232465,
-   "chg_5d": 0.03750886523228547,
-   "chg_1m": -0.07541022272319797,
-   "chg_3m": -0.14320791871409666,
-   "vol20_ann": 0.338970767973228,
-   "ma50": 3973.3519873046876,
-   "ma200": 4377.3909985351565,
-   "dist_ma50": -0.04279810573538356,
-   "dist_ma200": -0.1311491136841887,
-   "rsi14": 49.03835499452958,
-   "from_high": -0.2848788886386562,
-   "from_low": 0.08189684089495164,
-   "z_1d": 0.3296361523932317,
+   "chg_1d": 0.00539209211018532,
+   "chg_5d": 0.03761795529132406,
+   "chg_1m": -0.07531300567111343,
+   "chg_3m": -0.14311783032848047,
+   "vol20_ann": 0.3390061783582688,
+   "ma50": 3973.3599853515625,
+   "ma200": 4377.392998046875,
+   "dist_ma50": -0.042699386616155244,
+   "dist_ma200": -0.13105815427835077,
+   "rsi14": 49.063781497111144,
+   "from_high": -0.2848036964095848,
+   "from_low": 0.08201059817857792,
+   "z_1d": 0.3362272658895688,
    "trend": "bajista",
    "flags": []
   },
@@ -379,24 +379,24 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "ok",
-   "last": 47520.609375,
+   "last": 47732.390625,
    "date": "2026-12-07",
-   "chg_1d": 0.023953573070791823,
-   "chg_5d": -0.19275980699932038,
-   "chg_1m": -0.26728870326353593,
-   "chg_3m": -0.4460601907859292,
-   "vol20_ann": 0.7413990448089165,
-   "ma50": 68437.807578125,
-   "ma200": 70552.12255859375,
-   "dist_ma50": -0.3056380521723614,
-   "dist_ma200": -0.32644677932213884,
-   "rsi14": 26.03150992524921,
-   "from_high": -0.5097396186042118,
-   "from_low": 0.10465940486496761,
-   "z_1d": 0.7607633132538136,
+   "chg_1d": 0.02851694400603466,
+   "chg_5d": -0.1891622450283692,
+   "chg_1m": -0.2640232881867334,
+   "chg_3m": -0.44359149211469884,
+   "vol20_ann": 0.7446973487870506,
+   "ma50": 68442.043203125,
+   "ma200": 70553.18146484374,
+   "dist_ma50": -0.3025867085332633,
+   "dist_ma200": -0.32345516341052905,
+   "rsi14": 26.629061673821624,
+   "from_high": -0.5075547148800583,
+   "from_low": 0.10958245094252139,
+   "z_1d": 0.9056955612337487,
    "trend": "bajista",
    "flags": [
-    "sobreventa (RSI 26)"
+    "sobreventa (RSI 27)"
    ]
   },
   {
@@ -407,25 +407,23 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "ok",
-   "last": 1448.97998046875,
+   "last": 1452.2900390625,
    "date": "2026-12-07",
-   "chg_1d": 0.012371958236528036,
-   "chg_5d": -0.1191698648275813,
-   "chg_1m": -0.20354026716394558,
-   "chg_3m": -0.4655244752410872,
-   "vol20_ann": 0.6611887042470946,
-   "ma50": 1969.9526611328124,
-   "ma200": 2074.5414837646485,
-   "dist_ma50": -0.26445949232327204,
-   "dist_ma200": -0.30154205552963864,
-   "rsi14": 29.68720818569524,
-   "from_high": -0.5680775643944114,
-   "from_low": 0.09119316612246631,
-   "z_1d": 0.3748413166752504,
+   "chg_1d": 0.014684626834853498,
+   "chg_5d": -0.11715769116206365,
+   "chg_1m": -0.20172082975363925,
+   "chg_3m": -0.4643035161334914,
+   "vol20_ann": 0.6623026542593103,
+   "ma50": 1970.0188623046874,
+   "ma200": 2074.558034057617,
+   "dist_ma50": -0.26280399297116697,
+   "dist_ma200": -0.29995207884256025,
+   "rsi14": 30.026263827698145,
+   "from_high": -0.5670908781812953,
+   "from_low": 0.09368589436278096,
+   "z_1d": 0.4449097509406006,
    "trend": "bajista",
-   "flags": [
-    "sobreventa (RSI 30)"
-   ]
+   "flags": []
   },
   {
    "ticker": "SOL-USD",
@@ -435,21 +433,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "ok",
-   "last": 59.290000915527344,
+   "last": 59.34000015258789,
    "date": "2026-12-07",
-   "chg_1d": -0.03198919341826911,
-   "chg_5d": -0.15832212000013868,
-   "chg_1m": -0.17083088597357443,
-   "chg_3m": -0.5089882918050217,
-   "vol20_ann": 0.7342178786928973,
-   "ma50": 82.45668380737305,
-   "ma200": 86.6553995513916,
-   "dist_ma50": -0.2809557918429677,
-   "dist_ma200": -0.3157956547143379,
-   "rsi14": 29.59333037711278,
-   "from_high": -0.595987280392015,
-   "from_low": 0.04857396467229047,
-   "z_1d": -0.8956000932038275,
+   "chg_1d": -0.031172870243229678,
+   "chg_5d": -0.15761233333795444,
+   "chg_1m": -0.17013164794936597,
+   "chg_3m": -0.5085742218030238,
+   "vol20_ann": 0.7339091656803792,
+   "ma50": 82.45768379211425,
+   "ma200": 86.6556495475769,
+   "dist_ma50": -0.28035814949409477,
+   "dist_ma200": -0.31522064098073366,
+   "rsi14": 29.638677553309066,
+   "from_high": -0.5956465766067016,
+   "from_low": 0.049458226730404675,
+   "z_1d": -0.8727455278482587,
    "trend": "bajista",
    "flags": [
     "sobreventa (RSI 30)"
@@ -793,15 +791,6 @@
    "score": 3
   },
   {
-   "title": "Trump renews pressure on Fed to cut interest rates",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOeVphMGZqR2NzSkdzeTBWYjJzdjlQZHZyQlNQdGxXZWNYV1gtOTBOX0ZYNl9Kc1d1SElGdF9hRm16UVdlamt4TDhaLU04X0hUekRBMkw4M3BKMGU1SjYzQnZHWlBxTzV6T19UVTltQ2ktYWMtR0J5Zjg4QUxKQXJXOVU4N2p2YU5SSFZNNlNZbUxtajZOdWFNRUllano3dzEyekRhX2lOVTRiWkt3dGNCV2JKUmdTQnk5YTEtVTA5Ykp4V0VKRHk3dXVLWEdrel9SVmM4Y3E1dGpFbEZ4dWltTUhZRGNWQ3dBaXoxYTlDaFp4cUk?oc=5",
-   "source": "KATU",
-   "feed": "Google News · markets",
-   "published": "2026-12-07T21:13:16+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
    "title": "What to Expect from the Fed’s Last Meeting of 2026",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdXdCckNxYWlFRDdwQnBxUjBzcExkcWpUa3ZSaEtlVEFINzlzdFZzcmExOUhkS1dZTmtCclhHYlRmTjl3NHQxWnFmeUR6M1F5c3pLc1FUaHVlVlpNdS1jUkRUSkZlc2R4cVc3LU1QdkJ6WnJhNTM4bk9n?oc=5",
    "source": "Morningstar",
@@ -816,6 +805,15 @@
    "source": "PYMNTS.com",
    "feed": "Google News · markets",
    "published": "2026-12-07T21:07:33+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "Trump renews pressure on Fed to cut interest rates",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOV200Y0wzOVByTmExaHd4WHBvZEdKLXNIVGRnSnVLMzZUb3NTN2xnVjlyRDRfX3Q5UjRhOUJER3NuZEo3TFJfanZIRDMtWlR0cnJqX0prV2hQcWdKc1o3SFhuWW9FakxMb0VIM050M3M2aHg3aDlrTUlzZEl6Y21kTnd4cFNsbzUtUklxODVkWmlqVm5oc1RERmtTQmFYdWpPNjF3dXEwaVJVa2xianViV1lUSW1MT1BPU1FraGFEazlTVDREM3dCaTM4RUNVV2ZwaW84Y1ZYN3pTamQyTkNVQUYyRW4tMXlO?oc=5",
+   "source": "National News Desk",
+   "feed": "Google News · markets",
+   "published": "2026-12-07T21:07:11+00:00",
    "category": "macro",
    "score": 3
   },
@@ -901,6 +899,15 @@
    "score": 3
   },
   {
+   "title": "How SEC's Federal Crypto Enforcement Docket Is Changing",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPWU1sMFdmc2lfVXlmZHBBRGhEWTIyclJEc21sRUhPbmtMc1UxN0ZxcWh3V3dXUTJ5WFFIYWZIMnF2N3MzWnJFaS1vb291c20xWnM3WnNDdWpWNU5YSThnLVJRbVY1dTNTN3dYU3RjWkozSzBBVTRSZnF5ZUFRbEJOd3hKdm5ha01XM3JLSFJjdldKTTZ2a2MwMkstUnl4TzFuZDdDWWV4Q0cwd2pDVlBXWVFJNHFXMnlKbHJyeHhEbjJ1b3JaUnN6X3gyOA?oc=5",
+   "source": "Legal 500",
+   "feed": "Google News · crypto",
+   "published": "2026-12-07T19:16:25+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
    "title": "Gold retreats from over two-week high, Fed rate decision in focus",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
    "source": "Reuters",
@@ -925,15 +932,6 @@
    "feed": "Google News · markets",
    "published": "2026-12-07T19:07:28+00:00",
    "category": "macro",
-   "score": 3
-  },
-  {
-   "title": "Warren Buffett y su legado, según una de las personas que más lo estudió en el mundo",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUl5aG1VZkJ0UHFiVkpFbXhkaUh5UGZfZGVsdXJYQVZZVTYxWElFOUtLb1ctcHF2NEg4WWdkMEp6R29OWWdBN1BFbVh1S2JtdDJ6eUJKWGtYTVlzOUJQZXphdFZKbGlHclRVRml5anpsQ1d3TTlsSS1FSzRKRUxHQkhONFNZaVdXdHBJTW9tVHJzb3drU3lUQzR3Y3JWd0JXdTZwckJXU3ZVRDNJRjRYdW03RXJHVzBrT3dZNWltOUVnd9IB1gFBVV95cUxOUm1iOWZCWjR2a1ZVQUZtbjgzdFJIaFlMa04waWVuZV9lNlMwUE1YWjFEczdUTWtGMUZ3VzFtTGZUcWFRVnlCMTFKYWZUMmkzY1VOb0YzdkFsU3oxSS1lbG5sTzZ4TGFnZjc0VlRSQXBvb2xZMGY4WlJQQndzNkJ0NTVDNUwtQ1puSXJucHMtZjYzZTBfcWNOQ1hwY3ZjWDVUVm1WZUZuTGRKTERvalpzeFlBR3BtLURjYlg5MlFxQTZuMmVEcjg2bmFXU2g5VDM4ZUVnRVFR?oc=5",
-   "source": "Bloomberg Línea",
-   "feed": "Google News · mercados ES",
-   "published": "2026-12-07T18:57:19+00:00",
-   "category": "geopolítica",
    "score": 3
   },
   {
@@ -964,11 +962,11 @@
    "score": 3
   },
   {
-   "title": "ECB Must Deliver ‘Worry-Free’ Inflation, Brunnermeier Says",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcHF6UXI1WE1KYVlSaVhSeHRnazFIMFd0RW5VTVB6d3FVMWdBOFF2VVduVUtiNXhxT3VwRlhXXy0tLWVmQkNYLU1xbEpMZktmNXJ0bUtSX0FNUkJZd0tsYmNsTF9CdHJPc3drZmQzOXFsWU9CWGlmOW1GMUpzUkdsWFBweDhETFZQQ2RFUnppOFVGYThJd2h2WHFvOUtnV09SSS0wbDZQOWoyQQ?oc=5",
-   "source": "Bloomberg.com",
+   "title": "Bond jitters ahead of the Fed: What’s the smart play for ETF investors?",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1JuTEwxYUFCTnBMUVhVbzFvQldKZmNpOC04d0VVamV4Qjh0LXZtWjViRlVBdU40TmpsQ2tMdlRqZ0FQS0lqZDN6OGU5bTBlLWpQUGk2M2NkR0RFMGVRS0NxM3NTUGU4RjVrVk5maWd6MU9oMmk2aHlSdkw2c2FXYnFwSG9VLUsyUV9IN2xmaFpaSlVrN3V5N092RVVZaU1obnlvcElYNUxMUVdBaV9Xc0Z3?oc=5",
+   "source": "CNBC",
    "feed": "Google News · markets",
-   "published": "2026-12-07T17:55:10+00:00",
+   "published": "2026-12-07T17:43:01+00:00",
    "category": "macro",
    "score": 3
   },
@@ -1041,6 +1039,15 @@
    "source": "MarketScreener España",
    "feed": "Google News · mercados ES",
    "published": "2026-12-07T16:55:25+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic.",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUV8wOVBnRjF6UWs3ZWg0c2NqZVJ2OU5jSkpFMFVyeWpDV3pkM0NISGFTdEZsYl9peHFwQTBMUHR5NlFwYW1pNnZtSGhsbWZXLVZvdXJfWnFNVkVFSkRjRXJqbjFMdGtWM2R6MjJfMnd6LTc2WFpsR1drSnNDWnNyYkxBVEl6N052THVONW1WUjctNkJ6SGxmQU0wbV9ERzNqUHZWMXlWaw?oc=5",
+   "source": "Investor's Business Daily",
+   "feed": "Google News · markets",
+   "published": "2026-12-07T16:53:00+00:00",
    "category": "macro",
    "score": 3
   },
@@ -1189,24 +1196,6 @@
    "score": 3
   },
   {
-   "title": "3 Bank Stocks to Watch if Fed Rates Stay Higher for Longer",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVlJvWFhBQjNNOEpzQlZKWXFmclRjQWlMM2RSR3h1ZEtBUVhFaFl5LXJjRExvSTlVRm1OempaWEpiRVBDNkZ2TXdjMmZRTjFLajBUM1h4dXgxZUFsUmZLV0FkeTFPcS13U0t2d0N3WnU2aFU3azFYSWVGRGt5aDlOQWJoWERrVUFuT2ZMMDlBUkNxZw?oc=5",
-   "source": "Yahoo Finance",
-   "feed": "Google News · markets",
-   "published": "2026-12-07T15:10:55+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
-   "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa2ZRdmF3UWQ4VWdITjlqTU5SVUxrWlNBcG13U1JsWVNzSWF5N0UtVWdNdnlnNnZkb09sVFNQSjhJMEw3UXJsMk5KZWNZZjdoQWlCMVVrWUhFdGlZUW52ZE54Wm1QUkhYc0ZGVTRER01QUjlObUVVQkNtdlpQZ2g4NHh2S3lNbXZSRmpLSG4wSGJPZTYyVENrVTVsQnlEd0RJN0FmcE1PNWlJdloxZnljTDlRamUzdG9kei13?oc=5",
-   "source": "CNBC",
-   "feed": "Google News · markets",
-   "published": "2026-12-07T14:53:20+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
    "title": "De Cos promete \"actuar de forma decisiva\" para defender la estabilidad al frente del BCE",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbDdTQ3RiN0JoUjVWU2JQY1dtUHV4cXN3ME5oR285QkRLT3BTOHp5aG9iRXA3VEdCaGt6bEdvQ0V3elNveF9BeG9OckItazYxT3BlZUJGcjhCd3VmZE9WQ2E0TnFFUloyRU1VaTdmOWpyZ1JENmVuQUZla0JSM2hhRzh3cEY1Y0VGRWVnVm9HcGx0aUhRc01Sa0VwcEFwMXFLNzMtVXh5VVRsRVUwVFVodDc3TGVoRjTSAbcBQVVfeXFMTUtWdGg0TGRYdlpyMFNValJEbE1TVDJzTTVkSWVNdnBUY3BZaHh2aERTYnBCX05acU1NOFl2alFUWk84TXV2N2IyVTY3ai1sNlJ1d3l1ZVZTbDVwM1pFeXR0X0RDMmkzTGRUOE44dktEakdYa2dJQlB4dF96cGxkaUNKZ2VrOFNVVlA0U1FWajVvdW9lTUhTOXVYeHAtbG04QUNka1Z5aFpMUUQwSTlJdkF4bWdsOGdV?oc=5",
    "source": "Expansión",
@@ -1257,6 +1246,15 @@
    "source": "WSJ",
    "feed": "Google News · markets",
    "published": "2026-12-07T13:09:43+00:00",
+   "category": "macro",
+   "score": 3
+  },
+  {
+   "title": "Should you open a CD account before the next Fed meeting?",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5lSnNXSldpbXpla3NnZDAxM3d4Uy0xVjN6TUthMnMzOU1kS0hFNnU2NnF5c3ZEdkRfeExycHRNdzdzdFRiMjJHa3FkeDFrM0F5alY5UVh1cVhKT2RubmZDbUFzSjFNOGN6VmtrZExvQVU1WWRzUE1jWGIwbG4?oc=5",
+   "source": "CBS News",
+   "feed": "Google News · markets",
+   "published": "2026-12-07T13:09:00+00:00",
    "category": "macro",
    "score": 3
   },
@@ -1316,148 +1314,96 @@
   }
  ],
  "analisis": {
-  "resumen": "En el cierre de EE. UU. el golpe de la tecnología se ha extendido: NVDA -5,7%, SMH -4,0%, NDX -1,6% y Russell -1,7%, con el S&P 500 en -1,0%. El IBEX aguanta (+0,2%) y el 10 años se queda plano en 5,00% a la espera del FOMC del miércoles, donde se descuenta una subida de 25 pb. Los titulares nuevos añaden la caída de las expectativas de inflación del NY Fed, la presión de Trump y el foco en Micron y Broadcom como termómetro de la IA.",
-  "resumen_dia": "Asia cerró a la baja (Nikkei -2,7%, Hang Seng -1,2%, Shanghái -1,2%), arrastrada por el desplome cripto y los temores sobre la IA. Europa quedó mixta y tranquila: IBEX +0,2%, Euro Stoxx -0,2% y DAX -0,5%, con la atención puesta en la Fed. En EE. UU. las ventas se concentraron en semiconductores y tecnología (SMH -4,0%, NVDA -5,7%, NDX -1,6%), con el Russell en -1,7% y el S&P en -1,0%. Brent cayó un 2,3%, el oro subió un 0,5%, el dólar cedió un 0,2% y el 10 años se mantuvo en el 5,0%. Bitcoin rebotó un 2,4% desde mínimos de una caída con liquidaciones récord. Clima risk-off centrado en IA y tecnología, con la renta fija a la espera del FOMC.",
+  "resumen": "Esta actualización no aporta cambios de fondo respecto al cierre de EE. UU. de las 22:42. Siguen el castigo a la tecnología y a la IA (NVDA -5,7%, SMH -4,0%, NDX -1,6%) y la espera al FOMC del miércoles 9-dic, con una subida de 25 pb muy descontada. Los titulares recientes repiten el mismo marco: presión de Trump sobre la Fed, Micron y Broadcom como termómetro de la IA, y un cripto que rebota tras las liquidaciones.",
+  "resumen_dia": "",
   "clima": "risk-off",
   "noticias": [
    {
-    "id": 28,
+    "id": 17,
     "categoria": "macro",
     "rumor": false,
-    "novedad": "Parcialmente esperada: la subida de diciembre ya se descuenta, pero la opción de una subida mayor de lo previsto, con Trump pidiendo un recorte, añade incertidumbre sobre la magnitud.",
-    "impacto": "Una subida mayor de 25 pb presionaría a small caps y tecnología de larga duración y sostendría al dólar. Una Fed de 25 pb con tono menos duro sería alivio para las acciones de crecimiento.",
+    "novedad": "Esperada: varios titulares (37, 43, 48) dan por hecha una subida de 25 pb, así que el movimiento ya está en precio; lo incierto es el tono posterior.",
+    "impacto": "Una subida con guía restrictiva presionaría a la tecnología de larga duración y a las small caps (NDX, RUT) y apoyaría al dólar. Una guía más suave daría alivio a la renta variable.",
     "importancia": 5
    },
    {
-    "id": 43,
+    "id": 28,
     "categoria": "macro",
-    "rumor": false,
-    "novedad": "Sorpresa moderada: las expectativas de inflación a corto plazo caen con fuerza, algo que el mercado no necesariamente tenía en el precio.",
-    "impacto": "Resta argumentos a una senda larga de subidas, lo que apoyaría a bonos y acciones de duración larga y presionaría ligeramente al dólar. Hoy el 10 años apenas se ha movido (-0,02 pb).",
+    "rumor": true,
+    "novedad": "Que la Fed considere una subida 'de gran tamaño' es una especulación de preview, no una decisión; hay que tomarlo como riesgo de cola y no como escenario base.",
+    "impacto": "Una subida de 50 pb sorprendería al alza en tipos: negativa para NDX, RUT, SMH y oro, y positiva para el dólar. La probabilidad parece baja frente al consenso de 25 pb.",
     "importancia": 4
    },
    {
-    "id": 1,
+    "id": 44,
+    "categoria": "macro",
+    "rumor": false,
+    "novedad": "Sorpresa moderada: las expectativas de inflación a corto plazo del NY Fed caen con fuerza, lo que resta argumentos a una Fed muy agresiva.",
+    "impacto": "Podría moderar la senda de subidas y ayudar a activos de duración larga. El 10 años quedó plano en 5,00%, así que el mercado todavía no lo recoge.",
+    "importancia": 3
+   },
+   {
+    "id": 27,
     "categoria": "sectorial",
     "rumor": false,
-    "novedad": "Nueva como catalizador: pone fecha (resultados de Micron la próxima semana) a la prueba de la demanda de IA.",
-    "impacto": "Resultados flojos extenderían la caída de SMH, NVDA y ASML. Resultados sólidos podrían dar un rebote violento tras caídas de entre el 14% y el 28%.",
+    "novedad": "Continuación del miedo a la IA que viene del viernes; no es una noticia nueva, pero mantiene la presión vendedora.",
+    "impacto": "Castiga a NVDA, SMH, XLK y NDX, que ya muestran caídas de 2σ o más. Micron y Broadcom son los próximos catalizadores de resultados.",
     "importancia": 4
    },
    {
-    "id": 31,
+    "id": 32,
     "categoria": "cripto",
     "rumor": false,
-    "novedad": "Ya ocurrido: liquidaciones récord desde 2021 y pérdidas realizadas históricas apuntan a capitulación, pero el rebote ya está en parte en el precio.",
-    "impacto": "BTC, ETH y SOL en sobreventa (RSI 26-30) con posible alivio técnico. El apalancamiento forzado pudo agotarse, aunque la tendencia sigue siendo bajista.",
-    "importancia": 4
-   },
-   {
-    "id": 12,
-    "categoria": "cripto",
-    "rumor": false,
-    "novedad": "El contagio cripto-IA ya se vio en el cierre de Asia: Nikkei -2,7%, Hang Seng -1,2% y Shanghái -1,2%.",
-    "impacto": "Alimenta el miedo a la IA y pesa sobre semiconductores y tecnología asiática (Nikkei). La correlación con el cripto es de sentimiento, sin un mecanismo causal claro.",
+    "novedad": "Los datos de liquidaciones récord y pérdidas realizadas ya se conocían; el rebote de BTC (+2,9%) sugiere un agotamiento parcial de la venta forzada.",
+    "impacto": "BTC, ETH y SOL siguen sobrevendidos (RSI 27-30), pero el riesgo cripto-IA y el FOMC limitan la fiabilidad del rebote.",
     "importancia": 3
    },
    {
-    "id": 11,
-    "categoria": "macro",
+    "id": 4,
+    "categoria": "política/regulación",
     "rumor": false,
-    "novedad": "Esperada: el dólar cede ligeramente (-0,2%) antes de una subida ya descontada.",
-    "impacto": "Con el índice dólar en máximos de 52 semanas, la pausa es compatible con una recogida de beneficios previa al FOMC. Un tono menos duro de la Fed sería bajista para el dólar y alcista para EUR/USD y el oro.",
-    "importancia": 3
+    "novedad": "La presión pública de Trump sobre la Fed no es nueva y es poco probable que cambie la decisión del miércoles.",
+    "impacto": "Aporta ruido sobre la independencia de la Fed y sobre los tipos largos (10 años en 5%). El efecto en precio es incierto y probablemente pequeño.",
+    "importancia": 2
    }
   ],
   "divergencias": [
-   "El IBEX sube (+0,2%) mientras NVDA cae un 5,7% y el NDX un 1,6%. Es coherente con su bajo peso tecnológico, pero deja a Europa expuesta a un posible ajuste tardío.",
-   "MSFT sube un 1,9% frente a un sector tecnológico muy débil (XLK -2,2%, SMH -4,0%). Parece rotación dentro de la IA tras una caída de -14% en un mes.",
-   "Bitcoin rebota un 2,4% con el Nasdaq en -1,6%. El nexo entre cripto y bolsa es de sentimiento y hoy se rompe.",
-   "El 10 años no baja pese a la caída de las expectativas de inflación (plano en 5,0%). El mercado de bonos espera al FOMC.",
-   "El Brent cae un 2,3% (-8,9% en un mes) sin un titular claro. Lo más probable es que refleje demanda débil y un dólar fuerte, y sin un mecanismo claro no es una señal."
+   "MSFT sube un 1,9% mientras XLK cae un 2,2% y NDX un 1,6%: rotación hacia un nombre ya muy castigado (-14,4% en 1 mes), no un movimiento sectorial.",
+   "BTC rebota un 2,9% en una jornada risk-off para la bolsa de EE. UU.: la correlación habitual con la tecnología no se cumple hoy.",
+   "El IBEX sube un 0,2% pese al desplome de NVDA y la tecnología de EE. UU.: Europa descuenta poco contagio, con un sesgo defensivo.",
+   "El Brent cae un 2,3% pero XLE solo un 0,7%: las energéticas de EE. UU. amortiguan la caída del crudo.",
+   "Un titular sitúa BTC en 40.800 USD, frente a 47.730 en la tabla: probablemente sea un mínimo intradía previo o dato desfasado; no se debe usar como precio actual."
   ],
-  "hipotesis": [
+  "hipotesis": [],
+  "vigilar": [
    {
-    "ticker": "BTC-USD",
-    "direccion": "alcista",
-    "horizonte_dias": 5,
-    "tesis": "Tras liquidaciones récord y pérdidas realizadas históricas, con RSI 26, el apalancamiento forzado se ha agotado y es probable un rebote técnico, aunque el riesgo cripto-IA y el FOMC pueden frenarlo.",
-    "objetivo_pct": 9.0,
-    "invalidacion_pct": 5.0,
-    "confianza": 40,
-    "confluencia": [
-     "Sobreventa extrema (RSI 26) y -27% en un mes",
-     "Capitulación: liquidaciones y pérdidas realizadas récord"
-    ],
-    "contra": "El rebote ya fue de entre 2% y 8%, puede ser una trampa alcista (bull trap) y una Fed más dura con el temor de cifrado, que sigue sin resolverse, puede provocar otra pierna a la baja.",
-    "sesgos": "Sesgo de rebote (comprar lo que cae mucho) y anclaje en el máximo reciente. Con 40% el EV es apenas positivo, por debajo de lo necesario para operar.",
-    "ev_pct": 0.4,
-    "operable": false
+    "ticker": "^NDX",
+    "motivo": "Reacción al FOMC del miércoles y a los resultados de Micron y Broadcom; soporte tras caídas de más de 2σ en la tecnología."
    },
    {
     "ticker": "NVDA",
-    "direccion": "alcista",
-    "horizonte_dias": 5,
-    "tesis": "Caída del 28% en un mes, con -14% en 5 días, anticipa mucho miedo a la IA. Un FOMC sin sorpresas más duras, junto con los resultados de Broadcom y Micron, podría dar un rebote fuerte.",
-    "objetivo_pct": 9.0,
-    "invalidacion_pct": 6.0,
-    "confianza": 42,
-    "confluencia": [
-     "Caída extrema del 28% en 1 mes con la tendencia en contra",
-     "Catalizadores cercanos (Micron, Broadcom) con posible alivio si no decepcionan"
-    ],
-    "contra": "La tendencia es claramente bajista, la caída reciente es todavía de -5,7% en 1 día y un FOMC más duro de lo esperado o malos resultados de Micron pueden profundizar la caída.",
-    "sesgos": "Sesgo de comprar caídas y de extrapolar un rebote. Con una vol de 8,7% diaria, el stop es muy fácil de tocar y la probabilidad real es cercana a la moneda al aire.",
-    "ev_pct": 0.2,
-    "operable": false
-   },
-   {
-    "ticker": "IBE.MC",
-    "direccion": "bajista",
-    "horizonte_dias": 5,
-    "tesis": "Iberdrola, en máximos de 52 semanas y con RSI 72, parece sobrecomprada con el 10 años en 5% y un FOMC restrictivo que penaliza a las utilities, que son activos sensibles a tipos.",
-    "objetivo_pct": 2.5,
-    "invalidacion_pct": 1.5,
-    "confianza": 38,
-    "confluencia": [
-     "Sobrecompra (RSI 72) en máximos de 52 semanas",
-     "Tipos altos del 5% y subida de la Fed como presión sobre las utilities"
-    ],
-    "contra": "Es un activo defensivo con tendencia alcista y flujos de refugio en un entorno risk-off, y el momentum de +5,7% en un mes puede continuar.",
-    "sesgos": "Sesgo de reversión a la media y de buscar techos. El movimiento esperado de 2,0% en 5 sesiones apenas cubre el objetivo, así que la probabilidad es inferior a 40%.",
-    "ev_pct": -0.08,
-    "operable": false
-   }
-  ],
-  "vigilar": [
-   {
-    "ticker": "SMH",
-    "motivo": "Termómetro del miedo a la IA antes de los resultados de Broadcom y Micron: su reacción marcará la dirección de NVDA y del NDX."
-   },
-   {
-    "ticker": "^TNX",
-    "motivo": "El nivel del 5% y la reacción al FOMC de miércoles condicionan small caps, tecnología y el dólar (no operable, es un nivel)."
-   },
-   {
-    "ticker": "DX-Y.NYB",
-    "motivo": "En máximos de 52 semanas, un tono menos duro de la Fed podría cambiar la tendencia del dólar."
+    "motivo": "Volatilidad del 8,7% diario tras caer un 28% en un mes; es el termómetro del miedo a la IA."
    },
    {
     "ticker": "BTC-USD",
-    "motivo": "Rebote desde mínimos tras liquidaciones récord: la persistencia del rebote o un nuevo mínimo dará señal."
+    "motivo": "Rebote desde sobreventa; hay que ver si se sostiene o resulta ser una trampa alcista."
    },
    {
-    "ticker": "BZ=F",
-    "motivo": "Cae un 8,9% en un mes: señal de demanda débil o de dólar fuerte que podría afectar a XLE."
+    "ticker": "DX-Y.NYB",
+    "motivo": "En máximos de 52 semanas antes de una Fed que sube tipos; la guía puede ampliar o revertir el movimiento."
+   },
+   {
+    "ticker": "MSFT",
+    "motivo": "Se comporta distinto al sector tecnológico; ver si el rebote tiene continuidad."
    }
   ],
   "decision": "no operar hoy",
-  "decision_motivo": "Ninguna hipótesis nueva alcanza p>=55 ni EV>=1% tras costes, y el FOMC del miércoles añade riesgo binario con volatilidad muy alta en los activos más atractivos.",
+  "decision_motivo": "Revisión de actualización, solo observación; las decisiones se toman con los precios de cierre de EE. UU., y no hay catalizador nuevo antes del FOMC.",
   "modelo": "claude-sonnet-5-5",
   "uso": {
-   "tokens_entrada": 9236,
-   "tokens_salida": 6166,
-   "coste_usd": 0.0801
+   "tokens_entrada": 9327,
+   "tokens_salida": 2751,
+   "coste_usd": 0.0462
   }
  },
  "calidad": {
