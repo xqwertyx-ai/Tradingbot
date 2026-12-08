@@ -12,5 +12,20 @@
    "El Ibex y Europa rebotan pese a las caídas en Wall Street y con la mira en la Fed"
   ],
   "coste_usd": 0.0433
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-08T21:53:26+00:00",
+  "hora_madrid": "22:53",
+  "clima": "mixto",
+  "resumen": "En esta revisión Wall Street cierra con rebote (S&P +0,5%, NDX +0,9%, XLK +1,5%, MSFT +4%) pese a que el semiconductor no acompaña (SMH -0,1%, NVDA -0,8%). Europa, que abrió al alza, termina en negativo (IBEX -0,5%, DAX y Euro Stoxx -0,2%). Todo gira en torno al FOMC del 9-dic: la subida de 25 pb se da por descontada y el riesgo está en la senda de 2027 (dot plot y rueda de prensa de Warsh). Cripto sigue en mínimos sin rebote (BTC 0,0%, RSI 26).",
+  "titulares": [
+   "Fed prepares to raise rates as debate intensifies over how high they need to go",
+   "Lockhart: Fed Will Settle for 25bps Hike, “Couple of Rate Hikes” May Be Needed for 2027",
+   "La Fed se reúne con el dilema de 2027 por resolver: el mercado espera aumentos de tipos agresivos, pero los analistas lo descartan"
+  ],
+  "coste_usd": 0.083,
+  "resumen_dia": "Asia cerró floja y sin dirección (Nikkei -0,5%, Shanghái -0,5%, Hang Seng +0,4%, con datos del 7-dic) y con el Hang Seng arrastrando un -8,7% mensual. Europa abrió con rebote tras el castigo de los semiconductores del día anterior, pero lo cedió y cerró en negativo, con el IBEX perdiendo los 19.400 y las eléctricas e inmobiliarias flojas (IBE -1,8%). En EE. UU. hubo rebote tecnológico (XLK +1,5%, NDX +0,9%, MSFT +4%) mientras Nvidia, los semis y las small caps (RUT -0,3%) siguieron débiles. El dólar se mantiene en máximos de 52 semanas, el 10 años en el 5,00%, el oro apenas se mueve y el cripto sigue deprimido (BTC -10% en 5 días, ETH y SOL peor), con la sobreventa sin traducirse en rebote. Sesión de espera con sesgo mixto y mucho riesgo de evento por el FOMC."
  }
 ]
