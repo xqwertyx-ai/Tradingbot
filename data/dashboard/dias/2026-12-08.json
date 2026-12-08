@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-08T08:51:32+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Europa y Asia abren con rebote (IBEX +0,8%, Euro Stoxx +0,9%, DAX +0,7%) pese al cierre negativo de Wall Street, liderado por semiconductores (SMH -4%, NVDA -5,7%). Todo el foco está en la Fed del 9-dic: la subida está descontada y lo que importa son las proyecciones de 2027. Cripto intenta estabilizarse tras el desplome, y el oro y el dólar se mueven poco.",
+  "titulares": [
+   "Fed's December rate hike is priced in. Projections for 2027 are the real test",
+   "U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Expected Hike",
+   "El Ibex y Europa rebotan pese a las caídas en Wall Street y con la mira en la Fed"
+  ],
+  "coste_usd": 0.0433
+ }
+]

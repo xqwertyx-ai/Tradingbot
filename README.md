@@ -2,54 +2,54 @@
 
 # 📊 Radar de mercados
 
-**martes 8 dic 2026 · revisión de actualización · 08:07 (Madrid)**
+**martes 8 dic 2026 · revisión de apertura Europa · 09:51 (Madrid)**
 
 <sub>Proyecto de I+D · simulación (paper trading) · no es asesoramiento financiero</sub>
 
 </div>
 
-> **Clima:** 🔴 risk-off (aversión al riesgo)  
-> Revisión de actualización con Asia ya abierta el 8-dic: bolsas asiáticas rebotan (HSI +1,0%, Shanghái +1,1%, Nikkei +0,7%) tras el cierre bajista de EE. UU. (Nasdaq -1,6%, SMH -4%, NVDA -5,7%). El RBA mantiene tipos en máximos de 18 años y el foco global es el FOMC del 9-dic, con una subida de tipos ampliamente descontada. Bitcoin pierde los 50k y rebota con debilidad (+0,3%) tras un desplome de ~30% en tres días.  
-> **Decisión:** no operar hoy — Revisión de actualización, solo observación: las decisiones se toman con el cierre de EE. UU. y a la espera del FOMC.
+> **Clima:** 🟡 mixto  
+> Europa y Asia abren con rebote (IBEX +0,8%, Euro Stoxx +0,9%, DAX +0,7%) pese al cierre negativo de Wall Street, liderado por semiconductores (SMH -4%, NVDA -5,7%). Todo el foco está en la Fed del 9-dic: la subida está descontada y lo que importa son las proyecciones de 2027. Cripto intenta estabilizarse tras el desplome, y el oro y el dólar se mueven poco.  
+> **Decisión:** no operar hoy — Revisión de apertura de Europa solo de observación, con la decisión de la Fed pendiente; las decisiones se toman con precios de cierre de EE. UU.
 
 | Activo | Último | Día | 1 mes | Tendencia |
 |---|--:|--:|--:|---|
 | **S&P 500** | 7.223 | 🔴▼ -1.0% | 🔴▼ -1.8% | ↘️ bajista |
 | **Nasdaq 100** | 26.454 | 🔴▼ -1.6% | 🔴▼ -0.7% | ↘️ bajista |
-| **IBEX 35** | 19.498 | 🔵▲ +0.2% | 🔵▲ +0.7% | ↗️ alcista |
+| **IBEX 35** | 19.647 | 🔵▲ +0.8% | 🔴▼ -0.5% | ➡️ lateral |
 | **Nikkei 225** | 60.012 | 🔵▲ +0.7% | 🔵▲ +4.5% | ➡️ lateral |
 | **Bono EE. UU. 10a (%)** | 5.004 | ▼ -2 pb | ▲ +17 pb | ➡️ lateral |
-| **EUR/USD** | 1.088 | 🔵▲ +0.5% | 🔴▼ -2.4% | ↘️ bajista |
-| **Brent** | 89.45 | 🔴▼ -0.5% | 🔴▼ -9.0% | ↘️ bajista |
-| **Bitcoin** | 47.566 | 🔵▲ +0.3% | 🔴▼ -26.7% | ↘️ bajista |
+| **EUR/USD** | 1.086 | 🔵▲ +0.3% | 🔴▼ -2.6% | ↘️ bajista |
+| **Oro** | 3.806 | 🔵▲ +0.6% | 🔴▼ -6.6% | ↘️ bajista |
+| **Bitcoin** | 47.770 | 🔵▲ +0.8% | 🔴▼ -26.4% | ↘️ bajista |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mapa-dark.png"><img alt="Cambio del día por activo" src="assets/mapa-light.png" width="100%"></picture>
 
 ## 🕒 Hoy, sesión a sesión
 
-- <sub>apertura Europa · prevista ~09:15</sub>
+- **09:51 · apertura Europa** 🟡 Europa y Asia abren con rebote (IBEX +0,8%, Euro Stoxx +0,9%, DAX +0,7%) pese al cierre negativo de Wall Street, liderado por semiconductores (SMH -4%, NVDA -5,7%). Todo el foco está en la Fed del 9-dic: la subida está descontada y lo que importa son las proyecciones de 2027. Cripto intenta estabilizarse tras el desplome, y el oro y el dólar se mueven poco.
 - <sub>cierre EE. UU. · prevista ~22:15</sub>
 
 ## 📰 Noticias clave
 
-- **[macro]** [Fed interest rate hike anticipated with inflation remaining stubbornly persistent](https://news.google.com/rss/articles/CBMisAFBVV95cUxPem9UNWtOcHg3aGZnWG5RRW1qdWQwTEx3SlNYUGZQdGpsOG5oRl9Ya1NkbXp3VGRTWWxpajluY1RpTVFDT1YxNG9QYTkwbktxVjkySnMwME5PUFNjX0FvZ1JJVDNaQmZJRDctY3VuV1FzaFVmRG9MZEZtLU9JcDVFaG5qdGJQamZvQkZiU3hGZWF1WmV0aTN6b0I5akN5RnZiZk53ODlWOUtiM0ZHWno0Zg?oc=5) <sub>Times Union · 08/12 06:19 · ●●●●●</sub>  
-  La subida de la Fed está descontada; la sorpresa potencial está en el tono y las proyecciones, no en la decisión. **Impacto:** Nasdaq, small caps, utilities y oro sensibles a tipos y dólar; un mensaje más duro presionaría la renta variable de larga duración, y uno más suave daría un alivio.
-- **[macro]** [Fed's December rate hike is priced in. Projections for 2027 are the real test](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTQ2ZDlndWh2RExLem8zS3dGT3g3dkJ3TXhSRjBPc1pwT3JQMWtyX1IxUWlRRndZQ3RHS0UxeFJMRHJXNENrQ1FBbTlUcGM5RExYejZNaHU3eGNtLWhYanpGaXBmTXVSTW1od0tEX1dUMXN5eWJHMGtuX3hXdjMyblpCTHZhUDRLVFZKTVY2eTZTSXc3emRGQXJiZHdjV3g0cHdna0pXaDNTaGNuLWpjbE8ta2VvUjlrNDh2Qg?oc=5) <sub>CoinDesk · 08/12 06:29 · ●●●●</sub>  
-  El mercado ya descuenta la subida de diciembre; las proyecciones de 2027 (dot plot) son el verdadero test. **Impacto:** Si el dot plot es más restrictivo, subirían el dólar y los rendimientos y caerían cripto y tecnología; lo contrario favorecería un rebote.
-- **[sectorial]** [Nasdaq Futures Struggle To Rebound After Tech Rout On AI Jitters, Fed Rate Hike Concerns: TSLA, OKLO, COGT, SOXX In Focus](https://news.google.com/rss/articles/CBMiowFBVV95cUxPa2Zka3NFOHZ6cEM5dmliNVVQZDhUV3JmNXJUOTdyUi1mWFJMQ0ZOLTd5X05LM0JGRDgwczZSN2kxMDIybnFEYlZ5QXBLYUJrMVRyWGdqTlBLalpIaElWbHUySzRmV1RRUHl0STFTRnBic2Y4WHJtX2dZWElVU0Zvck84R1BhdlNEaTI2QzY5bEZWWS1OTDhfdnRmOXI1SUUwV0NR?oc=5) <sub>Yahoo Finance · 08/12 04:59 · ●●●●</sub>  
-  Continuación de la venta tecnológica por dudas sobre el gasto en IA, ya reflejada en NVDA (-28% en un mes) y SMH. **Impacto:** Semiconductores y Nasdaq siguen bajo presión; futuros sin rebote claro. Los resultados de Micron y Broadcom son catalizadores próximos.
-- **[cripto]** [Bitcoin Price Crashes Below $50K as Whales Shed 220K BTC: Is Another Sell-Off Coming?](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0VXNEVkX0xoMnlKbEd6TlBlZlRudkkwOHV4QmQzVG1aaUlwQS1vUVIxUlRaeEh5TC10MGRwMXhMYU54V085b3BVUnVaRHRmbklmcGFnZ1FmWkdXcFVIdWZnTU5ud0swLTJFeUdSSl9ORElQNHV5eW9jSEVzUDk5VDlOaXVYbWVOaGo0MXlsQlU5eGJzelNhUHU1V3d3QUdHR1BHcFUxZ3JDdThWXzZfLVh5OWFOell2ejhscNIBwgFBVV95cUxNVWxQbG16YXhWV0VvTGVOeWZCUmNEMHVwelZ4RFBmOFhNTUdQTmh3REhBYmRqTDlQR1VkbkRUcWVlZXlGR0t1YURuc01rVzRfZG1ub0VjVkpIdDVMaEhtZ1ZkQTdqbU0zM2hlXzl3OE5oYU5mZjZSWnpFRXQ5SHBXc0E3ZEZWd1FrRFE0OXV1WDZfSW5HVzBzLUJJUkdualg4aVBtVEZzVUg3dkpCZm00VDkzTXFCUURQU1VoYWJhZlV0dw?oc=5) <sub>Coinpedia · 08/12 07:14 · ●●●</sub>  
-  Continuación de la caída: ballenas vendiendo y pérdida de los 50k, ya muy descontada (RSI 26). **Impacto:** BTC, ETH y SOL en sobreventa; el riesgo de liquidaciones forzadas persiste, aunque el rebote técnico es plausible.
-- **[cripto]** [Bitcoin Drops on NSA Encryption Warning](https://news.google.com/rss/articles/CBMiogFBVV95cUxNUHRrLXR5M1pYVG1FNkFKZ3VZMmFzU2tzLUV5cjI1UkhQREd4Sldfd0VTbDhFTnFWTFdhenBIQ255YlNPQWd3c1RNaFExV1JHRHpEUVVjTTJhRWVYWUFzOUVaVm5vbkJwVzItVDJ6R2xpMmV4WnpiWDlZaU5HV2RvZWZrdXZBalJEZ3Zqa19rQ19XQTNDMkVXZnBreGpyMDhRaVE?oc=5) <sub>WSJ · 07/12 23:34 · ●●●</sub>  
-  Advertencia de la NSA sobre cifrado: factor nuevo de riesgo para la narrativa de seguridad de BTC. **Impacto:** Presión adicional sobre BTC y, por extensión, sobre ETH; mecanismo basado en la confianza más que en flujos medibles.
-- **[macro]** [Australia keeps rates at 18-year high in December, pausing hikes as growth slows](https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html) <sub>CNBC · 08/12 05:08 · ●●</sub>  
-  Pausa del RBA con crecimiento a la baja, en línea con lo esperado (bolsa australiana con leves caídas). **Impacto:** Efecto limitado: AUD ligeramente débil; refuerza la idea de un ciclo de tipos que llega a su techo en algunas economías.
+- **[macro]** [Fed's December rate hike is priced in. Projections for 2027 are the real test](https://news.google.com/rss/articles/CBMivAFBVV95cUxOMTQ2ZDlndWh2RExLem8zS3dGT3g3dkJ3TXhSRjBPc1pwT3JQMWtyX1IxUWlRRndZQ3RHS0UxeFJMRHJXNENrQ1FBbTlUcGM5RExYejZNaHU3eGNtLWhYanpGaXBmTXVSTW1od0tEX1dUMXN5eWJHMGtuX3hXdjMyblpCTHZhUDRLVFZKTVY2eTZTSXc3emRGQXJiZHdjV3g0cHdna0pXaDNTaGNuLWpjbE8ta2VvUjlrNDh2Qg?oc=5) <sub>CoinDesk · 08/12 06:29 · ●●●●●</sub>  
+  La subida de la Fed está descontada; la incertidumbre se traslada a las proyecciones de 2027 (dot plot). **Impacto:** Un tono más duro de lo esperado presionaría a tecnología, small caps y utilities, y reforzaría al dólar; uno más suave aliviaría a los activos de larga duración.
+- **[macro]** [U.S. Treasury Yields Little Changed as Market Ponders Fed’s Rate Path Beyond Expected Hike](https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX3lZOE1YMW9MeFZPOVp3QTU2YnE4R1JoUHBGRzU2ZnpQSEMzY084Qkw0NWNCak4tVV9ZVUg0RFYyZGQxV1NhV1dMbThFeDc4RkRIcGhpaE1fY1Y1amlTWVVjQ1NYMXQzZld5Mk5QQW9UUzhSUXJnUEFYdDRjOFFUNjZSTUg3UjhKNkhtRzVEZ3ZtVFJhZEt3dGQwOG5HdlNFN280LVhJd2hHNHJHU1VDMHJKOWJnaEpMMlF0MWhOT19ZMHRTY0lXTUdDR3RJQ0FvMWNGdGdxSlU?oc=5) <sub>WSJ · 08/12 08:09 · ●●●●</sub>  
+  El 10 años en EE. UU. apenas se mueve (-0,02 pp), cerca del 5%: el mercado espera sin posicionarse. **Impacto:** Tipos largos en niveles altos penalizan a la tecnología y a los activos sensibles a tipos; la falta de movimiento sugiere baja convicción antes del FOMC.
+- **[cripto]** [Bitcoin Price Crashes Below $50K as Whales Shed 220K BTC: Is Another Sell-Off Coming?](https://news.google.com/rss/articles/CBMivAFBVV95cUxQR0VXNEVkX0xoMnlKbEd6TlBlZlRudkkwOHV4QmQzVG1aaUlwQS1vUVIxUlRaeEh5TC10MGRwMXhMYU54V085b3BVUnVaRHRmbklmcGFnZ1FmWkdXcFVIdWZnTU5ud0swLTJFeUdSSl9ORElQNHV5eW9jSEVzUDk5VDlOaXVYbWVOaGo0MXlsQlU5eGJzelNhUHU1V3d3QUdHR1BHcFUxZ3JDdThWXzZfLVh5OWFOell2ejhscNIBwgFBVV95cUxNVWxQbG16YXhWV0VvTGVOeWZCUmNEMHVwelZ4RFBmOFhNTUdQTmh3REhBYmRqTDlQR1VkbkRUcWVlZXlGR0t1YURuc01rVzRfZG1ub0VjVkpIdDVMaEhtZ1ZkQTdqbU0zM2hlXzl3OE5oYU5mZjZSWnpFRXQ5SHBXc0E3ZEZWd1FrRFE0OXV1WDZfSW5HVzBzLUJJUkdualg4aVBtVEZzVUg3dkpCZm00VDkzTXFCUURQU1VoYWJhZlV0dw?oc=5) <sub>Coinpedia · 08/12 07:14 · ●●●●</sub>  
+  Continúa el desplome de bitcoin, con liquidaciones de unos 4.000 M$ y ventas forzadas de firmas; hay rebote parcial pero débil. **Impacto:** BTC, ETH y SOL en sobreventa con posible rebote técnico, pero el apalancamiento forzado y el FOMC pueden frenarlo.
+- **[sectorial]** [U.S. stock futures edge lower as AI uncertainty, Fed jitters persist](https://news.google.com/rss/articles/CBMilgFBVV95cUxNckxJZC15T3RQMU55THl3T3VDNElQUUtQb2pzeWJZWUNUMjZqUU9Za0haM1lncll4WTdrU3dfams5bVZPZDd3T1YwSHAtXzZjNG1pRUpySHgya20zUVhXblpEQjg3VlVTN0lOLXlPeXpPajZ0b0JsbGx4dkZvS1BWUnZENmtLYXlFZ00ybHZaZ2p2N1ZaY0E?oc=5) <sub>Yahoo Finance · 08/12 02:06 · ●●●●</sub>  
+  Los futuros de EE. UU. siguen débiles por la incertidumbre sobre la IA y los nervios ante la Fed. **Impacto:** NVDA, SMH y XLK cargan con la presión de fondo; la tecnología sigue dependiendo de que se calme el miedo a la IA.
+- **[sectorial]** [El Ibex y Europa rebotan pese a las caídas en Wall Street y con la mira en la Fed](https://news.google.com/rss/articles/CBMi0wFBVV95cUxOdzg4X2UwdWhxUjd2OWp0LUJaSFhNRnpfclQwbE5XeUR6czNhemFNS3N0aHBGdHVBd3RwdjVBVGZmcktMOFFxRmtwM0lDeE9pbWZraEdmeWkzZUJOMzF3X3Y5Z05BaXllSEg5RjlCWXZvcDNvZEtjNlRTOWw5Sk43Ti1xd3dCYVgzTlY2RTVzS0YycmF0OEhLNVNEY2tRSkhSOENMd184bTV2aTNVOGE4MWhCb1ZYSDVrOE1XUnNJa3NPQXdsNmZoUmF1T2VLTW11U0lJ?oc=5) <sub>MarketScreener España · 08/12 09:20 · ●●●</sub>  
+  Rebote europeo con Wall Street en rojo; hay desacople parcial, aunque Europa tiene menos peso en IA. **Impacto:** IBEX, Euro Stoxx y DAX suben por rotación y menor exposición al castigo de semiconductores; el movimiento puede revertirse si Wall Street sigue débil tras la Fed.
+- **[macro]** [Australia keeps rates at 18-year high in December, pausing hikes as growth slows](https://www.cnbc.com/2026/12/08/australia-rba-rate-decision-december-.html) <sub>CNBC · 08/12 05:08 · ●●●</sub>  
+  El RBA mantiene los tipos en máximos de 18 años y pausa las subidas por menor crecimiento; es una pausa, no un giro. **Impacto:** AUD cerca de mínimos de un año; refuerza la narrativa de dólar fuerte y de bancos centrales cerca del techo de tipos.
 
-**Divergencias precio-noticia:** El Brent cae un 0,5% (-5,6% en 5 días) pese a un titular de guerra con Irán; el mercado parece ignorar el riesgo de oferta, y XLE se mantiene lateral. · MSFT sube un 1,9% mientras NVDA y SMH se hunden: rotación dentro de la tecnología en lugar de huida generalizada de la IA. · El EUR/USD sube un 0,5% con el dólar sin cambios (DXY +0,0%) y ambos en extremos de 52 semanas: señal mixta, probablemente por cambios de horario entre cierres. · Bolsas asiáticas al alza (HSI +1,0%) frente al cierre bajista en EE. UU.: rebote técnico tras caídas del 7,7% mensual en el HSI, no cambio de tendencia.
+**Divergencias precio-noticia:** Europa sube (+0,7% a +0,9%) mientras Wall Street cae y los futuros de EE. UU. siguen débiles: puede ser rotación o un retraso que se corrija tras el cierre de EE. UU. · MSFT sube un 1,9% mientras NVDA (-5,7%), SMH (-4%) y XLK (-2,2%) se hunden: el castigo se concentra en semiconductores, no en toda la IA. · El oro (+0,6%, +4,9% en 5d) sube con dólar en máximos y 10 años en el 5%, un entorno normalmente adverso para el oro. · Los titulares dicen que bitcoin cayó bajo 50.000 $, pero la tabla lo muestra en 47.770 $ con un +0,8% diario: el rebote es leve y frágil.
 
 ## 🎯 Hipótesis de hoy
 
-_Revisión de actualización: solo observación. Las hipótesis se registran con precios de cierre de EE. UU. Estas son las registradas en el cierre del 2026-12-07._
+_Revisión de apertura Europa: solo observación. Las hipótesis se registran con precios de cierre de EE. UU. Estas son las registradas en el cierre del 2026-12-07._
 
 | Activo | Idea | Plazo | Objetivo / stop | Prob. | EV neto |
 |---|---|--:|--:|--:|--:|
@@ -61,13 +61,15 @@ _Revisión de actualización: solo observación. Las hipótesis se registran con
 
 ## 👀 Valores a vigilar
 
-- **Nasdaq 100** — Reacción al FOMC del 9-dic y a las proyecciones de 2027 tras un cierre débil en tecnología.
-- **Bitcoin** — Los 47-50k determinan si el rebote es sostenible o si siguen las liquidaciones.
-- **Semiconductores (SMH)** — Caída del 4% en un día; los resultados de Micron/Broadcom pueden marcar el rumbo.
-- **Índice dólar** — En máximos de 52 semanas antes del FOMC; sensible a un tono de la Fed más duro o más suave de lo esperado.
-- **Iberdrola** — Sobrecompra (RSI 72) en máximos con un 10 años en torno al 5%.
+- **NVIDIA** — Caída del 28% en un mes: ver si el castigo a semiconductores continúa o se estabiliza tras el FOMC.
+- **Bitcoin** — Sobreventa (RSI 27) con rebote débil; vigilar si se consolida o si hay nuevas liquidaciones.
+- **Índice dólar** — En máximos de 52 semanas; la reacción a las proyecciones de la Fed puede mover divisas, oro y cripto.
+- **IBEX 35** — Rebote europeo con Wall Street débil: comprobar si se sostiene al abrir EE. UU.
+- **Semiconductores (SMH)** — Caída del 4% en un día; epicentro del riesgo de IA y del arrastre sobre el Nasdaq.
 - **EUR/USD** — en mínimos de 52 semanas
-- **Ethereum** — sobreventa (RSI 30)
+- **Ethereum** — sobreventa (RSI 29)
+- **Inditex** — en máximos de 52 semanas
+- **Iberdrola** — en máximos de 52 semanas, sobrecompra (RSI 73)
 
 ## 🧪 Test en vivo: deriva tras resultados
 
@@ -129,20 +131,20 @@ Aún sin operaciones cerradas (cada una dura unos 2 meses). Abiertas: 41.
 |---|--:|--:|--:|--:|--:|--:|---|---|
 | S&P 500 | 7.223 | 🔴▼ -1.0% | 🔴▼ -1.7% | 🔴▼ -1.8% | 🔴▼ -5.9% | 42 | ↘️ bajista | — |
 | Nasdaq 100 | 26.454 | 🔴▼ -1.6% | 🔴▼ -2.3% | 🔴▼ -0.7% | 🔴▼ -10.3% | 42 | ↘️ bajista | — |
-| IBEX 35 | 19.498 | 🔵▲ +0.2% | 🔵▲ +0.5% | 🔵▲ +0.7% | 🔴▼ -1.0% | 53 | ↗️ alcista | — |
-| Euro Stoxx 50 | 6.188 | 🔴▼ -0.2% | 🔵▲ +1.6% | 🔵▲ +0.3% | 🔴▼ -2.0% | 52 | ↗️ alcista | — |
+| IBEX 35 | 19.647 | 🔵▲ +0.8% | 🔵▲ +0.9% | 🔴▼ -0.5% | 🔴▼ -0.1% | 56 | ➡️ lateral | — |
+| Euro Stoxx 50 | 6.244 | 🔵▲ +0.9% | 🔵▲ +1.7% | 🔴▼ -0.7% | 🔴▼ -0.4% | 55 | ➡️ lateral | — |
 | Russell 2000 | 2.725 | 🔴▼ -1.7% | 🔴▼ -0.9% | 🔴▼ -0.2% | 🔴▼ -7.9% | 46 | ↘️ bajista | — |
-| DAX | 25.799 | 🔴▼ -0.5% | 🔵▲ +1.7% | 🔴▼ -0.1% | 🔵▲ +0.9% | 52 | ➡️ lateral | — |
+| DAX | 25.971 | 🔵▲ +0.7% | 🔵▲ +1.6% | 🔴▼ -1.1% | 🔵▲ +2.4% | 55 | ➡️ lateral | — |
 | Nikkei 225 | 60.012 | 🔵▲ +0.7% | 🔴▼ -0.6% | 🔵▲ +4.5% | 🔴▼ -6.7% | 48 | ➡️ lateral | — |
-| Hang Seng | 22.577 | 🔵▲ +1.0% | 🔴▼ -1.0% | 🔴▼ -7.7% | 🔴▼ -10.8% | 43 | ↘️ bajista | — |
-| Shanghái Compuesto | 3.640 | 🔵▲ +1.1% | 🔴▼ -0.4% | 🔴▼ -0.6% | 🔴▼ -7.6% | 51 | ↘️ bajista | — |
+| Hang Seng | 22.553 | 🔵▲ +0.9% | 🔴▼ -1.1% | 🔴▼ -7.8% | 🔴▼ -10.9% | 42 | ↘️ bajista | — |
+| Shanghái Compuesto | 3.640 | 🔵▲ +1.1% | 🔴▼ -0.4% | 🔴▼ -0.6% | 🔴▼ -7.7% | 51 | ↘️ bajista | — |
 | Bono EE. UU. 10a (%) | 5.004 | ▼ -2 pb | ▲ +8 pb | ▲ +17 pb | ▲ +20 pb | 50 | ➡️ lateral | — |
-| EUR/USD | 1.088 | 🔵▲ +0.5% | 🔴▼ -0.1% | 🔴▼ -2.4% | 🔴▼ -6.5% | 35 | ↘️ bajista | en mínimos de 52 semanas |
-| Índice dólar | 104.67 | 🔵▲ +0.0% | 🔴▼ -0.0% | 🔵▲ +2.3% | 🔵▲ +6.0% | 66 | ↗️ alcista | en máximos de 52 semanas |
-| Brent | 89.45 | 🔴▼ -0.5% | 🔴▼ -5.6% | 🔴▼ -9.0% | 🔴▼ -11.6% | 36 | ↘️ bajista | — |
-| Bitcoin | 47.566 | 🔵▲ +0.3% | 🔴▼ -9.8% | 🔴▼ -26.7% | 🔴▼ -44.4% | 26 | ↘️ bajista | sobreventa (RSI 26) |
-| Ethereum | 1.448 | 🔵▲ +0.4% | 🔴▼ -10.1% | 🔴▼ -20.6% | 🔴▼ -46.3% | 30 | ↘️ bajista | sobreventa (RSI 30) |
-| Solana | 59.69 | 🔵▲ +0.7% | 🔴▼ -13.2% | 🔴▼ -20.5% | 🔴▼ -50.6% | 31 | ↘️ bajista | — |
+| EUR/USD | 1.086 | 🔵▲ +0.3% | 🔴▼ -0.2% | 🔴▼ -2.6% | 🔴▼ -6.7% | 32 | ↘️ bajista | en mínimos de 52 semanas |
+| Índice dólar | 104.77 | 🔵▲ +0.1% | 🔵▲ +0.1% | 🔵▲ +2.4% | 🔵▲ +6.1% | 67 | ↗️ alcista | en máximos de 52 semanas |
+| Oro | 3.806 | 🔵▲ +0.6% | 🔵▲ +4.9% | 🔴▼ -6.6% | 🔴▼ -14.7% | 49 | ↘️ bajista | — |
+| Bitcoin | 47.770 | 🔵▲ +0.8% | 🔴▼ -9.5% | 🔴▼ -26.4% | 🔴▼ -44.2% | 27 | ↘️ bajista | sobreventa (RSI 27) |
+| Ethereum | 1.445 | 🔵▲ +0.2% | 🔴▼ -10.3% | 🔴▼ -20.7% | 🔴▼ -46.4% | 29 | ↘️ bajista | sobreventa (RSI 29) |
+| Solana | 59.83 | 🔵▲ +1.0% | 🔴▼ -13.0% | 🔴▼ -20.3% | 🔴▼ -50.5% | 31 | ↘️ bajista | — |
 | Semiconductores (SMH) | 423.32 | 🔴▼ -4.0% | 🔴▼ -5.8% | 🔴▼ -5.5% | 🔴▼ -26.2% | 40 | ↘️ bajista | — |
 | Financieras (XLF) | 56.25 | 🔴▼ -0.4% | 🔴▼ -1.1% | 🔴▼ -2.2% | 🔴▼ -1.8% | 47 | ➡️ lateral | — |
 | Energía (XLE) | 62.49 | 🔴▼ -0.7% | 🔵▲ +0.4% | 🔵▲ +1.4% | 🔴▼ -3.5% | 47 | ➡️ lateral | — |
@@ -151,10 +153,10 @@ Aún sin operaciones cerradas (cada una dura unos 2 meses). Abiertas: 41.
 | Apple | 349.46 | 🔵▲ +1.0% | 🔴▼ -1.3% | 🔵▲ +1.5% | 🔵▲ +10.5% | 51 | ↗️ alcista | — |
 | Microsoft | 458.57 | 🔵▲ +1.9% | 🔴▼ -5.9% | 🔴▼ -14.4% | 🔴▼ -7.2% | 32 | ➡️ lateral | — |
 | ASML | 1.334 | 🔵▲ +0.8% | 🔵▲ +1.3% | 🔴▼ -1.7% | 🔴▼ -24.4% | 42 | ↘️ bajista | — |
-| Banco Santander | 10.64 | 🔴▼ -1.9% | 🔴▼ -2.4% | 🔴▼ -1.7% | 🔴▼ -17.7% | 45 | ↘️ bajista | — |
-| BBVA | 21.79 | 🔴▼ -1.8% | 🔴▼ -2.1% | 🔴▼ -4.8% | 🔴▼ -14.0% | 42 | ➡️ lateral | — |
-| Inditex | 59.66 | 🔵▲ +0.0% | 🔵▲ +1.7% | 🔴▼ -0.7% | 🔵▲ +5.6% | 59 | ➡️ lateral | — |
-| Iberdrola | 23.94 | 🔵▲ +0.5% | 🔵▲ +1.8% | 🔵▲ +5.7% | 🔵▲ +20.2% | 72 | ↗️ alcista | en máximos de 52 semanas, sobrecompra (RSI 72) |
+| Banco Santander | 10.76 | 🔵▲ +1.1% | 🔴▼ -1.7% | 🔴▼ -2.8% | 🔴▼ -14.9% | 48 | ↘️ bajista | — |
+| BBVA | 22.27 | 🔵▲ +1.8% | 🔵▲ +0.0% | 🔴▼ -4.4% | 🔴▼ -10.7% | 48 | ➡️ lateral | — |
+| Inditex | 60.06 | 🔵▲ +0.4% | 🔵▲ +4.1% | 🔵▲ +0.7% | 🔵▲ +10.0% | 61 | ↗️ alcista | en máximos de 52 semanas |
+| Iberdrola | 24.01 | 🔵▲ +0.3% | 🔵▲ +2.6% | 🔵▲ +4.6% | 🔵▲ +19.9% | 73 | ↗️ alcista | en máximos de 52 semanas, sobrecompra (RSI 73) |
 
 </details>
 
