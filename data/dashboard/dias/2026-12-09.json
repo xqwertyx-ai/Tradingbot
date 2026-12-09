@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-09T08:51:41+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Apertura europea cauta y ligeramente alcista (Ibex +0,3%, DAX +0,6%, defensa y bancos al frente) con todo el foco en la decisión de la Fed de hoy, donde se descuenta una subida de 25 pb. Asia cae por semiconductores y la espera de resultados de Nvidia y Broadcom; los futuros de EE. UU. flojos, Trump presiona por recortes y el dólar está en máximos de 21 meses. Bitcoin rebota (+2,3%) con entradas en ETF desde niveles de sobreventa.",
+  "titulares": [
+   "U.S. Treasury Yields Fall Ahead of Anticipated 25-Basis-Point Fed Interest-Rate Hike",
+   "Fed Hawkishness Is Peaking and Looks Priced In: Taking Stock",
+   "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors"
+  ],
+  "coste_usd": 0.036
+ }
+]
