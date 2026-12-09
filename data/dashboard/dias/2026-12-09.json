@@ -12,5 +12,20 @@
    "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors"
   ],
   "coste_usd": 0.036
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-09T21:53:03+00:00",
+  "hora_madrid": "22:53",
+  "clima": "mixto",
+  "resumen": "Desde la apertura de Europa, la Fed ha subido 25 pb por unanimidad y proyecta dos subidas más en 2027, algo más duro que lo descontado. El S&P 500 cierra plano tras un vaivén y el 10 años baja. Broadcom batió resultados después del cierre y mañana se publica el IPC.",
+  "titulares": [
+   "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
+   "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "The closely watched CPI inflation report will be released Thursday. Here's what to expect"
+  ],
+  "coste_usd": 0.0836,
+  "resumen_dia": "Asia cerró mixta, con las dudas sobre los semiconductores y la espera de Nvidia y Broadcom. Europa cerró al alza (DAX +0,8%, Euro Stoxx +0,6%, Ibex +0,3%) a la espera de la Fed. En EE. UU. el S&P 500 acabó plano (0,0%) tras oscilar con la subida de tipos y las señales de más alzas en 2027. El Nasdaq 100 subió un 0,6% con el rebote de NVDA (+2,3%) y SMH (+3%), mientras MSFT caía un 4%. Bitcoin cerró con +5,6% pero devolvió ganancias tras la Fed y volvió a rondar los 50.000 $. Brent cae un 2,8% y el oro sube un 1,7%."
  }
 ]
