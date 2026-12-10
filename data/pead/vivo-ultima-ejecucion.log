@@ -1,4 +1,4 @@
-Resultados: refrescando 34 empresas
+Resultados: refrescando 15 empresas
   resultados: 50/503 (fallos 0)
   resultados: 100/503 (fallos 0)
   resultados: 150/503 (fallos 0)
@@ -17,9 +17,9 @@ Precios...
   precios: 400/504
   precios: 500/504
   precios: 504/504
-  última sesión: 2026-12-09
-Anuncios desde 2026-10-12 en los datos: 981 (con fecha pasada: 482)
-Eventos con reacción reciente: 475; señales de compra: 39
+  última sesión: 2026-12-10
+Anuncios desde 2026-10-12 en los datos: 983 (con fecha pasada: 484)
+Eventos con reacción reciente: 478; señales de compra: 39
 ticker    anuncio           hora   reaccion    entrada       ra    ra_hi  sig_ra
    APP 2026-11-04    tras_cierre 2026-11-05 2026-11-06 0.354487 0.084780       1
   IDXX 2026-11-02 antes_apertura 2026-11-02 2026-11-03 0.223273 0.084670       1
@@ -37,4 +37,4 @@ ticker    anuncio           hora   reaccion    entrada       ra    ra_hi  sig_ra
   FISV 2026-11-03 antes_apertura 2026-11-03 2026-11-04 0.121599 0.084703       1
    TXT 2026-10-29 antes_apertura 2026-10-29 2026-10-30 0.120520 0.084703       1
 Precios: 0 de 498 sin dato en la última sesión
-{"abiertas": 41, "cerradas": 0} pendientes: 1, abiertas: 41
+{"abiertas": 42, "cerradas": 0} pendientes: 0, abiertas: 42
