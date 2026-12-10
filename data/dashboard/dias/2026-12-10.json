@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-10T08:51:33+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "La Fed ha subido tipos un cuarto de punto y señala más subidas (dos en 2027). Asia sube, los futuros de EE. UU. caen (Nasdaq -1% según CNBC) y Europa abre plana o ligeramente a la baja a la espera del IPC de EE. UU. Bitcoin pierde los 50.000 $ y el oro cae por debajo de 3.800 $. Es una revisión de solo observación.",
+  "titulares": [
+   "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
+   "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
+   "La bolsa hoy: Informe de Nvidia y resultados de Broadcom"
+  ],
+  "coste_usd": 0.0347
+ }
+]
