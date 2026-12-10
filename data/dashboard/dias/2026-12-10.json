@@ -12,5 +12,20 @@
    "La bolsa hoy: Informe de Nvidia y resultados de Broadcom"
   ],
   "coste_usd": 0.0347
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-10T21:52:36+00:00",
+  "hora_madrid": "22:52",
+  "clima": "risk-off",
+  "resumen": "Cierre de EE. UU. muy negativo tras la apertura plana de Europa. El IPC de noviembre (3,7 %, con alivio por la gasolina) se suma a la subida de tipos de la Fed y a su señal de más subidas. A esto se añaden el miedo a la financiación de la IA y la caída de Nvidia a mínimos de 52 semanas. El S&P 500 cae un 2,9 %, el Nasdaq 100 un 3,2 %, el dólar sube un 1 % y el bitcoin cae un 6,3 %.",
+  "titulares": [
+   "Stocks tank after Fed hikes rates and signals more are on the way",
+   "Inflation Was 3.7% in November, Helped by Falling Gas Prices",
+   "U.S. Stocks Slide on Inflation, Nvidia, AI Funding Fears"
+  ],
+  "coste_usd": 0.0913,
+  "resumen_dia": "En Asia hubo subidas moderadas según la revisión anterior (la tabla solo llega al 9-dic), con la Fed ya anunciada: subida de 25 pb y dos subidas más señaladas para 2027. Europa abrió plana y cerró con caídas del 1,2 % al 1,4 % (IBEX, DAX, Euro Stoxx) tras el IPC, y los tres índices perdieron su media de 50 sesiones. En EE. UU. la venta se aceleró después del cierre europeo: S&P 500 -2,9 %, Nasdaq 100 -3,2 %, Russell 2000 -3,0 % y semiconductores -5,1 %. El dólar subió un 1,0 % (máximos de 52 semanas), el EUR/USD cayó a mínimos de 52 semanas y el oro cedió un 2,6 %. El bitcoin cayó un 6,3 % y borró el rebote de la semana. Jornada clara de risk-off, con el movimiento de EE. UU. mayor que el de Europa y Asia."
  }
 ]
