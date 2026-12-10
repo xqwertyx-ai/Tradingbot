@@ -2,27 +2,27 @@
 
 # 📊 Radar de mercados
 
-**jueves 10 dic 2026 · revisión de apertura Europa · 09:51 (Madrid)**
+**jueves 10 dic 2026 · revisión de actualización · 10:32 (Madrid)**
 
 <sub>Proyecto de I+D · simulación (paper trading) · no es asesoramiento financiero</sub>
 
 </div>
 
 > **Clima:** 🟡 mixto  
-> La Fed ha subido tipos un cuarto de punto y señala más subidas (dos en 2027). Asia sube, los futuros de EE. UU. caen (Nasdaq -1% según CNBC) y Europa abre plana o ligeramente a la baja a la espera del IPC de EE. UU. Bitcoin pierde los 50.000 $ y el oro cae por debajo de 3.800 $. Es una revisión de solo observación.  
-> **Decisión:** no operar hoy — Revisión de apertura de Europa de solo observación, con el IPC de EE. UU. aún pendiente.
+> Desde la revisión anterior, el mensaje de la Fed (subida de 25 pb y dos subidas más en 2027) se ha ido asimilando. Europa abre con caídas moderadas (IBEX -0,4%, Euro Stoxx -0,6%), los futuros del Nasdaq oscilan entre caídas de más del 1% y alzas con Nvidia, y las criptomonedas pierden con fuerza (BTC -5,4%, por debajo de 48.000 $). Todo queda pendiente del IPC de EE. UU. y de los resultados de Nvidia; es una revisión de solo observación.  
+> **Decisión:** no operar hoy — Revisión de solo observación, con el IPC de EE. UU. y los resultados de Nvidia aún pendientes.
 
 | Activo | Último | Día | 1 mes | Tendencia |
 |---|--:|--:|--:|---|
 | **S&P 500** | 7.258 | 🔵▲ +0.0% | 🔴▼ -3.9% | ↘️ bajista |
 | **Nasdaq 100** | 26.852 | 🔵▲ +0.6% | 🔴▼ -3.8% | ↘️ bajista |
-| **IBEX 35** | 19.386 | 🔴▼ -0.4% | 🔴▼ -3.2% | ➡️ lateral |
+| **IBEX 35** | 19.392 | 🔴▼ -0.4% | 🔴▼ -3.2% | ➡️ lateral |
 | **Nikkei 225** | 59.814 | 🔵▲ +0.8% | 🔴▼ -1.1% | ↘️ bajista |
 | **Bono EE. UU. 10a (%)** | 4.937 | ▼ -7 pb | ▲ +7 pb | ➡️ lateral |
-| **EUR/USD** | 1.086 | 🔴▼ -0.1% | 🔴▼ -2.8% | ↘️ bajista |
-| **Brent** | 89.77 | 🔵▲ +0.1% | 🔴▼ -1.9% | ↘️ bajista |
-| **Oro** | 3.795 | 🔴▼ -0.2% | 🔴▼ -5.8% | ↘️ bajista |
-| **Bitcoin** | 47.720 | 🔴▼ -5.4% | 🔴▼ -22.9% | ↘️ bajista |
+| **EUR/USD** | 1.086 | 🔴▼ -0.0% | 🔴▼ -2.7% | ↘️ bajista |
+| **Brent** | 89.55 | 🔴▼ -0.2% | 🔴▼ -2.1% | ↘️ bajista |
+| **Oro** | 3.782 | 🔴▼ -0.5% | 🔴▼ -6.2% | ↘️ bajista |
+| **Bitcoin** | 47.673 | 🔴▼ -5.4% | 🔴▼ -23.0% | ↘️ bajista |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mapa-dark.png"><img alt="Cambio del día por activo" src="assets/mapa-light.png" width="100%"></picture>
 
@@ -33,24 +33,24 @@
 
 ## 📰 Noticias clave
 
-- **[macro]** [Fed raises rates, sees more hikes coming; Warsh says inflation is too high](https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5) <sub>Reuters · 10/12 06:19 · ●●●●●</sub>  
-  La subida estaba en gran parte esperada, pero la guía de más subidas y el tono de Warsh sobre la inflación endurecen el mensaje. **Impacto:** Presiona al alza el dólar y los rendimientos, y a la baja el oro, las criptomonedas y los valores tecnológicos de larga duración; también las financieras si el crédito se deteriora.
-- **[resultados]** [La bolsa hoy: Informe de Nvidia y resultados de Broadcom](https://news.google.com/rss/articles/CBMiugFBVV95cUxNaEdOUFhHU25fY0xOX3BlYmZObFVoVUpOaUU2NC16bV9kc19aX2xrakROMktweEswOGRTeW5ybERHUndCNnkxUmFtS0hjOVNjVVBWV2VEV1hRX01IUzdVb0NoeXlVbWZmdk83MkRNMWR4VktwTTNGM29XcUVBWjFoSkRwSmRoR1diUG5DUTlEbjBxRnQwR3ZlSFJrLWpMWFhwX1NFME0yLWVKQl9KSmdSRUpfak5IcXEyT0E?oc=5) <sub>XTB.com · 10/12 08:22 · ●●●●</sub>  
-  Broadcom ya publicó y las expectativas ya la recogen; hay que ver cuánto está descontado en SMH y NVDA. **Impacto:** Una guía fuerte de IA sostiene a los semiconductores y a NVDA, y compensa en parte el tono duro de la Fed.
-- **[macro]** [Bolsa e Ibex 35 hoy, en directo | El Ibex apunta a caídas tras subir tipos la Fed y a la espera del IPC de EEUU](https://news.google.com/rss/articles/CBMilAFBVV95cUxOYnoxbUZDQ2U0VzdpT0NrcHl5Ny12UWJpSXl5YjVuZkdLeXpzRmdyYzA2blFCNjFGMUtxamdPMVRhT2NnUW5odWlQbTRNd0lMNUVhOFg5cU8tcl9JdklJc05nX1h0ZUxmcW0tSFFkYlV1MmI3Z1V1em5VbF9MYW55c2R5TzN2cU9ZZEwxYUJzQkwxTVBP?oc=5) <sub>El Confidencial · 10/12 08:20 · ●●●●</sub>  
-  El IPC de EE. UU., aún por publicar, es el siguiente catalizador y puede mover todo el mercado. **Impacto:** Un IPC alto reforzaría el dólar y presionaría a las acciones, a los bonos, al oro y a las criptomonedas; uno bajo daría un rebote.
-- **[macro]** [Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) <sub>CNBC · 10/12 09:32 · ●●●</sub>  
-  La reacción de los futuros contradice a otros titulares (3 los da al alza), así que la señal es mixta. **Impacto:** Si los futuros del Nasdaq caen más de un 1%, el Nasdaq 100 y SMH abrirían a la baja en EE. UU. pese a la subida de NVDA en la sesión anterior.
-- **[macro]** [Spot gold slips below $3,800 after Fed rate hike, signals of more tightening](https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHF5SDdYQ3hieFlkQkxHWHBMXzdSM0taSE1qei1tV3g4YjFpNU5Ra2FVX09XOE9OMW5HZkNrdjRIUUdRQy1fN1JCeDZtcDhyaHd3SUdXVFVvbElMSXRlU0xMeUNqSFBqMkNNanVjMjdQQmxPcENxRmVILTNJc1NaNUxrOVB5TWVseENaWE5BMVlmbkN5WkRyNWdaWDQ0cFQ5a2JtcHF4U3Z6anF6YWRkTA?oc=5) <sub>Anadolu Ajansı · 10/12 07:54 · ●●●</sub>  
-  El descenso del oro era previsible tras el mensaje de la Fed, aunque el movimiento observado es pequeño (-0,2%). **Impacto:** Los tipos reales más altos y el dólar fuerte presionan al oro, que ya viene de un -5,8% en el mes.
-- **[cripto]** [Bitcoin’s Rebound to $50,000 Falters as Fed Signals More Hikes](https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHhNMHI5ZVBXbGhPN1dISURHNHU5QWIwMFJra1RUeGZaUi04VHFvWlBUdmMxUUJ5RkdaQ2RXY3czcEZHUmh5eUxaSm5NTGpDMU5qZjlKQlJTR0VWZFViWW9QWVRUbFVUSUg5OGdJLWZOSkZoeVFRU0xEbzRnWE5QcDd3aDF3XzFmcG1YMm4zOXJ4cEY1dVd6T0s4NGpxTUpUVHAtSmdzZUxzQ19KSzZaUGhB?oc=5) <sub>Bloomberg.com · 10/12 07:39 · ●●●</sub>  
-  El rebote de Bitcoin se detiene en 50.000 $ tras el mensaje de la Fed. **Impacto:** BTC, ETH y SOL siguen presionados por el entorno de tipos altos, aunque llegan sobrevendidos.
+- **[macro]** [Fed Dot Plot Signals Two More Hikes in 2027](https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcG5jd0xac0VKUWxXNXZtY2YyRkZzbnJYUUNYbFE5ckJodWI5aU5ZLXVzcUc2UzhKTHFnVFNNSzRMLWhyYTZ3Ul84X0lGOTE2MllXOXBWRzJMcXk4bDZDeVNrVnBBZXU4TjYySUJmc3JHNHhuU0duWDRTTDQ5ck9RaXRLZEthUDNzODRBOVM5MmhGSmx2MldxbElfcl9uaC0tek9mQU5CcFJFSDhnSXNHcGlqM2hKZkdT?oc=5) <sub>Bitcoin Foundation · 10/12 10:52 · ●●●●●</sub>  
+  La subida de 25 pb estaba descontada, pero la senda de dos subidas más en 2027 es el elemento hawkish que el mercado está digiriendo. **Impacto:** Presión sobre activos de duración larga (tecnología, cripto, oro) y apoyo al dólar; el DXY en máximos de 52 semanas y EUR/USD en mínimos son coherentes.
+- **[cripto]** [Live updates: Bitcoin slips under $48,000 as traders brace for CPI after Fed hike](https://www.coindesk.com/business/2026/12/10/live-updates-bitcoin-slips-under-usd48-000-as-traders-brace-for-cpi-after-fed-hike) <sub>CoinDesk · 10/12 10:52 · ●●●●</sub>  
+  La caída de Bitcoin por debajo de 48.000 $ revierte el rebote anterior y se produce ante un IPC aún por conocer. **Impacto:** BTC, ETH y SOL caen con fuerza (-3% a -5%) por el endurecimiento de la liquidez; el riesgo de nuevas liquidaciones sigue vivo.
+- **[sectorial]** [Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates](https://www.cnbc.com/2026/12/09/stock-market-today-live-updates.html) <sub>CNBC · 10/12 10:07 · ●●●●</sub>  
+  Los futuros del Nasdaq caen más de un 1% tras el mensaje hawkish, aunque Bloomberg (id 4) los muestra al alza gracias a Nvidia: la señal es contradictoria. **Impacto:** Nasdaq, XLK y SMH están expuestos a la volatilidad hasta el IPC y los resultados de Nvidia; el sentido del movimiento no está claro.
+- **[resultados]** [Adobe logra resultados récord, pero se desploma en Bolsa](https://news.google.com/rss/articles/CBMihAFBVV95cUxPT0FvV3ktOXNQSE5jMElKclpRNk94M2dYaTRUckw2d0VqWkc3QVYzdFdQOWNTM21jRTktOHJKdlBYa0oxUmh3dUNTS1BMZDN4QVdIMTlrSnMzNE1KR3FkcTM3NUM2NHhYMHpqY0ozMFpLcTJGZ3U4RG1kRHh5TW0zUm9UNHg?oc=5) <sub>The Officer · 10/12 10:50 · ●●●</sub>  
+  Adobe presenta resultados récord pero se desploma en bolsa: las expectativas eran muy altas o hay temor a que la IA erosione su negocio. **Impacto:** Refuerza el castigo al software y a las tecnológicas ante la IA; MSFT (-4%) ya refleja parte de esa presión.
+- **[macro]** [Treasury yields are little changed after Fed hike as traders await inflation data](https://news.google.com/rss/articles/CBMib0FVX3lxTE9NRV91YzZfcWZnMDllYkw3Sm15blFYOGRHTThkSENXWFkydDkyV2hYTmNzMWRDb05hQWFjdFlWTE1DWU15cjBqa0FwcERQelhWYWV1MUwtUWhxSWwzR0J5NGx3Vk1RQlJUUkVlNDRCd9IBdEFVX3lxTE5Ua0R0TWtBRXNLVGZNV0s3YXNoVWZGanFuenJVRlJNY0J6WG0zSEZZdnlHVlk4MF9MRG5yMEd5SDV4LTM0RTNKNmtsSUxxMWRkZ0JkT1psblNjVzNRQnNfMG5RSFVUYlFKNFFUMXJ6TUoyNFEt?oc=5) <sub>CNBC · 10/12 10:21 · ●●●</sub>  
+  Los rendimientos del Tesoro apenas se mueven tras la Fed: el mercado ya había descontado gran parte del mensaje. **Impacto:** El TNX sin reacción limita el recorrido adicional del dólar y de la presión sobre las acciones de crecimiento a corto plazo; el IPC es ahora el catalizador.
+- **[geopolítica]** [Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war](https://www.cnbc.com/2026/12/10/rubio-zelenskyy-ukraine-war-peace-talks.html) <sub>CNBC · 10/12 10:16 · ●●</sub>  
+  El tono de Rubio sobre las conversaciones Rusia-Ucrania es sombrío, pero no es un cambio material. **Impacto:** Sostiene una pequeña prima geopolítica en el petróleo y en la defensa europea; el Brent (-0,2%) apenas reacciona.
 
-**Divergencias precio-noticia:** Asia sube, con el Nikkei +0,8% y Shanghái +0,5%, pese a una Fed dura, y los futuros de EE. UU. caen: la reacción de los mercados no es unánime. · Los titulares sobre los futuros de EE. UU. se contradicen (Bloomberg los da al alza y CNBC a la baja): hay que confirmar con precios de apertura. · El oro apenas cae (-0,2%) pese a unos tipos reales más altos y a un dólar en máximos de 52 semanas, lo que sugiere que parte del mensaje ya estaba descontada. · Bitcoin cae un 5,4% mientras ETH y SOL caen menos, lo que apunta a un movimiento de liquidación más que a una noticia nueva.
+**Divergencias precio-noticia:** Los futuros del Nasdaq caen más de un 1% (CNBC) pero Bloomberg habla de alzas por Nvidia: hay señales contradictorias, y SMH (+3,0%) y NVDA (+2,3%) cerraron al alza el día anterior. · Asia sube tras la Fed (Nikkei +0,8%, Shanghái +0,5%) mientras Europa y los futuros de EE. UU. flaquean: el mercado asiático parece haber leído el mensaje de forma más benigna o con retraso. · Los rendimientos del Tesoro apenas varían pese a una Fed hawkish, mientras el oro cae -0,5% y BTC -5,4%: el castigo se concentra en los activos sin flujo de caja, no en la renta fija.
 
 ## 🎯 Hipótesis de hoy
 
-_Revisión de apertura Europa: solo observación. Las hipótesis se registran con precios de cierre de EE. UU. Estas son las registradas en el cierre del 2026-12-09._
+_Revisión de actualización: solo observación. Las hipótesis se registran con precios de cierre de EE. UU. Estas son las registradas en el cierre del 2026-12-09._
 
 | Activo | Idea | Plazo | Objetivo / stop | Prob. | EV neto |
 |---|---|--:|--:|--:|--:|
@@ -62,11 +62,11 @@ _Revisión de apertura Europa: solo observación. Las hipótesis se registran co
 
 ## 👀 Valores a vigilar
 
-- **Nasdaq 100** — Los futuros caen más de un 1%, a la espera del IPC y de la reacción de los semiconductores.
-- **Índice dólar** — El dólar está en máximos de 52 semanas tras la Fed; un IPC suave podría provocar un giro.
-- **Bitcoin** — Se mantiene por debajo de 50.000 $ en una zona de sobreventa y es muy sensible al IPC.
-- **Semiconductores (SMH)** — La guía de Broadcom choca con el tono duro de la Fed.
-- **Oro** — Cae por debajo de 3.800 $ y es sensible a los tipos reales y al IPC.
+- **NVIDIA** — Resultados y comentarios de Huang pueden marcar el tono de los semiconductores y del Nasdaq.
+- **Bitcoin** — Pierde los 48.000 $ con el IPC por delante; define si el rebote abierto se invalida.
+- **Índice dólar** — En máximos de 52 semanas; el IPC decidirá si continúa o se agota.
+- **Oro** — El oro cae desde máximos de tres semanas por tipos reales más altos.
+- **Semiconductores (SMH)** — Broadcom y Nvidia pueden provocar hueco alcista, pero el IPC es un riesgo.
 - **Euro Stoxx 50** — cruza a la baja su media de 50 sesiones
 - **EUR/USD** — en mínimos de 52 semanas
 - **Microsoft** — movimiento anómalo hoy (-2.1σ)
@@ -134,21 +134,21 @@ Aún sin operaciones cerradas (cada una dura unos 2 meses). Abiertas: 41.
 |---|--:|--:|--:|--:|--:|--:|---|---|
 | S&P 500 | 7.258 | 🔵▲ +0.0% | 🔴▼ -1.9% | 🔴▼ -3.9% | 🔴▼ -4.4% | 44 | ↘️ bajista | — |
 | Nasdaq 100 | 26.852 | 🔵▲ +0.6% | 🔴▼ -1.9% | 🔴▼ -3.8% | 🔴▼ -7.7% | 46 | ↘️ bajista | — |
-| IBEX 35 | 19.386 | 🔴▼ -0.4% | 🔴▼ -1.0% | 🔴▼ -3.2% | 🔴▼ -0.9% | 50 | ➡️ lateral | — |
-| Euro Stoxx 50 | 6.171 | 🔴▼ -0.6% | 🔴▼ -0.8% | 🔴▼ -3.5% | 🔴▼ -1.4% | 50 | ➡️ lateral | cruza a la baja su media de 50 sesiones |
+| IBEX 35 | 19.392 | 🔴▼ -0.4% | 🔴▼ -1.0% | 🔴▼ -3.2% | 🔴▼ -0.9% | 50 | ➡️ lateral | — |
+| Euro Stoxx 50 | 6.176 | 🔴▼ -0.6% | 🔴▼ -0.7% | 🔴▼ -3.4% | 🔴▼ -1.4% | 51 | ➡️ lateral | cruza a la baja su media de 50 sesiones |
 | Russell 2000 | 2.735 | 🔵▲ +0.7% | 🔴▼ -1.7% | 🔴▼ -3.7% | 🔴▼ -5.4% | 48 | ↘️ bajista | — |
-| DAX | 25.850 | 🔴▼ -0.5% | 🔵▲ +0.1% | 🔴▼ -3.0% | 🔵▲ +1.6% | 52 | ➡️ lateral | — |
+| DAX | 25.861 | 🔴▼ -0.4% | 🔵▲ +0.2% | 🔴▼ -3.0% | 🔵▲ +1.7% | 53 | ➡️ lateral | — |
 | Nikkei 225 | 59.814 | 🔵▲ +0.8% | 🔴▼ -2.9% | 🔴▼ -1.1% | 🔴▼ -8.0% | 48 | ↘️ bajista | — |
 | Hang Seng | 22.424 | 🔴▼ -0.1% | 🔴▼ -0.5% | 🔴▼ -7.8% | 🔴▼ -10.1% | 40 | ↘️ bajista | — |
 | Shanghái Compuesto | 3.653 | 🔵▲ +0.5% | 🔴▼ -0.3% | 🔴▼ -0.8% | 🔴▼ -7.1% | 53 | ↘️ bajista | — |
 | Bono EE. UU. 10a (%) | 4.937 | ▼ -7 pb | ▼ -14 pb | ▲ +7 pb | ▼ -1 pb | 44 | ➡️ lateral | — |
-| EUR/USD | 1.086 | 🔴▼ -0.1% | 🔵▲ +0.1% | 🔴▼ -2.8% | 🔴▼ -6.4% | 33 | ↘️ bajista | en mínimos de 52 semanas |
-| Índice dólar | 104.94 | 🔵▲ +0.3% | 🔴▼ -0.1% | 🔵▲ +2.7% | 🔵▲ +5.9% | 67 | ↗️ alcista | en máximos de 52 semanas |
-| Brent | 89.77 | 🔵▲ +0.1% | 🔴▼ -3.4% | 🔴▼ -1.9% | 🔴▼ -14.2% | 38 | ↘️ bajista | — |
-| Oro | 3.795 | 🔴▼ -0.2% | 🔵▲ +0.6% | 🔴▼ -5.8% | 🔴▼ -13.9% | 49 | ↘️ bajista | — |
-| Bitcoin | 47.720 | 🔴▼ -5.4% | 🔵▲ +10.9% | 🔴▼ -22.9% | 🔴▼ -41.6% | 31 | ↘️ bajista | — |
-| Ethereum | 1.457 | 🔴▼ -3.5% | 🔵▲ +9.8% | 🔴▼ -17.0% | 🔴▼ -41.0% | 34 | ↘️ bajista | — |
-| Solana | 59.65 | 🔴▼ -4.4% | 🔵▲ +5.5% | 🔴▼ -18.4% | 🔴▼ -45.5% | 33 | ↘️ bajista | — |
+| EUR/USD | 1.086 | 🔴▼ -0.0% | 🔵▲ +0.2% | 🔴▼ -2.7% | 🔴▼ -6.3% | 33 | ↘️ bajista | en mínimos de 52 semanas |
+| Índice dólar | 104.82 | 🔵▲ +0.2% | 🔴▼ -0.2% | 🔵▲ +2.5% | 🔵▲ +5.8% | 66 | ↗️ alcista | en máximos de 52 semanas |
+| Brent | 89.55 | 🔴▼ -0.2% | 🔴▼ -3.6% | 🔴▼ -2.1% | 🔴▼ -14.4% | 37 | ↘️ bajista | — |
+| Oro | 3.782 | 🔴▼ -0.5% | 🔵▲ +0.3% | 🔴▼ -6.2% | 🔴▼ -14.2% | 48 | ↘️ bajista | — |
+| Bitcoin | 47.673 | 🔴▼ -5.4% | 🔵▲ +10.8% | 🔴▼ -23.0% | 🔴▼ -41.6% | 31 | ↘️ bajista | — |
+| Ethereum | 1.458 | 🔴▼ -3.4% | 🔵▲ +9.8% | 🔴▼ -16.9% | 🔴▼ -41.0% | 34 | ↘️ bajista | — |
+| Solana | 59.58 | 🔴▼ -4.5% | 🔵▲ +5.4% | 🔴▼ -18.5% | 🔴▼ -45.6% | 33 | ↘️ bajista | — |
 | Semiconductores (SMH) | 435.76 | 🔵▲ +3.0% | 🔴▼ -4.3% | 🔴▼ -10.6% | 🔴▼ -22.2% | 43 | ↘️ bajista | — |
 | Financieras (XLF) | 56.20 | 🔴▼ -0.3% | 🔴▼ -1.8% | 🔴▼ -3.1% | 🔴▼ -1.2% | 47 | ➡️ lateral | — |
 | Energía (XLE) | 62.82 | 🔵▲ +0.3% | 🔴▼ -1.3% | 🔵▲ +1.4% | 🔴▼ -3.2% | 49 | ➡️ lateral | — |
@@ -157,10 +157,10 @@ Aún sin operaciones cerradas (cada una dura unos 2 meses). Abiertas: 41.
 | Apple | 352.27 | 🔴▼ -0.5% | 🔵▲ +0.4% | 🔵▲ +0.5% | 🔵▲ +7.9% | 53 | ↗️ alcista | — |
 | Microsoft | 457.89 | 🔴▼ -4.0% | 🔴▼ -3.9% | 🔴▼ -16.0% | 🔴▼ -7.0% | 36 | ➡️ lateral | movimiento anómalo hoy (-2.1σ) |
 | ASML | 1.309 | 🔴▼ -1.5% | 🔴▼ -0.2% | 🔴▼ -13.5% | 🔴▼ -22.4% | 40 | ↘️ bajista | — |
-| Banco Santander | 10.63 | 🔴▼ -1.2% | 🔴▼ -2.0% | 🔴▼ -5.9% | 🔴▼ -16.8% | 45 | ↘️ bajista | — |
-| BBVA | 21.99 | 🔴▼ -1.0% | 🔴▼ -0.9% | 🔴▼ -6.9% | 🔴▼ -12.3% | 45 | ➡️ lateral | — |
-| Inditex | 59.72 | 🔴▼ -0.1% | 🔵▲ +0.1% | 🔴▼ -0.6% | 🔵▲ +11.2% | 58 | ➡️ lateral | en máximos de 52 semanas |
-| Iberdrola | 23.12 | 🔴▼ -0.1% | 🔴▼ -2.5% | 🔴▼ -0.3% | 🔵▲ +17.3% | 52 | ➡️ lateral | — |
+| Banco Santander | 10.66 | 🔴▼ -0.9% | 🔴▼ -1.7% | 🔴▼ -5.6% | 🔴▼ -16.5% | 46 | ↘️ bajista | — |
+| BBVA | 22.00 | 🔴▼ -1.0% | 🔴▼ -0.8% | 🔴▼ -6.8% | 🔴▼ -12.3% | 45 | ➡️ lateral | — |
+| Inditex | 59.74 | 🔴▼ -0.1% | 🔵▲ +0.1% | 🔴▼ -0.6% | 🔵▲ +11.2% | 58 | ➡️ lateral | en máximos de 52 semanas |
+| Iberdrola | 23.11 | 🔴▼ -0.1% | 🔴▼ -2.5% | 🔴▼ -0.4% | 🔵▲ +17.2% | 52 | ➡️ lateral | — |
 
 </details>
 
