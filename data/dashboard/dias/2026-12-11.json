@@ -12,5 +12,20 @@
    "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
   ],
   "coste_usd": 0.0365
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-11T21:53:25+00:00",
+  "hora_madrid": "22:53",
+  "clima": "mixto",
+  "resumen": "En el cierre de EE. UU. el S&P 500 apenas sube (+0,3%) y el Nasdaq 100 rebota (+1,3%) con semiconductores al frente (SMH +3,3%). Europa cerró en rojo y el mensaje de la Fed sigue duro: Cook habla de dos o tres subidas más y el dot plot refleja dos subidas en 2027. El Brent se hunde un 8,2% y arrastra a la energía (XLE -4,8%), mientras el cripto sigue débil.",
+  "titulares": [
+   "CIO Notebook: Fed Raises Rates, Dot Plot Now Reflects Two Hikes in 2027",
+   "Cook: Fed still needs two or three hikes to curb inflation",
+   "Dow falls more than 1,500 points Thursday after Fed rate increase, inflation report"
+  ],
+  "coste_usd": 0.0801,
+  "resumen_dia": "Asia abrió con fuertes caídas tras la subida de la Fed y el dot plot hawkish (Nikkei -3,8% según la revisión anterior). Europa cerró a la baja (Euro Stoxx -0,7%, DAX -1,1%, Ibex en torno a -2,2% según titulares) por la Fed, la inflación y las dudas sobre la financiación de la IA. En EE. UU. hubo un rebote moderado después del desplome del jueves (Dow -1.500 puntos), liderado por semiconductores y tecnología, pero el índice cede más de un 3% en la semana. El Brent cayó un 8,2% por la esperanza de desescalada en Irán y la supuesta tregua en Ucrania, y arrastró a la energía. El dólar sigue fuerte, el cripto continúa muy débil (BTC cerca de 46.700 $) y el balance del día es mixto, con sesgo defensivo."
  }
 ]
