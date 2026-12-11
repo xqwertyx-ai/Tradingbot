@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-11T08:51:29+00:00",
+  "hora_madrid": "09:51",
+  "clima": "risk-off",
+  "resumen": "Desde la revisión anterior, la Fed ha subido tipos con un dot plot hawkish tras un IPC persistente. Asia (Nikkei -3,8%) y Europa abren con fuertes caídas, mientras el dólar se refuerza y el temor a la financiación de la IA golpea a semiconductores y tecnología. El Brent se desploma (-6,9%) por la esperanza de desescalada en Irán, una divergencia clara con el clima risk-off.",
+  "titulares": [
+   "Las acciones caen y el dÃ³lar se dispara despuÃ©s de la subida de tipos de la Reserva Federal",
+   "Stock Market Tanks On Hawkish Fed & AI Credit Crunch",
+   "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation"
+  ],
+  "coste_usd": 0.0365
+ }
+]
