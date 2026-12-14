@@ -12,5 +12,20 @@
    "Equities: Hawkish Fed and AI fears drove broad selloff - Deutsche Bank"
   ],
   "coste_usd": 0.0366
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-14T21:53:43+00:00",
+  "hora_madrid": "22:53",
+  "clima": "risk-off",
+  "resumen": "Cierre de EE. UU. claramente risk-off: el S&P 500 cae un 1,2% y pierde los 7.000, el Nasdaq 100 un 1,4% y los semiconductores un 2,8%. La Fed endurecida (Musalem pide «unas cuantas» subidas más) y el dólar en máximos pesan sobre tecnología, oro y cripto. Europa quedó plana, y Oracle se disparó tras el cierre con un +80% en la nube. Es el único catalizador alcista nuevo, y aún no está en los precios de cierre.",
+  "titulares": [
+   "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+   "Fed’s Musalem Says a ‘Few More’ Rate Hikes Needed to Tame Prices",
+   "S&P 500 ends below 7,000 as Wall Street extends amid inflation, tech worries (SP500)"
+  ],
+  "coste_usd": 0.0833,
+  "resumen_dia": "Asia abrió mixta: según la revisión anterior, el Nikkei subió un 1,9%. Europa se movió sin rumbo (IBEX -0,1% defendiendo los 19.000, DAX +0,2%, Euro Stoxx plano) a la espera del BCE del jueves, que se descuenta como subida. En EE. UU. la sesión fue de ventas: S&P 500 -1,2%, Nasdaq 100 -1,4%, Russell 2000 -1,0%, NVDA en mínimos de 52 semanas y MSFT en sobreventa. El dólar cerró en máximos de 52 semanas, el oro cayó un 1,6% y el Bitcoin un 2,6% (cerca de 46k). Tras el cierre, Oracle subió con fuerza por sus resultados y su nube, lo que abre la duda de si el miedo a la IA se suaviza mañana frente a una Fed halcón."
  }
 ]
