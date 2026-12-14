@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-14T08:51:54+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Apertura de Europa sin rumbo claro (IBEX, DAX y Euro Stoxx planos) a la espera del BCE del jueves, con el mercado descontando una subida y la Fed ya endurecida. Asia mixta (Nikkei +1,9%), petróleo y oro a la baja, dólar en máximos y cripto débil, con el Bitcoin cerca de 47k tras una caída del 23% en un mes. Esta revisión es solo de observación y no se proponen hipótesis.",
+  "titulares": [
+   "ECB And BOE Expected to Match Fed’s Hike, But Not Its Guidance",
+   "U.S. Two- to 10-Year Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+   "Equities: Hawkish Fed and AI fears drove broad selloff - Deutsche Bank"
+  ],
+  "coste_usd": 0.0366
+ }
+]
