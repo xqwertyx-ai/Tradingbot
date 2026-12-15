@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-15T08:51:29+00:00",
+  "hora_madrid": "09:51",
+  "clima": "risk-off",
+  "resumen": "En la apertura de Europa se consolida el tono risk-off de la víspera: Asia cae con mínimos de 52 semanas en el Hang Seng, el dólar se mantiene en máximos de 52 semanas y el Brent sigue a la baja. Europa abre plana (IBEX +0,1%, Euro Stoxx -0,2%) y los futuros de EE. UU. apuntan algo al alza a la espera del dato de inflación mayorista. Los titulares mantienen el foco en subidas de la Fed y el BCE, dudas sobre el gasto en IA y la debilidad de las criptomonedas.",
+  "titulares": [
+   "Asian Stocks Fall as Fed Rate-Hike Concerns, AI Jitters Weigh",
+   "El BCE prepara otra subida de tipos y mira a marzo con De Cos",
+   "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes"
+  ],
+  "coste_usd": 0.0368
+ }
+]
