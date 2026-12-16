@@ -12,5 +12,20 @@
    "El BCE subirÃ¡ maÃ±ana los tipos al 2,75% y entrarÃ¡ en fase restrictiva"
   ],
   "coste_usd": 0.0468
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-16T21:53:17+00:00",
+  "hora_madrid": "22:53",
+  "clima": "mixto",
+  "resumen": "Desde la revisión de apertura de Europa, la Fed ha publicado proyecciones restrictivas y el dólar ha marcado nuevos máximos. Aun así, Wall Street ha cerrado con un fuerte rebote liderado por semiconductores (SMH +5,5%, NDX +2,0%). Europa cerró antes de ese giro y acabó con caídas, a la espera del BCE de mañana.",
+  "titulares": [
+   "Dollar scales new highs on hawkish Fed projections, fresh US data",
+   "Bessent Says Fed Looking Backwards, Signals It’s Hitting Stocks",
+   "Fed's Bowman says any energy pullback, AI slowdown could shift rate path next year"
+  ],
+  "coste_usd": 0.0849,
+  "resumen_dia": "Asia cerró mixta y a la defensiva, con el Hang Seng en mínimos de 52 semanas y el yen cerca de 162 por dólar. Europa abrió y cerró en risk-off por las apuestas de subida de la Fed en enero y la expectativa de una subida del BCE mañana; el IPC británico (3,6%) no dio alivio. Con el dólar en máximos de 52 semanas, cedieron el oro (-1,6%) y el euro. En EE. UU. hubo un rebote tecnológico: SMH +5,5%, NVDA +3,4%, NDX +2,0%, mientras el Russell solo subió +0,8% y los cripto siguieron débiles, con BTC cerca de mínimos desde 2024. El día fue mixto: la renta variable de EE. UU. rebotó sobre una base muy sobrevendida, pero el dólar fuerte y el tono de la Fed siguen pesando en Europa, el oro y los cripto."
  }
 ]
