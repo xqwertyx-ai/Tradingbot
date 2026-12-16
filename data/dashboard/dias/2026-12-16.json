@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-16T08:51:38+00:00",
+  "hora_madrid": "09:51",
+  "clima": "risk-off",
+  "resumen": "Apertura de Europa en tono risk-off: sigue la presión por las apuestas de subida de la Fed en enero (IPP caliente, Goldman adelanta su previsión) y se espera que el BCE suba tipos al 2,75% mañana. El dato británico (IPC 3,6%, sin cambios) debilita la libra y resta apuestas de subida al BoE. El dólar sube a máximos de 52 semanas, y el euro, el oro, el Brent y las bolsas europeas ceden. Es una revisión solo de observación, sin hipótesis nuevas.",
+  "titulares": [
+   "Goldman Sachs shifts Fed rate hike forecast to January after Williams' remarks",
+   "Los mercados interpretan los datos del IPP de EE. UU. como una señal de alza de tasas de la Fed en enero -- Market Talk",
+   "El BCE subirÃ¡ maÃ±ana los tipos al 2,75% y entrarÃ¡ en fase restrictiva"
+  ],
+  "coste_usd": 0.0468
+ }
+]
