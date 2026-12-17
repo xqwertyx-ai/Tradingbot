@@ -17,12 +17,13 @@ Precios...
   precios: 400/504
   precios: 500/504
   precios: 504/504
-  última sesión: 2026-12-15
-Anuncios desde 2026-10-12 en los datos: 984 (con fecha pasada: 484)
-Eventos con reacción reciente: 480; señales de compra: 40
+  última sesión: 2026-12-17
+Anuncios desde 2026-10-12 en los datos: 987 (con fecha pasada: 492)
+Eventos con reacción reciente: 487; señales de compra: 41
 ticker    anuncio           hora   reaccion    entrada       ra    ra_hi  sig_ra
    APP 2026-11-04    tras_cierre 2026-11-05 2026-11-06 0.354487 0.084780       1
   IDXX 2026-11-02 antes_apertura 2026-11-02 2026-11-03 0.223273 0.084670       1
+   JBL 2026-12-16 antes_apertura 2026-12-16 2026-12-17 0.198876 0.083961       1
    GEN 2026-10-28    tras_cierre 2026-10-29 2026-10-30 0.161931 0.084703       1
    VRT 2026-10-28 antes_apertura 2026-10-28 2026-10-29 0.161402 0.084686       1
   CVNA 2026-10-28    tras_cierre 2026-10-29 2026-10-30 0.160636 0.084703       1
@@ -35,43 +36,5 @@ ticker    anuncio           hora   reaccion    entrada       ra    ra_hi  sig_ra
    PNR 2026-10-27 antes_apertura 2026-10-27 2026-10-28 0.122428 0.085037       1
   ALLE 2026-10-22 antes_apertura 2026-10-22 2026-10-23 0.121998 0.085256       1
   FISV 2026-11-03 antes_apertura 2026-11-03 2026-11-04 0.121599 0.084703       1
-   TXT 2026-10-29 antes_apertura 2026-10-29 2026-10-30 0.120520 0.084703       1
 Precios: 0 de 498 sin dato en la última sesión
-Traceback (most recent call last):
-  File "pandas/_libs/index.pyx", line 748, in pandas._libs.index.DatetimeEngine.get_loc
-  File "pandas/_libs/hashtable_class_helper.pxi", line 2767, in pandas._libs.hashtable.Int64HashTable.get_item
-  File "pandas/_libs/hashtable_class_helper.pxi", line 2791, in pandas._libs.hashtable.Int64HashTable.get_item
-KeyError: 1797379200
-
-During handling of the above exception, another exception occurred:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3816, in get_loc
-    return self._engine.get_loc(casted_key)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "pandas/_libs/index.pyx", line 716, in pandas._libs.index.DatetimeEngine.get_loc
-  File "pandas/_libs/index.pyx", line 750, in pandas._libs.index.DatetimeEngine.get_loc
-KeyError: Timestamp('2026-12-16 00:00:00')
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/datetimes.py", line 2240, in get_loc
-    return Index.get_loc(self, key)
-           ^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/base.py", line 3823, in get_loc
-    raise KeyError(key) from err
-KeyError: Timestamp('2026-12-16 00:00:00')
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/home/runner/work/Tradingbot/Tradingbot/scripts/pead_vivo.py", line 54, in <module>
-    book = live.update(live.load(), ev, px)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/Tradingbot/Tradingbot/pead/live.py", line 84, in update
-    i_e = days.get_loc(pd.Timestamp(p["entrada"]))
-          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/datetimes.py", line 2242, in get_loc
-    raise KeyError(orig_key) from err
-KeyError: Timestamp('2026-12-16 00:00:00')
+{"abiertas": 42, "cerradas": 2, "neto_medio": -0.022156543247866478, "ic": 0.06123878082478902, "acierto": 0.5, "frente_spy": 0.04862835932870929} pendientes: 0, abiertas: 42
