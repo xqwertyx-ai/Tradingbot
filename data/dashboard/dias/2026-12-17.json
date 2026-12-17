@@ -12,5 +12,20 @@
    "Dollar scales new highs on hawkish Fed projections, fresh US data"
   ],
   "coste_usd": 0.0352
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-17T21:53:40+00:00",
+  "hora_madrid": "22:53",
+  "clima": "risk-on",
+  "resumen": "Desde la apertura de Europa, el rebote de EE. UU. se ha ampliado mucho: el S&P 500 cierra en +3,2% y el Nasdaq 100 en +4,4%, con un rally histórico de chips (SMH +8,3%, NVDA +11,8%). El BCE subió 25 pb y dejó abierta la puerta a más, el BoE mantuvo tipos y el IBEX cortó su racha de cinco caídas (+1,0%). Tras el cierre, Micron supera previsiones pero cae, y Nike decepciona.",
+  "titulares": [
+   "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - ABC News",
+   "Watch Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
+   "Oil prices surge 4% as Iran escalates attacks on Middle East tankers"
+  ],
+  "coste_usd": 0.0817,
+  "resumen_dia": "Asia, con último dato del 16-12, cerró floja: Nikkei -0,3%, Hang Seng -0,8% en mínimos de 52 semanas y Shanghái plano. Europa rebotó tras el repunte de EE. UU. posterior a la Fed y tras la subida de tipos del BCE, que ya estaba descontada pero abre la puerta a más: IBEX +1,0%, Euro Stoxx 50 +1,7% y DAX +1,4%. En EE. UU. el rally se amplió a lo largo de la sesión (S&P +3,2%, NDX +4,4%, chips +8%), con el bono a 10 años en 4,97% y un dólar algo más débil. El oro rebotó un 2,1% y las criptos se recuperaron tras su mayor caída (ETH +9,7%, BTC +4,4%). Tras el cierre, Micron cae pese a sus resultados récord y Nike falla en ventas y beneficios."
  }
 ]
