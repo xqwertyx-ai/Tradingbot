@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-17T08:51:40+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Europa abre con rebote (IBEX ~+0,6%, tras cinco caídas seguidas) siguiendo el rebote de EE. UU. tras la Fed y a la espera de una subida de tipos del BCE que el mercado da por descontada. El oro cae por la probabilidad de más subidas de la Fed y el dólar toca máximos. Bitcoin sigue frágil (miedo a la criptografía por IA, liquidaciones) aunque rebota hoy.",
+  "titulares": [
+   "ECB Will Hike Again to Tame Iran War Inflation: Decision Guide",
+   "Gold futures slide 2.5% as Fed hike probability hits 80.4%.",
+   "Dollar scales new highs on hawkish Fed projections, fresh US data"
+  ],
+  "coste_usd": 0.0352
+ }
+]
