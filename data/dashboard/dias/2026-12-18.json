@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-18T08:51:30+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Desde la revisión anterior, Asia ha cerrado mixta-alcista (Nikkei +1,2%) pese a que el Banco de Japón ha subido tipos al 1,5% (máximo en 31 años) con inflación subyacente al alza. Europa abre plana (IBEX 0,0%, Euro Stoxx +0,1%) y los futuros del Nasdaq-100 caen por Micron, que cae tras publicar resultados récord. Es una revisión solo de observación: no se proponen hipótesis.",
+  "titulares": [
+   "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "El Banco de Japón sube los tipos de interés al 1,5%, su nivel más alto en 31 años",
+   "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates"
+  ],
+  "coste_usd": 0.0364
+ }
+]
