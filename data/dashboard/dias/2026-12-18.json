@@ -12,5 +12,20 @@
    "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates"
   ],
   "coste_usd": 0.0364
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-18T21:51:14+00:00",
+  "hora_madrid": "22:51",
+  "clima": "mixto",
+  "resumen": "Desde la revisión de apertura, Europa ha cerrado con subidas de en torno al 1% y Wall Street ha dado la vuelta a un inicio débil por Micron, con S&P 500 y Nasdaq 100 en +1,5%. El mensaje de la Fed (Williams: la inflación impulsada por la IA exige tipos más altos) ha reforzado al dólar y ha hundido al oro. El crudo ha cedido pese al riesgo con Irán, mientras las criptomonedas rebotaban.",
+  "titulares": [
+   "Dollar Finishes Higher and Gold Slides on Hawkish Fed Comments",
+   "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+   "Economía.- (AMP) Micron se desploma un 10% en Bolsa pese a superar expectativas en sus resultados trimestrales"
+  ],
+  "coste_usd": 0.0807,
+  "resumen_dia": "Asia cerró mixta-alcista tras la subida del Banco de Japón al 1,5% (máximo en 31 años), con el Nikkei al alza y el Hang Seng en mínimos de 52 semanas. Europa abrió plana, con el BCE y el BoJ subiendo tipos, y cerró con avances de en torno al 1% (IBEX +0,9%, Euro Stoxx +1,1%). En EE. UU. Micron cayó cerca de un 10% pese a superar previsiones y los futuros del Nasdaq empezaron débiles, pero los gigantes tecnológicos y las financieras impulsaron un cierre fuerte (S&P +1,5%, Nasdaq 100 +1,5%). El discurso restrictivo de la Fed dejó el dólar en máximos de 52 semanas, el bono a 10 años cerca del 5% y el oro en -1,6%. El Brent cayó un 1,7% y las criptomonedas rebotaron con fuerza (BTC +2,7%, ETH +4,6%)."
  }
 ]
