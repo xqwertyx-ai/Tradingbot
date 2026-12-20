@@ -1,6 +1,6 @@
 # Informe: mercados BTC 5 min de Polymarket
 
-Generado: 2026-12-13 19:55 UTC. Simulación con datos históricos públicos; no es asesoramiento financiero.
+Generado: 2026-12-20 10:49 UTC. Simulación con datos históricos públicos; no es asesoramiento financiero.
 
 ## Datos
 - Mercados resueltos: 16134 (2026-09-30 18:15 → 2026-12-06 14:10 UTC)
