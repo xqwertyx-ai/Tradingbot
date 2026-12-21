@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-21T08:51:43+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Es una revisión de solo observación. Asia y Europa abren la semana de Navidad con subidas moderadas (Nikkei +1,6%, DAX +0,8%, IBEX +0,3%), apoyadas en el rally de Wall Street del viernes. La atención está en el PCE de esta semana, con el mercado descontando más subidas de la Fed tras la última, y en la guerra de Irán/Hormuz sin resolver. El dólar sigue en máximos de 52 semanas y el cripto sigue débil. Los precios de EE. UU. son del cierre del 18-12 y aún no reflejan el lunes.",
+  "titulares": [
+   "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+   "Treasury yields hold nearly flat ahead of PCE inflation data and holiday-shortened week",
+   "Euro struggles near 21-month lows amid higher Oil prices, Fed hiking bets"
+  ],
+  "coste_usd": 0.0454
+ }
+]
