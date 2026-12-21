@@ -2,26 +2,27 @@
 
 # 📊 Radar de mercados
 
-**lunes 21 dic 2026 · revisión de cierre EE. UU. · 22:48 (Madrid)**
+**lunes 21 dic 2026 · revisión de actualización · 22:53 (Madrid)**
 
 <sub>Proyecto de I+D · simulación (paper trading) · no es asesoramiento financiero</sub>
 
 </div>
 
 > **Clima:** 🟡 mixto  
-> Wall Street cierra su cuarta jornada al alza (S&P +0,7%, Nasdaq 100 +0,3%) mientras el 10 años recupera el 5% antes de los datos de inflación. Europa cierra con subidas claras (DAX +1,3%, IBEX +0,7%). Los semiconductores, el cripto, el oro y el Brent ceden, así que la jornada no es un risk-on limpio. Frente a la revisión anterior, el movimiento nuevo es la subida de tipos largos en EE. UU. y la debilidad del cripto con las bolsas al alza.  
-> **Decisión:** no operar hoy — Las dos hipótesis nuevas tienen un valor esperado neto cercano a cero y confianza inferior a 55, y es mejor esperar al PCE y al PIB.
+> Wall Street encadena su cuarta subida (S&P +0,7%, Nasdaq 100 +0,3%) y Europa cierra con avances claros (DAX +1,3%, IBEX +0,7%) mientras el 10 años recupera el 5% antes del dato de inflación. Frente a la revisión de la mañana, lo nuevo es la subida de tipos largos, el desacople del cripto (BTC -3,4%, ETH -4,2%) con bolsas al alza y la caída de oro, Brent y semiconductores. Revisión de solo observación: no se proponen hipótesis.  
+> **Decisión:** no operar hoy — Revisión de actualización de solo observación; las decisiones se toman con los cierres de EE. UU.
 
 | Activo | Último | Día | 1 mes | Tendencia |
 |---|--:|--:|--:|---|
 | **S&P 500** | 7.349 | 🔵▲ +0.7% | 🔵▲ +2.4% | ➡️ lateral |
 | **Nasdaq 100** | 27.898 | 🔵▲ +0.3% | 🔵▲ +5.2% | ➡️ lateral |
 | **IBEX 35** | 19.138 | 🔵▲ +0.7% | 🔵▲ +1.4% | ➡️ lateral |
+| **Nikkei 225** | 60.482 | 🔵▲ +1.2% | 🔵▲ +2.5% | ➡️ lateral |
 | **Bono EE. UU. 10a (%)** | 5.01 | ▲ +3 pb | ▼ -4 pb | ➡️ lateral |
-| **EUR/USD** | 1.07 | 🔴▼ -0.3% | 🔴▼ -2.5% | ↘️ bajista |
-| **Brent** | 88.79 | 🔴▼ -1.4% | 🔴▼ -3.5% | ↘️ bajista |
-| **Oro** | 3.633 | 🔴▼ -1.2% | 🔴▼ -1.4% | ↘️ bajista |
-| **Bitcoin** | 44.837 | 🔴▼ -3.4% | 🔴▼ -24.7% | ↘️ bajista |
+| **EUR/USD** | 1.07 | 🔴▼ -0.3% | 🔴▼ -2.4% | ↘️ bajista |
+| **Brent** | 88.78 | 🔴▼ -1.4% | 🔴▼ -3.5% | ↘️ bajista |
+| **Oro** | 3.634 | 🔴▼ -1.2% | 🔴▼ -1.4% | ↘️ bajista |
+| **Bitcoin** | 44.844 | 🔴▼ -3.4% | 🔴▼ -24.7% | ↘️ bajista |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mapa-dark.png"><img alt="Cambio del día por activo" src="assets/mapa-light.png" width="100%"></picture>
 
@@ -34,100 +35,90 @@
 
 ## 📰 Noticias clave
 
-- **[macro]** [10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays](https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html) <sub>CNBC · 21/12 22:07 · ●●●●</sub>  
-  Parcialmente esperada: el 10 años ya estaba cerca del 5% y el mercado descuenta subidas de la Fed, pero volver a superar el 5% es un nivel simbólico. **Impacto:** Presiona a la renta variable de duración larga (Nasdaq, tecnología, small caps), al oro y al cripto, y sostiene al dólar. Favorece a los bancos por el margen de intereses.
+- **[macro]** [Core PCE Inflation Stays Sticky and Keeps Fed Rate Hikes in Play](https://news.google.com/rss/articles/CBMipgFBVV95cUxOeGxWNTNwXzJXaFpla0pyUFRKMnpXVms4bE1pUXFNQzBOdW8tM2tZdjJkOFdBTFI0aDNMQ19veTluaWRIOW5aajRadllvOW0yaDFiWkx1VmRhMVUtaGdKTWVwY21FT3FfSTZUYWp5bExpMkV6bTZmRGhiMHl4MGtPdkxVdW5vR2xxWEhSYXVTUmdBeTJ2MzVGTnlDUTZrYVAwb1ZjaGlR?oc=5) <sub>www.stonex.com · 21/12 17:11 · ●●●●●</sub>  
+  El PCE núcleo sigue pegajoso, lo que mantiene vivas las subidas de la Fed; el mercado ya las descuenta en buena parte, por lo que no es una sorpresa clara. **Impacto:** Más subidas de la Fed apoyan al dólar (DX-Y.NYB, EURUSD=X bajista) y presionan a oro, cripto y activos de duración larga (NDX, small caps).
 - **[macro]** [PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcVN5djFVQ1FyajJNN3Rtc09ZWlZreHVyVDZwcVlGbnFoaFN3aDF6bmhrenV6TkJfMWRzbHgwTlQ5dGxLeXAwbUROU0ZpYmM3QUVId1NHa2xIOS05QlI4bm5CWm9PdUtzWXhLMmNXQ2VpS2IyUU5kTzM0eU45NWJRY2lKMDJtWm1sNl9Sc3BjSTNtdTRtTTNkenlSeUE?oc=5) <sub>Yahoo Finance · 21/12 18:43 · ●●●●</sub>  
-  Dato esperado: la clave es la sorpresa en el PCE subyacente frente al consenso, aún por conocer según los titulares. **Impacto:** Un PCE pegajoso mantiene la subida de la Fed de enero sobre la mesa y pesa sobre los activos de largo plazo. Uno suave aliviaría tipos y pondría en duda la subida del dólar.
-- **[geopolítica]** [Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue](https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html) <sub>CNBC · 21/12 17:02 · ●●●</sub>  
-  No es sorpresa: la guerra de Irán sigue sin resolverse y continúan los ataques en Hormuz. **Impacto:** Prima de riesgo de oferta para el Brent y XLE. Pero el Brent cae un 1,4%, lo que sugiere que el mercado resta importancia al riesgo o se centra en la demanda.
-- **[política/regulación]** [Fate of Fed's rate-projection chart uncertain as Warsh retools public communications](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5) <sub>Reuters · 21/12 21:35 · ●●●</sub>  
-  Novedad moderada: Warsh reforma la comunicación de la Fed y el futuro del gráfico de tipos (dot plot) es incierto. **Impacto:** Menos guía futura implica más volatilidad de tipos ante cada dato. Es negativo para activos de duración larga y neutral en dirección.
+  Los precios podrían haberse estabilizado en noviembre, pero la Fed podría subir de todos modos; es una lectura mixta y ya conocida. **Impacto:** Un dato suave podría aliviar el 10 años y los tecnológicos; uno firme reforzaría el dólar y los tipos largos.
+- **[macro]** [Treasuries Notably Lower Ahead Of Key Inflation Data](https://news.google.com/rss/articles/CBMiiAFBVV95cUxOellpc25hRXR3V1FEUEFwdDkxWTg1Vy12LV9hYm4tVGxBR0tEYWlaUGFwZDlCSnRGWk4wYklRQzhkLWg0NXlUNTV3TnVPR2lQRFFlUmJsMG94RUExUEhxNWhlNHZJNHY2NWdzamZ5SmQ5T1VrLTJHZGl6bnk1eXRNVnFQOW1TcHZl?oc=5) <sub>Nasdaq · 21/12 21:21 · ●●●●</sub>  
+  La caída de los bonos antes del dato refleja posicionamiento ante inflación; el 10 años en 5,01% es el movimiento nuevo de la sesión. **Impacto:** Rendimientos al alza son un viento en contra para valoraciones de crecimiento, oro y cripto; favorecen a los bancos.
+- **[geopolítica]** [Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue](https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html) <sub>CNBC · 21/12 17:02 · ●●●●</sub>  
+  Rubio dice que no hay cercanía a una solución de la guerra con Irán y los ataques en Ormuz continúan: continuidad, no sorpresa. **Impacto:** Prima de riesgo de oferta para Brent (BZ=F) y XLE, aunque el Brent cae un 1,4% hoy, lo que indica que el mercado no la prima.
 - **[cripto]** [Blackrock’s Bitcoin ETF Short Interest Hits Record High as Bears Pile In](https://news.google.com/rss/articles/CBMipgFBVV95cUxOazBoU3ZUR1RkVk1zRl9xV0FGcmNrS2xYaDRITjE1Z2w2OXZiM2J2NU9JQzBRQjJMZzBaYjNhMy1PYmEwZ2wtMnRkNlRpRXl2bmRBcWxWY3JjQThTZVpUVk5sLWZDb2QybmVnY3FMUlhuR0tiQ1htcDR1NlJRaGNrbXFrTlM2ek1uMnEwNS1wQUFqN2FtdkZBVlUyaHlFZmJRaDlMejNB?oc=5) <sub>Bitcoin News · 21/12 21:09 · ●●●</sub>  
-  El interés corto récord en el ETF de bitcoin de BlackRock confirma el sentimiento bajista, ya reflejado en la caída del 25% mensual. **Impacto:** Presión vendedora a corto plazo sobre BTC, ETH y SOL. Es también un posible combustible para un rebote por cierre de cortos si cambia el viento.
-- **[resultados]** [El Ibex recupera los 19.100 puntos pese al hundimiento de Enagás y Logista](https://news.google.com/rss/articles/CBMiswFBVV95cUxORUxqUVJUY01Mck9CM2pGaVJ1YXpKX0xiMFZOZXUtVkx6bzFlTUhTUjBidU1iMmJkdzduU0xWTDI3bTBTT09yUGVEeXVNVUQ5MWllb19WNGNIclp0YlcyN2VpaUVpQ3JoY0hsRzJnbUZ5ejVlSmFjcjBNU2JiUFpqNkNEb2ZNd2ZCMFF5XzIyVlo5Y2pLRzkwbWlIa3hyRnhtUUwxYzRWcVo0Qi1lM19MRnczVQ?oc=5) <sub>Bolsamania · 21/12 17:56 · ●●</sub>  
-  Ya se conocía desde la mañana: Altria descarta una opa sobre Logista y el valor se hunde. **Impacto:** Efecto idiosincrático en Logista y Enagás. No cambia la tendencia del IBEX, que sube un 0,7% gracias a los bancos.
+  El interés corto récord en el ETF de bitcoin de BlackRock indica posicionamiento bajista extremo; es nuevo pero no concluyente. **Impacto:** Presión bajista continuada en BTC-USD, aunque el posicionamiento extremo puede alimentar un rebote por cobertura de cortos.
+- **[resultados]** [Altria descarta una opa sobre Logista y provoca su desplome en Bolsa](https://news.google.com/rss/articles/CBMizAFBVV95cUxOTmJQazVwTXQ1UjB6eGRoNmMtR0ZoV1VIbkV3TUVYVmFVUGpkRk5Ja2doZWpmbS14SUFEZlhsNkNWYkJ3U08ydDYyWkxieC13OFA1OF9ocnplZ1FzemlIZ19Ib3FsOEpsbFdSNHVRcjZVNGVvbFQtODhhNUI3OFJkT0VRalpQaC1ZZmt2V1BSbGZFTkV6czVuOXFZdG8xcWhxYmdoTlk1elUzV1VZY1YzY2VReW1YV3FnQXA3ZUZkdFNBTHhjb2xiLVlQWkzSAcwBQVVfeXFMTU9YMVdpdmZLbFExWUFBbnE1UWcwcTlJNXcyYm5DanQ2MldENEpXZHdlbzFqZTJ5U1o1WUk5Y1BTNG5FMDZLT0V2M0M5WHRaaTRIaGY0UFltSDlSeWFPWVlGTDZzZ1FmbzVnd2kyMWFWTEtDeVZWamVZSTB0NzduRjlYV0ktNlQtT0xxd2hxcGtZR2dBek1mVWpNUkxlT3hvTjVJLTdkc09DdnpUYngxS0Y2alNZN2VEYjhZUlJSeGF3MXBBN1B0eWZXWlF2?oc=5) <sub>Expansión · 21/12 09:40 · ●●●</sub>  
+  Altria descarta una opa sobre Logista, lo que es una sorpresa negativa específica para esa compañía. **Impacto:** Hundimiento de Logista (y Enagás) que lastra al IBEX, pero el índice sube un 0,7% apoyado en la banca (SAN.MC +1,7%, BBVA.MC +1,8%).
 
-**Divergencias precio-noticia:** El cripto cae con fuerza (BTC -3,4%, ETH -4,3%) en un día de subidas en las bolsas: el mercado lo trata como activo sensible a tipos y a la liquidez, no como activo de riesgo ligado a las acciones. · XLE sube un 0,8% mientras el Brent cae un 1,4%, pese a que los ataques en Hormuz continúan. · SMH (-1,0%) y ASML (-1,8%) caen con el S&P al alza, tras subir un 12% y un 11% en 5 días: parece una recogida de beneficios en chips. · El 10 años supera el 5% y el dólar apenas se mueve (-0,1%), mientras el oro cae un 1,2%: el oro reacciona más a los tipos reales que el dólar.
+**Divergencias precio-noticia:** Bolsas al alza con el 10 años en 5% y expectativas de subidas de la Fed: el mercado parece más centrado en el efecto de fin de año y en la IA que en el riesgo de tipos. · El Brent baja un 1,4% pese a los ataques en Ormuz y la guerra sin resolver, mientras XLE sube un 0,8%. · Bitcoin y cripto caen con fuerza (-3% a -4%) en un día de subidas de bolsa y baja volatilidad: se debilita la correlación con el riesgo. · El oro cae un 1,2% con el dólar apenas cambiado (-0,1%), lo que apunta más a tipos reales al alza que a un movimiento del dólar. · SMH -1,0% y ASML -1,8% mientras los titulares hablan de chipmakers liderando el rally: la rotación dentro del sector no cuadra con la narrativa.
 
 ## 🎯 Hipótesis de hoy
+
+_Revisión de actualización: solo observación. Las hipótesis se registran con precios de cierre de EE. UU. Estas son las registradas en el cierre del 2026-12-21._
 
 | Activo | Idea | Plazo | Objetivo / stop | Prob. | EV neto |
 |---|---|--:|--:|--:|--:|
 | 🔴▼ **Oro** | Con el 10 años por encima del 5%, el dólar en máximos y la Fed abierta a subir, el coste de oportunidad de mantener oro sigue aumentando. | 5 ses. | +2.7% / −1.8% | 42% | +0.0% 👀 |
 | 🔴▼ **Nasdaq 100** | Tras +7,5% en 5 días, el 10 años en el 5% y una Fed que podría subir tipos, el Nasdaq 100 es vulnerable a un dato de inflación que no sea suave. | 5 ses. | +3.0% / −2.0% | 40% | -0.1% 👀 |
 
-<details><summary>Argumentos en contra</summary>
-
-- **Oro** · El riesgo geopolítico por Irán/Hormuz y las compras de bancos centrales pueden dar un suelo; un PCE suave haría caer los tipos y rebotaría el oro. Sesgos: Sesgo de continuación tras un día de caída y de narrativa macro coherente. La probabilidad queda por debajo de 50 porque el movimiento exigido es de 1,5σ diarias y no hay catalizador nuevo.
-- **Nasdaq 100** · La estacionalidad navideña (Santa Claus rally), el impulso de la IA y las bajas liquideces de fin de año favorecen la continuación alcista; el índice cruza al alza su media de 50 sesiones. Sesgos: Sesgo de reversión a la media y de ver señales bajistas en un mercado muy subido. La probabilidad refleja que no hay un catalizador claro y la estacionalidad juega en contra.
-
-</details>
-
 <sub>Prob.: probabilidad de tocar el objetivo antes que el stop · EV: valor esperado neto de costes · ✅ se opera en simulación (EV ≥ 1% y prob. ≥ 55%) · 👀 solo se mide</sub>
 
 ## 👀 Valores a vigilar
 
-- **Bono EE. UU. 10a (%)** — Si se consolida por encima del 5% tras el PCE y el PIB, presiona a la renta variable, al oro y al cripto.
-- **Bitcoin** — Interés corto récord en el ETF de BlackRock: puede dar un rebote por cierre de cortos o una caída hacia 40.000 $.
-- **Brent** — Cae un 1,4% pese a los ataques en Hormuz y puede reaccionar a cualquier novedad de la guerra de Irán.
-- **Semiconductores (SMH)** — Se enfría tras +12% en 5 días y con la debilidad de ASML; confirma o no la recogida de beneficios en chips.
-- **Índice dólar** — En máximos de 52 semanas; una ruptura o un fallo marcaría EUR/USD y el oro.
-- **Nasdaq 100** — cruza al alza su media de 50 sesiones
+- **Bono EE. UU. 10a (%)** — El dato de inflación puede mover el 10 años desde el 5% y condicionar a bolsa, oro y dólar.
+- **Nasdaq 100** — Tras +7,5% en 5 sesiones, es vulnerable a un dato de inflación firme.
+- **Bitcoin** — Interés corto récord en el ETF y caída en solitario; vigilar si rebota o continúa la caída.
+- **Brent** — Divergencia entre riesgo geopolítico en Ormuz y precio a la baja.
+- **EUR/USD** — En mínimos de 52 semanas; atención a un rebote técnico frente a un dólar sostenido por la Fed.
 - **Euro Stoxx 50** — cruza al alza su media de 50 sesiones
 - **DAX** — cruza al alza su media de 50 sesiones
 - **Hang Seng** — en mínimos de 52 semanas
-- **EUR/USD** — en mínimos de 52 semanas
+- **Índice dólar** — en máximos de 52 semanas
 
 ## 🧪 Test en vivo: deriva tras resultados
 
 Regla congelada desde el 2026-10-15: comprar al cierre del día siguiente a una reacción a resultados entre el 10% mejor y vender 40 sesiones después. Objetivo: ≥ 1% neto por operación. [Por qué esta regla](reports/pead.md)
 
-**Cerradas: 2** · neto medio -2.22% (±6.12) · aciertos 50% · frente a SPY +4.86%
+**Cerradas: 6** · neto medio +1.05% (±3.97) · aciertos 67% · frente a SPY +5.98%
 
 | Empresa | Entrada | Sesiones | Resultado | SPY mismo periodo |
 |---|---|--:|--:|--:|
-| JBL | 2026-12-17 | 1/40 | +1.6% | +1.1% |
-| ORCL | 2026-12-16 | 2/40 | +7.2% | +4.5% |
-| SNPS | 2026-12-10 | 6/40 | +8.7% | +3.4% |
-| HPQ | 2026-11-27 | 15/40 | -7.2% | -0.1% |
-| DLTR | 2026-11-25 | 16/40 | -0.7% | +1.5% |
-| PANW | 2026-11-20 | 19/40 | +42.0% | +5.4% |
-| TJX | 2026-11-19 | 20/40 | +0.4% | +1.6% |
-| TSN | 2026-11-17 | 22/40 | -1.8% | -0.7% |
-| TTWO | 2026-11-11 | 26/40 | -9.2% | -4.3% |
-| FERG | 2026-11-10 | 27/40 | -7.8% | -3.0% |
-| ABNB | 2026-11-09 | 28/40 | -3.1% | -3.4% |
-| APP | 2026-11-06 | 29/40 | +25.7% | -1.1% |
-| CF | 2026-11-06 | 29/40 | -8.7% | -1.1% |
-| CPAY | 2026-11-06 | 29/40 | +3.6% | -1.1% |
-| TPR | 2026-11-06 | 29/40 | -8.8% | -1.1% |
-| VRSK | 2026-11-06 | 29/40 | +1.1% | -1.1% |
-| CDW | 2026-11-05 | 30/40 | +17.5% | -0.8% |
-| JKHY | 2026-11-05 | 30/40 | -15.5% | -0.8% |
-| MOS | 2026-11-05 | 30/40 | -4.1% | -0.8% |
-| SWK | 2026-11-05 | 30/40 | -13.7% | -0.8% |
-| XYZ | 2026-11-05 | 30/40 | -12.1% | -0.8% |
-| ZBH | 2026-11-05 | 30/40 | -2.9% | -0.8% |
-| FISV | 2026-11-04 | 31/40 | -21.1% | -5.1% |
-| IDXX | 2026-11-03 | 32/40 | +5.8% | -3.6% |
-| CBOE | 2026-11-02 | 33/40 | +6.1% | -3.3% |
-| GDDY | 2026-11-02 | 33/40 | -12.6% | -3.3% |
-| REGN | 2026-11-02 | 33/40 | +7.1% | -3.3% |
-| VLTO | 2026-11-02 | 33/40 | -0.2% | -3.3% |
-| CMG | 2026-10-30 | 34/40 | +12.0% | -3.7% |
-| CVNA | 2026-10-30 | 34/40 | +16.6% | -3.7% |
-| GEN | 2026-10-30 | 34/40 | +9.9% | -3.7% |
-| HII | 2026-10-30 | 34/40 | -2.6% | -3.7% |
-| NCLH | 2026-10-30 | 34/40 | +11.0% | -3.7% |
-| TXT | 2026-10-30 | 34/40 | -8.2% | -3.7% |
-| FLEX | 2026-10-29 | 35/40 | -4.6% | -5.5% |
-| LH | 2026-10-29 | 35/40 | +3.5% | -5.5% |
-| VRT | 2026-10-29 | 35/40 | -22.0% | -5.5% |
-| PNR | 2026-10-28 | 36/40 | +0.5% | -5.8% |
-| ALLE | 2026-10-23 | 39/40 | +1.3% | -4.3% |
-| BX | 2026-10-23 | 39/40 | -3.6% | -4.3% |
-| NDAQ | 2026-10-23 | 39/40 | +9.5% | -4.3% |
-| ROP | 2026-10-23 | 39/40 | +3.9% | -4.3% |
+| JBL | 2026-12-17 | 2/40 | +1.1% | +1.7% |
+| ORCL | 2026-12-16 | 3/40 | +7.6% | +5.1% |
+| SNPS | 2026-12-10 | 7/40 | +6.8% | +4.0% |
+| HPQ | 2026-11-27 | 16/40 | -3.3% | +0.4% |
+| DLTR | 2026-11-25 | 17/40 | -4.4% | +2.1% |
+| PANW | 2026-11-20 | 20/40 | +43.7% | +6.0% |
+| TJX | 2026-11-19 | 21/40 | -2.2% | +2.2% |
+| TSN | 2026-11-17 | 23/40 | -2.2% | -0.1% |
+| TTWO | 2026-11-11 | 27/40 | -9.2% | -3.7% |
+| FERG | 2026-11-10 | 28/40 | -7.9% | -2.5% |
+| ABNB | 2026-11-09 | 29/40 | -2.7% | -2.8% |
+| APP | 2026-11-06 | 30/40 | +26.8% | -0.5% |
+| CF | 2026-11-06 | 30/40 | -7.1% | -0.5% |
+| CPAY | 2026-11-06 | 30/40 | +0.8% | -0.5% |
+| TPR | 2026-11-06 | 30/40 | -7.3% | -0.5% |
+| VRSK | 2026-11-06 | 30/40 | +1.0% | -0.5% |
+| CDW | 2026-11-05 | 31/40 | +16.1% | -0.2% |
+| JKHY | 2026-11-05 | 31/40 | -16.0% | -0.2% |
+| MOS | 2026-11-05 | 31/40 | -1.6% | -0.2% |
+| SWK | 2026-11-05 | 31/40 | -13.4% | -0.2% |
+| XYZ | 2026-11-05 | 31/40 | -12.5% | -0.2% |
+| ZBH | 2026-11-05 | 31/40 | -3.7% | -0.2% |
+| FISV | 2026-11-04 | 32/40 | -21.5% | -4.6% |
+| IDXX | 2026-11-03 | 33/40 | +7.0% | -3.0% |
+| CBOE | 2026-11-02 | 34/40 | +5.4% | -2.7% |
+| GDDY | 2026-11-02 | 34/40 | -13.2% | -2.7% |
+| REGN | 2026-11-02 | 34/40 | +7.1% | -2.7% |
+| VLTO | 2026-11-02 | 34/40 | -0.0% | -2.7% |
+| CMG | 2026-10-30 | 35/40 | +13.1% | -3.2% |
+| CVNA | 2026-10-30 | 35/40 | +18.7% | -3.2% |
+| GEN | 2026-10-30 | 35/40 | +10.7% | -3.2% |
+| HII | 2026-10-30 | 35/40 | +0.3% | -3.2% |
+| NCLH | 2026-10-30 | 35/40 | +9.5% | -3.2% |
+| TXT | 2026-10-30 | 35/40 | -6.3% | -3.2% |
+| FLEX | 2026-10-29 | 36/40 | -6.0% | -4.9% |
+| LH | 2026-10-29 | 36/40 | +3.5% | -4.9% |
+| VRT | 2026-10-29 | 36/40 | -20.7% | -4.9% |
+| PNR | 2026-10-28 | 37/40 | +2.0% | -5.3% |
 
 ## 📈 Tendencias (6 meses)
 
@@ -143,16 +134,17 @@ Regla congelada desde el 2026-10-15: comprar al cierre del día siguiente a una 
 | Euro Stoxx 50 | 6.160 | 🔵▲ +0.6% | 🔵▲ +1.4% | 🔵▲ +3.7% | 🔴▼ -2.2% | 52 | ↗️ alcista | cruza al alza su media de 50 sesiones |
 | Russell 2000 | 2.696 | 🔵▲ +0.3% | 🔵▲ +2.9% | 🔵▲ +1.5% | 🔴▼ -6.7% | 49 | ➡️ lateral | — |
 | DAX | 25.787 | 🔵▲ +1.3% | 🔵▲ +1.7% | 🔵▲ +4.0% | 🔵▲ +1.5% | 54 | ↗️ alcista | cruza al alza su media de 50 sesiones |
+| Nikkei 225 | 60.482 | 🔵▲ +1.2% | 🔵▲ +5.1% | 🔵▲ +2.5% | 🔴▼ -4.7% | 52 | ➡️ lateral | — |
 | Hang Seng | 22.007 | 🔵▲ +0.6% | 🔴▼ -1.0% | 🔴▼ -3.7% | 🔴▼ -11.1% | 37 | ↘️ bajista | en mínimos de 52 semanas |
 | Shanghái Compuesto | 3.620 | 🔵▲ +0.1% | 🔴▼ -0.3% | 🔵▲ +1.2% | 🔴▼ -6.8% | 48 | ➡️ lateral | — |
 | Bono EE. UU. 10a (%) | 5.01 | ▲ +3 pb | ▲ +15 pb | ▼ -4 pb | ▲ +4 pb | 54 | ➡️ lateral | cruza al alza su media de 50 sesiones |
-| EUR/USD | 1.07 | 🔴▼ -0.3% | 🔴▼ -0.8% | 🔴▼ -2.5% | 🔴▼ -6.5% | 32 | ↘️ bajista | en mínimos de 52 semanas |
+| EUR/USD | 1.07 | 🔴▼ -0.3% | 🔴▼ -0.8% | 🔴▼ -2.4% | 🔴▼ -6.5% | 32 | ↘️ bajista | en mínimos de 52 semanas |
 | Índice dólar | 106.18 | 🔴▼ -0.1% | 🔵▲ +0.2% | 🔵▲ +2.2% | 🔵▲ +5.5% | 67 | ↗️ alcista | en máximos de 52 semanas |
-| Brent | 88.79 | 🔴▼ -1.4% | 🔵▲ +4.7% | 🔴▼ -3.5% | 🔴▼ -10.5% | 44 | ↘️ bajista | — |
-| Oro | 3.633 | 🔴▼ -1.2% | 🔴▼ -1.5% | 🔴▼ -1.4% | 🔴▼ -17.0% | 41 | ↘️ bajista | — |
-| Bitcoin | 44.837 | 🔴▼ -3.4% | 🔵▲ +1.9% | 🔴▼ -24.7% | 🔴▼ -45.2% | 34 | ↘️ bajista | — |
-| Ethereum | 1.474 | 🔴▼ -4.3% | 🔵▲ +8.5% | 🔴▼ -11.4% | 🔴▼ -38.7% | 44 | ↘️ bajista | — |
-| Solana | 57.43 | 🔴▼ -3.4% | 🔵▲ +6.0% | 🔴▼ -20.8% | 🔴▼ -45.3% | 39 | ↘️ bajista | — |
+| Brent | 88.78 | 🔴▼ -1.4% | 🔵▲ +4.7% | 🔴▼ -3.5% | 🔴▼ -10.5% | 44 | ↘️ bajista | — |
+| Oro | 3.634 | 🔴▼ -1.2% | 🔴▼ -1.5% | 🔴▼ -1.4% | 🔴▼ -17.0% | 41 | ↘️ bajista | — |
+| Bitcoin | 44.844 | 🔴▼ -3.4% | 🔵▲ +1.9% | 🔴▼ -24.7% | 🔴▼ -45.2% | 34 | ↘️ bajista | — |
+| Ethereum | 1.475 | 🔴▼ -4.2% | 🔵▲ +8.6% | 🔴▼ -11.3% | 🔴▼ -38.7% | 44 | ↘️ bajista | — |
+| Solana | 57.53 | 🔴▼ -3.2% | 🔵▲ +6.2% | 🔴▼ -20.6% | 🔴▼ -45.2% | 39 | ↘️ bajista | — |
 | Semiconductores (SMH) | 465.93 | 🔴▼ -1.0% | 🔵▲ +12.3% | 🔵▲ +4.1% | 🔴▼ -23.3% | 53 | ➡️ lateral | — |
 | Financieras (XLF) | 54.95 | 🔵▲ +0.1% | 🔵▲ +2.4% | 🔴▼ -1.1% | 🔵▲ +0.3% | 46 | ➡️ lateral | — |
 | Energía (XLE) | 60.55 | 🔵▲ +0.8% | 🔵▲ +3.9% | 🔴▼ -0.6% | 🔴▼ -2.0% | 47 | ➡️ lateral | — |
@@ -182,8 +174,8 @@ Registro completo: [`data/dashboard/hipotesis.csv`](data/dashboard/hipotesis.csv
 
 <details><summary>Fuentes y calidad de datos</summary>
 
-- Precios: 3 contrastados, 25 sin segunda fuente, 0 dudosos (⚠️, difieren > 0,5%), 1 sin dato.
-- Fuentes de precio usadas: Yahoo (28).
+- Precios: 3 contrastados, 26 sin segunda fuente, 0 dudosos (⚠️, difieren > 0,5%), 0 sin dato.
+- Fuentes de precio usadas: Yahoo (29).
 - Titulares: Google News · mercados ES: ok (100); Google News · markets: ok (100); Google News · crypto: ok (100); CNBC: ok (30); MarketWatch: ok (10); CoinDesk: ok (15); Expansión: ok (52).
 - Análisis: claude-sonnet-5-5.
 - Reglas de tendencia: alcista si el precio está sobre sus medias de 50 y 200 sesiones y sube en el mes; bajista al revés; si no, lateral.

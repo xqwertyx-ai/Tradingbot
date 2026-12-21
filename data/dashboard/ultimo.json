@@ -1,7 +1,7 @@
 {
- "generado": "2026-12-21T21:48:42.136385+00:00",
- "modo": "cierre",
- "evento": "usa-cierre",
+ "generado": "2026-12-21T21:53:46.547760+00:00",
+ "modo": "actualización",
+ "evento": "manual",
  "activos": [
   {
    "ticker": "^GSPC",
@@ -166,6 +166,32 @@
    ]
   },
   {
+   "ticker": "^N225",
+   "name": "Nikkei 225",
+   "group": "Índices",
+   "key": true,
+   "level": false,
+   "fuente": "Yahoo",
+   "calidad": "sin contraste",
+   "last": 60482.3515625,
+   "date": "2026-12-18",
+   "chg_1d": 0.011986599291010425,
+   "chg_5d": 0.05068638907097589,
+   "chg_1m": 0.024702889753528412,
+   "chg_3m": -0.04741683767369731,
+   "vol20_ann": 0.3656977622810103,
+   "ma50": 61512.52125,
+   "ma200": 62625.74083984375,
+   "dist_ma50": -0.016747316913139798,
+   "dist_ma200": -0.03422537200518161,
+   "rsi14": 52.498428156202735,
+   "from_high": -0.1642198786296979,
+   "from_low": 0.20148938763971835,
+   "z_1d": 0.5887626666593438,
+   "trend": "lateral",
+   "flags": []
+  },
+  {
    "ticker": "^HSI",
    "name": "Hang Seng",
    "group": "Índices",
@@ -255,21 +281,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 1.0700910091400146,
+   "last": 1.0702054500579834,
    "date": "2026-12-21",
-   "chg_1d": -0.0027715313032617983,
-   "chg_5d": -0.007790271594518172,
-   "chg_1m": -0.02450502718355463,
-   "chg_3m": -0.06525412715563028,
-   "vol20_ann": 0.07043772644568293,
-   "ma50": 1.1022758150100709,
-   "ma200": 1.1416343784332275,
-   "dist_ma50": -0.02919850497650822,
-   "dist_ma200": -0.06266749726948351,
-   "rsi14": 32.0838511885044,
-   "from_high": -0.10956659715394967,
-   "from_low": 0.002739484252210378,
-   "z_1d": -0.7808303082913919,
+   "chg_1d": -0.002664882672063662,
+   "chg_5d": -0.0076841596926645606,
+   "chg_1m": -0.024400702841784194,
+   "chg_3m": -0.06515416072768898,
+   "vol20_ann": 0.07040795346885809,
+   "ma50": 1.1022781038284302,
+   "ma200": 1.1416349506378174,
+   "dist_ma50": -0.02909669860904618,
+   "dist_ma200": -0.06256772406970124,
+   "rsi14": 32.15307084339243,
+   "from_high": -0.10947136972456162,
+   "from_low": 0.002846722259147283,
+   "z_1d": -0.7507839279819613,
    "trend": "bajista",
    "flags": [
     "en mínimos de 52 semanas"
@@ -283,21 +309,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 106.17500305175781,
+   "last": 106.18000030517578,
    "date": "2026-12-21",
-   "chg_1d": -0.0010819255130209982,
-   "chg_5d": 0.002407523482069518,
-   "chg_1m": 0.021896068262446278,
-   "chg_3m": 0.05541754137372945,
-   "vol20_ann": 0.06266157515272386,
-   "ma50": 103.46190063476563,
-   "ma200": 100.73867530822754,
-   "dist_ma50": 0.02622320294085645,
-   "dist_ma200": 0.05396465386205329,
-   "rsi14": 66.6123521512128,
-   "from_high": -0.004173698024393269,
-   "from_low": 0.1034608366738694,
-   "z_1d": -0.31380117774131383,
+   "chg_1d": -0.0010349102399480614,
+   "chg_5d": 0.0024547029902299844,
+   "chg_1m": 0.021944165022259154,
+   "chg_3m": 0.05546721586173908,
+   "vol20_ann": 0.062639738620633,
+   "ma50": 103.46200057983398,
+   "ma200": 100.73870029449463,
+   "dist_ma50": 0.026270511976467237,
+   "dist_ma200": 0.054013998540524355,
+   "rsi14": 66.6851226088431,
+   "from_high": -0.004126828269288896,
+   "from_low": 0.1035127723769933,
+   "z_1d": -0.3001648895823242,
    "trend": "alcista",
    "flags": [
     "en máximos de 52 semanas"
@@ -311,21 +337,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 88.79000091552734,
+   "last": 88.77999877929688,
    "date": "2026-12-21",
-   "chg_1d": -0.013663583352663933,
-   "chg_5d": 0.04729891712630807,
-   "chg_1m": -0.03468147776671915,
-   "chg_3m": -0.10539041898713009,
-   "vol20_ann": 0.3926183932562048,
-   "ma50": 98.15959991455078,
-   "ma200": 96.31009986877442,
-   "dist_ma50": -0.09545270159189523,
-   "dist_ma200": -0.07808214261529633,
-   "rsi14": 43.799448999164476,
-   "from_high": -0.2497676209523354,
-   "from_low": 0.4808205849109253,
-   "z_1d": -0.4808474361248751,
+   "chg_1d": -0.013774693512666802,
+   "chg_5d": 0.04718093958001801,
+   "chg_1m": -0.0347902202744973,
+   "chg_3m": -0.105491196178369,
+   "vol20_ann": 0.392663155451585,
+   "ma50": 98.15939987182617,
+   "ma200": 96.31004985809327,
+   "dist_ma50": -0.09555275505735217,
+   "dist_ma200": -0.07818551739814739,
+   "rsi14": 43.78196706095719,
+   "from_high": -0.2498521341450639,
+   "from_low": 0.4806537714288841,
+   "z_1d": -0.48475761357875574,
    "trend": "bajista",
    "flags": []
   },
@@ -337,21 +363,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "sin contraste",
-   "last": 3632.60009765625,
+   "last": 3633.60009765625,
    "date": "2026-12-21",
-   "chg_1d": -0.012316758446479947,
-   "chg_5d": -0.01544882873247111,
-   "chg_1m": -0.014353521189458651,
-   "chg_3m": -0.16995700148178028,
-   "vol20_ann": 0.2897980616606062,
-   "ma50": 3881.8360009765624,
-   "ma200": 4303.910495605469,
-   "dist_ma50": -0.06420567567965563,
-   "dist_ma200": -0.15597684910842458,
-   "rsi14": 40.79576279204263,
-   "from_high": -0.31697499918059746,
-   "from_low": 0.033339079071590616,
-   "z_1d": -0.7314369833816257,
+   "chg_1d": -0.012044864151759538,
+   "chg_5d": -0.015177796649445296,
+   "chg_1m": -0.014082187584791739,
+   "chg_3m": -0.16972850316756904,
+   "vol20_ann": 0.28962396980872845,
+   "ma50": 3881.8560009765624,
+   "ma200": 4303.915495605469,
+   "dist_ma50": -0.06395288832400237,
+   "dist_ma200": -0.1557454830685332,
+   "rsi14": 40.85022616437398,
+   "from_high": -0.31678697270301737,
+   "from_low": 0.03362354172954696,
+   "z_1d": -0.7152904019906585,
    "trend": "bajista",
    "flags": []
   },
@@ -363,21 +389,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "ok",
-   "last": 44837.01171875,
+   "last": 44844.30859375,
    "date": "2026-12-21",
-   "chg_1d": -0.03381686226117464,
-   "chg_5d": 0.019288493647048988,
-   "chg_1m": -0.2468881406357757,
-   "chg_3m": -0.45222879508588754,
-   "vol20_ann": 0.8284305797174025,
-   "ma50": 58928.552109375,
-   "ma200": 68715.1446875,
-   "dist_ma50": -0.23912924866150176,
-   "dist_ma200": -0.3474944726863637,
-   "rsi14": 33.6189563429794,
-   "from_high": -0.537425745271563,
-   "from_low": 0.04227675807572617,
-   "z_1d": -0.9775893433439363,
+   "chg_1d": -0.03365962346864737,
+   "chg_5d": 0.0194543749232976,
+   "chg_1m": -0.24676557753693973,
+   "chg_3m": -0.4521396495818131,
+   "vol20_ann": 0.8283778689699489,
+   "ma50": 58928.698046875,
+   "ma200": 68715.181171875,
+   "dist_ma50": -0.23900730747388188,
+   "dist_ma200": -0.3473886289904057,
+   "rsi14": 33.631654556900145,
+   "from_high": -0.5373504649086311,
+   "from_low": 0.042446380513251336,
+   "z_1d": -0.9730438309085201,
    "trend": "bajista",
    "flags": []
   },
@@ -389,21 +415,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "ok",
-   "last": 1473.6700439453125,
+   "last": 1475.0999755859375,
    "date": "2026-12-21",
-   "chg_1d": -0.04316923952422813,
-   "chg_5d": 0.08450644884137182,
-   "chg_1m": -0.1138881820024168,
-   "chg_3m": -0.3872002918136149,
-   "vol20_ann": 0.7552351556021935,
-   "ma50": 1721.6950634765626,
-   "ma200": 2036.7213342285156,
-   "dist_ma50": -0.1440586226868893,
-   "dist_ma200": -0.2764498416257224,
-   "rsi14": 43.534470133254075,
-   "from_high": -0.5607177716465477,
-   "from_low": 0.10978667942141418,
-   "z_1d": -1.192397248730031,
+   "chg_1d": -0.042240807420482085,
+   "chg_5d": 0.08555876722975975,
+   "chg_1m": -0.11302836990886678,
+   "chg_3m": -0.38660567994937733,
+   "vol20_ann": 0.7546179221088998,
+   "ma50": 1721.723662109375,
+   "ma200": 2036.7284838867188,
+   "dist_ma50": -0.14324231695885836,
+   "dist_ma200": -0.2757503087642872,
+   "rsi14": 43.6327225620963,
+   "from_high": -0.560291527277893,
+   "from_low": 0.11086352772525854,
+   "z_1d": -1.166752602256282,
    "trend": "bajista",
    "flags": []
   },
@@ -415,21 +441,21 @@
    "level": false,
    "fuente": "Yahoo",
    "calidad": "ok",
-   "last": 57.43000030517578,
+   "last": 57.529998779296875,
    "date": "2026-12-21",
-   "chg_1d": -0.033862398006391015,
-   "chg_5d": 0.06049274575210983,
-   "chg_1m": -0.20752740346659815,
-   "chg_3m": -0.4526630800753093,
-   "vol20_ann": 0.8005578493726907,
-   "ma50": 70.32805694580078,
-   "ma200": 85.0396789932251,
-   "dist_ma50": -0.18339845007469857,
-   "dist_ma200": -0.32466819036615735,
-   "rsi14": 39.04016621219976,
-   "from_high": -0.6086616587603217,
-   "from_low": 0.06049274575210983,
-   "z_1d": -0.9032265909229512,
+   "chg_1d": -0.0321801363752402,
+   "chg_5d": 0.062339300790037244,
+   "chg_1m": -0.20614753144822762,
+   "chg_3m": -0.45171004409182036,
+   "vol20_ann": 0.7999218110472044,
+   "ma50": 70.33005691528321,
+   "ma200": 85.0401789855957,
+   "dist_ma50": -0.18199982621092958,
+   "dist_ma200": -0.32349626417129906,
+   "rsi14": 39.195081568790755,
+   "from_high": -0.6079802511896949,
+   "from_low": 0.062339300790037244,
+   "z_1d": -0.8583548887517684,
    "trend": "bajista",
    "flags": []
   },
@@ -829,15 +855,6 @@
    "score": 3
   },
   {
-   "title": "3 Japanese Financial Stocks for Higher Rates and SME Credit Stress",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQkV1Z01iUFZlZkZkVnJ5ZWpvcEtpeGRpRW1VMkZ1SFNkSzRGM211Zkc5aVdlYU9WVkFxVUNldzdmVUJpYmg2ZldPR2VvaElsR0JEbzZybm9DWjB4LTRlbGNORTRnQlRhTzJvYm5MWUFvV3VnZ0hSeXVyNFNKSl9MRlFKLUoxdjk2bHFJVHIzVnlQWEJvdVhoUV9vbkxpcXEt?oc=5",
-   "source": "Yahoo Finance",
-   "feed": "Google News · markets",
-   "published": "2026-12-21T20:06:53+00:00",
-   "category": "macro",
-   "score": 3
-  },
-  {
    "title": "Inflation, Unemployment, and a Choice",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBxYkE3THZ5bVZqa1VJTHFZbDNPTnVJMVRXSDhmNE5kcmwycFdpRE9DdzRQNU9YbmozZ09Mb3lXakhQc1JqRmk4bUN0allmUlVqcG14bkhySnhtYm9WQkRCUmlHVDZTTEkzajVES3pkMG51cDZI?oc=5",
    "source": "Haver Analytics",
@@ -862,6 +879,15 @@
    "feed": "Google News · mercados ES",
    "published": "2026-12-21T19:50:23+00:00",
    "category": "geopolítica",
+   "score": 3
+  },
+  {
+   "title": "Companies Are Revising Price Forecasts More Often, Contributing to Inflation’s Stickiness",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYlBzdDI4eEMtNERQak95a194dGhyY01BbHpJNllMYlNkN1FqVHZ0V2Z2bDlPdl9VY0VXV0h0bDB1OXN4VDZIOC05NFVJOWMtdUsyMGpDNXYxLUZMVUtleGFuRlNNeUlRX090MEJUN3FUZGRUQ3pZQUJxeUNYbmgydUJPY0QxcUNUS3BzdGtQWjM4c1N4OEg4QS14MnBwUTZiSEFLcEctRE5YdWFFaU1PSHlpQnlEcHFaSUZaRnhwTTl6UGFIVFYw?oc=5",
+   "source": "WSJ",
+   "feed": "Google News · markets",
+   "published": "2026-12-21T19:38:57+00:00",
+   "category": "macro",
    "score": 3
   },
   {
@@ -1162,6 +1188,15 @@
    "score": 2
   },
   {
+   "title": "Stocks Surge Into Year End as Volatility Gauges Tumble and Chipmakers Lead",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPU2M2VGxKOWxJdWFYbkRvbndySmo2Qm1YTDVCTC03c2U2ZFJUVWVSN0lYQnpJeXlRX1FxNUVTQWdDS3VtcUwzRW5sRzlCV2R1bU1qYzFVZml2UWdSSGpDdkFLb3p3TXJ6Y3YzN3d4TkZUVEZFZDZYMUdQd3NFR2p2eGVqa3p2V2dFWnFiVnVDa2hENTA1bW5yZ1pjXzF5QkF1?oc=5",
+   "source": "Yahoo Finance",
+   "feed": "Google News · markets",
+   "published": "2026-12-21T17:16:00+00:00",
+   "category": "otras",
+   "score": 2
+  },
+  {
    "title": "El Ibex 35 conquista los 19.100 puntos pese al desplome de Logista y Enagás",
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONTFNOEExZ2p0ZXhXa1pIcXp2ZjY5UWVmX1FtbWJrR2VBNUVHbjJIUXhVaF9kang5bEVtUGtSYVBqcXlVTVNwWjdRcUJuXzA5TU5Ea28yaFFRcXk5U0xtXzFMcUxIZzV5dks2Nk5wTHZzMlFady14aHNhLVdURzV4VWtIRTA4VmdGNHg2VlFONlVETWEzdXFJSXFoTmJveTRRdmcyY9IBqgFBVV95cUxPN1lRVmNTZkNWTEcwbTczN0h0eXRHcFRMb0c2Nl9yUThjQklqdk1ubjloMHRBWUhNQXhybVVKY25wM1Rqam03X0ZHT3pLaHd4emV5R1R1VWZfZGZsNmFSbUZiSW5oaE5iYzE5bm96RVM2VDZPZU1wOE15eGlTTWhUa1dFWTVBUmNQb2hEU3BGRUdyX2lCMXFwUW5yZ09MR0R6YVp4dk54TUZZZw?oc=5",
    "source": "El Boletín",
@@ -1225,6 +1260,15 @@
    "score": 2
   },
   {
+   "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbG5KSEs3ZEFYTmxCRDhUd3p4bnZ2bDlLcmRhZGkyUGRHRlhjZ3JmT25rd194bDN6REtMRDFTODVBMkJwSGZmZDVUWkt2MTh4clFucHhaY1Zybks4MlI5dEU4QU8tSC1ESmo4R3ZfaUxoNzNCLTVzcEVfbEd6V1FkUktpTmlrdXNzNEdrNDlYSTR1SkduXzBmakl4T05taHUwRFd6YV9YcEpuRnM4LVZ0TkZaRDcwTmQ5SEwzYjFCLWt0M0x4bWpJ?oc=5",
+   "source": "The Block",
+   "feed": "Google News · crypto",
+   "published": "2026-12-21T21:46:00+00:00",
+   "category": "cripto",
+   "score": 1
+  },
+  {
    "title": "Bitcoin Heading Toward Second Annual Loss",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGR0MGwyZENPTkx2bTJiRDZkLWdqbENkWWlWaW94S2JHb2h1ODNDR0I4ZzdZY1p5QkE0U0xSM0lUWmM5ei1IY3F4QlRFLW95eDhVeldXeC1yR3ZYQTNqUmNaU0xxQkNKNGpvV083RlJHZjJ2cWJnUUJWb0RCR0x6VVhCMWctc0Y5TklYbjZkdGs?oc=5",
    "source": "Briefs Finance",
@@ -1268,160 +1312,108 @@
    "published": "2026-12-21T21:26:00+00:00",
    "category": "cripto",
    "score": 1
-  },
-  {
-   "title": "ETH price range on Dec 22, 2026 at 5pm EST Crypto Prediction Market",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeFJvcFJaTl9PRlJiQkhYMVhPNmFiOEVMX0RMX0dqMlNtN0h0Yl9CN1B1Y2pFa2ZoRmRDckZJdkVtQ2tpS1VTOXZvX28xRFlNWUFPNFkzeENMQXBoSVhtX2t6bmVXbWJtU2k4VlE5QlQ0UF9oUGtMYnM2RzBGM0s4M2lEVnhkWDE4Wkl3UVdOQTctZzg3SlB2NF9NY1VycEJDLS1HX1NjMmFnaXNqeUkwaGpjZjBBUQ?oc=5",
-   "source": "Robinhood",
-   "feed": "Google News · crypto",
-   "published": "2026-12-21T21:15:44+00:00",
-   "category": "cripto",
-   "score": 1
-  },
-  {
-   "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "source": "CNBC",
-   "feed": "CNBC",
-   "published": "2026-12-21T21:07:17+00:00",
-   "category": "macro",
-   "score": 1
   }
  ],
  "analisis": {
-  "resumen": "Wall Street cierra su cuarta jornada al alza (S&P +0,7%, Nasdaq 100 +0,3%) mientras el 10 años recupera el 5% antes de los datos de inflación. Europa cierra con subidas claras (DAX +1,3%, IBEX +0,7%). Los semiconductores, el cripto, el oro y el Brent ceden, así que la jornada no es un risk-on limpio. Frente a la revisión anterior, el movimiento nuevo es la subida de tipos largos en EE. UU. y la debilidad del cripto con las bolsas al alza.",
-  "resumen_dia": "Asia y Europa abrieron la semana de Navidad con subidas moderadas, apoyadas en el rally del viernes en Wall Street (Nikkei +1,6% en la apertura). Europa cerró con ganancias: DAX +1,3%, Euro Stoxx +0,6% e IBEX +0,7% por encima de 19.100 pese al hundimiento de Logista (Altria descarta una opa) y de Enagás. En EE. UU. el S&P 500 sumó su cuarta subida seguida (+0,7%), con el 10 años de nuevo en el 5% y el mercado descontando más subidas de la Fed. Los semiconductores (SMH -1,0%, ASML -1,8%), el Brent (-1,4%), el oro (-1,2%) y el cripto (BTC -3,4%, ETH -4,3%) cayeron. El dólar sigue en máximos de 52 semanas y la guerra de Irán/Hormuz continúa sin resolverse.",
+  "resumen": "Wall Street encadena su cuarta subida (S&P +0,7%, Nasdaq 100 +0,3%) y Europa cierra con avances claros (DAX +1,3%, IBEX +0,7%) mientras el 10 años recupera el 5% antes del dato de inflación. Frente a la revisión de la mañana, lo nuevo es la subida de tipos largos, el desacople del cripto (BTC -3,4%, ETH -4,2%) con bolsas al alza y la caída de oro, Brent y semiconductores. Revisión de solo observación: no se proponen hipótesis.",
+  "resumen_dia": "",
   "clima": "mixto",
   "noticias": [
    {
-    "id": 59,
+    "id": 30,
     "categoria": "macro",
     "rumor": false,
-    "novedad": "Parcialmente esperada: el 10 años ya estaba cerca del 5% y el mercado descuenta subidas de la Fed, pero volver a superar el 5% es un nivel simbólico.",
-    "impacto": "Presiona a la renta variable de duración larga (Nasdaq, tecnología, small caps), al oro y al cripto, y sostiene al dólar. Favorece a los bancos por el margen de intereses.",
-    "importancia": 4
+    "novedad": "El PCE núcleo sigue pegajoso, lo que mantiene vivas las subidas de la Fed; el mercado ya las descuenta en buena parte, por lo que no es una sorpresa clara.",
+    "impacto": "Más subidas de la Fed apoyan al dólar (DX-Y.NYB, EURUSD=X bajista) y presionan a oro, cripto y activos de duración larga (NDX, small caps).",
+    "importancia": 5
    },
    {
     "id": 22,
     "categoria": "macro",
     "rumor": false,
-    "novedad": "Dato esperado: la clave es la sorpresa en el PCE subyacente frente al consenso, aún por conocer según los titulares.",
-    "impacto": "Un PCE pegajoso mantiene la subida de la Fed de enero sobre la mesa y pesa sobre los activos de largo plazo. Uno suave aliviaría tipos y pondría en duda la subida del dólar.",
+    "novedad": "Los precios podrían haberse estabilizado en noviembre, pero la Fed podría subir de todos modos; es una lectura mixta y ya conocida.",
+    "impacto": "Un dato suave podría aliviar el 10 años y los tecnológicos; uno firme reforzaría el dólar y los tipos largos.",
+    "importancia": 4
+   },
+   {
+    "id": 7,
+    "categoria": "macro",
+    "rumor": false,
+    "novedad": "La caída de los bonos antes del dato refleja posicionamiento ante inflación; el 10 años en 5,01% es el movimiento nuevo de la sesión.",
+    "impacto": "Rendimientos al alza son un viento en contra para valoraciones de crecimiento, oro y cripto; favorecen a los bancos.",
     "importancia": 4
    },
    {
     "id": 31,
     "categoria": "geopolítica",
     "rumor": false,
-    "novedad": "No es sorpresa: la guerra de Irán sigue sin resolverse y continúan los ataques en Hormuz.",
-    "impacto": "Prima de riesgo de oferta para el Brent y XLE. Pero el Brent cae un 1,4%, lo que sugiere que el mercado resta importancia al riesgo o se centra en la demanda.",
-    "importancia": 3
-   },
-   {
-    "id": 6,
-    "categoria": "política/regulación",
-    "rumor": false,
-    "novedad": "Novedad moderada: Warsh reforma la comunicación de la Fed y el futuro del gráfico de tipos (dot plot) es incierto.",
-    "impacto": "Menos guía futura implica más volatilidad de tipos ante cada dato. Es negativo para activos de duración larga y neutral en dirección.",
-    "importancia": 3
+    "novedad": "Rubio dice que no hay cercanía a una solución de la guerra con Irán y los ataques en Ormuz continúan: continuidad, no sorpresa.",
+    "impacto": "Prima de riesgo de oferta para Brent (BZ=F) y XLE, aunque el Brent cae un 1,4% hoy, lo que indica que el mercado no la prima.",
+    "importancia": 4
    },
    {
     "id": 8,
     "categoria": "cripto",
     "rumor": false,
-    "novedad": "El interés corto récord en el ETF de bitcoin de BlackRock confirma el sentimiento bajista, ya reflejado en la caída del 25% mensual.",
-    "impacto": "Presión vendedora a corto plazo sobre BTC, ETH y SOL. Es también un posible combustible para un rebote por cierre de cortos si cambia el viento.",
+    "novedad": "El interés corto récord en el ETF de bitcoin de BlackRock indica posicionamiento bajista extremo; es nuevo pero no concluyente.",
+    "impacto": "Presión bajista continuada en BTC-USD, aunque el posicionamiento extremo puede alimentar un rebote por cobertura de cortos.",
     "importancia": 3
    },
    {
-    "id": 47,
+    "id": 53,
     "categoria": "resultados",
     "rumor": false,
-    "novedad": "Ya se conocía desde la mañana: Altria descarta una opa sobre Logista y el valor se hunde.",
-    "impacto": "Efecto idiosincrático en Logista y Enagás. No cambia la tendencia del IBEX, que sube un 0,7% gracias a los bancos.",
-    "importancia": 2
+    "novedad": "Altria descarta una opa sobre Logista, lo que es una sorpresa negativa específica para esa compañía.",
+    "impacto": "Hundimiento de Logista (y Enagás) que lastra al IBEX, pero el índice sube un 0,7% apoyado en la banca (SAN.MC +1,7%, BBVA.MC +1,8%).",
+    "importancia": 3
    }
   ],
   "divergencias": [
-   "El cripto cae con fuerza (BTC -3,4%, ETH -4,3%) en un día de subidas en las bolsas: el mercado lo trata como activo sensible a tipos y a la liquidez, no como activo de riesgo ligado a las acciones.",
-   "XLE sube un 0,8% mientras el Brent cae un 1,4%, pese a que los ataques en Hormuz continúan.",
-   "SMH (-1,0%) y ASML (-1,8%) caen con el S&P al alza, tras subir un 12% y un 11% en 5 días: parece una recogida de beneficios en chips.",
-   "El 10 años supera el 5% y el dólar apenas se mueve (-0,1%), mientras el oro cae un 1,2%: el oro reacciona más a los tipos reales que el dólar."
+   "Bolsas al alza con el 10 años en 5% y expectativas de subidas de la Fed: el mercado parece más centrado en el efecto de fin de año y en la IA que en el riesgo de tipos.",
+   "El Brent baja un 1,4% pese a los ataques en Ormuz y la guerra sin resolver, mientras XLE sube un 0,8%.",
+   "Bitcoin y cripto caen con fuerza (-3% a -4%) en un día de subidas de bolsa y baja volatilidad: se debilita la correlación con el riesgo.",
+   "El oro cae un 1,2% con el dólar apenas cambiado (-0,1%), lo que apunta más a tipos reales al alza que a un movimiento del dólar.",
+   "SMH -1,0% y ASML -1,8% mientras los titulares hablan de chipmakers liderando el rally: la rotación dentro del sector no cuadra con la narrativa."
   ],
-  "hipotesis": [
-   {
-    "ticker": "GC=F",
-    "direccion": "bajista",
-    "horizonte_dias": 5,
-    "tesis": "Con el 10 años por encima del 5%, el dólar en máximos y la Fed abierta a subir, el coste de oportunidad de mantener oro sigue aumentando.",
-    "objetivo_pct": 2.7,
-    "invalidacion_pct": 1.8,
-    "confianza": 42,
-    "confluencia": [
-     "Tendencia bajista y caída del 1,2% hoy con los tipos al alza",
-     "Dólar en máximos de 52 semanas y PCE pegajoso que mantiene viva la subida de enero"
-    ],
-    "contra": "El riesgo geopolítico por Irán/Hormuz y las compras de bancos centrales pueden dar un suelo; un PCE suave haría caer los tipos y rebotaría el oro.",
-    "sesgos": "Sesgo de continuación tras un día de caída y de narrativa macro coherente. La probabilidad queda por debajo de 50 porque el movimiento exigido es de 1,5σ diarias y no hay catalizador nuevo.",
-    "ev_pct": 0.03,
-    "operable": false
-   },
-   {
-    "ticker": "^NDX",
-    "direccion": "bajista",
-    "horizonte_dias": 5,
-    "tesis": "Tras +7,5% en 5 días, el 10 años en el 5% y una Fed que podría subir tipos, el Nasdaq 100 es vulnerable a un dato de inflación que no sea suave.",
-    "objetivo_pct": 3.0,
-    "invalidacion_pct": 2.0,
-    "confianza": 40,
-    "confluencia": [
-     "Subida rápida de +7,5% en 5 días y cuatro jornadas seguidas de rally",
-     "Rendimiento del bono al alza (5%) y riesgo de subida de la Fed en enero"
-    ],
-    "contra": "La estacionalidad navideña (Santa Claus rally), el impulso de la IA y las bajas liquideces de fin de año favorecen la continuación alcista; el índice cruza al alza su media de 50 sesiones.",
-    "sesgos": "Sesgo de reversión a la media y de ver señales bajistas en un mercado muy subido. La probabilidad refleja que no hay un catalizador claro y la estacionalidad juega en contra.",
-    "ev_pct": -0.1,
-    "operable": false
-   }
-  ],
+  "hipotesis": [],
   "vigilar": [
    {
     "ticker": "^TNX",
-    "motivo": "Si se consolida por encima del 5% tras el PCE y el PIB, presiona a la renta variable, al oro y al cripto."
+    "motivo": "El dato de inflación puede mover el 10 años desde el 5% y condicionar a bolsa, oro y dólar."
+   },
+   {
+    "ticker": "^NDX",
+    "motivo": "Tras +7,5% en 5 sesiones, es vulnerable a un dato de inflación firme."
    },
    {
     "ticker": "BTC-USD",
-    "motivo": "Interés corto récord en el ETF de BlackRock: puede dar un rebote por cierre de cortos o una caída hacia 40.000 $."
+    "motivo": "Interés corto récord en el ETF y caída en solitario; vigilar si rebota o continúa la caída."
    },
    {
     "ticker": "BZ=F",
-    "motivo": "Cae un 1,4% pese a los ataques en Hormuz y puede reaccionar a cualquier novedad de la guerra de Irán."
+    "motivo": "Divergencia entre riesgo geopolítico en Ormuz y precio a la baja."
    },
    {
-    "ticker": "SMH",
-    "motivo": "Se enfría tras +12% en 5 días y con la debilidad de ASML; confirma o no la recogida de beneficios en chips."
-   },
-   {
-    "ticker": "DX-Y.NYB",
-    "motivo": "En máximos de 52 semanas; una ruptura o un fallo marcaría EUR/USD y el oro."
+    "ticker": "EURUSD=X",
+    "motivo": "En mínimos de 52 semanas; atención a un rebote técnico frente a un dólar sostenido por la Fed."
    }
   ],
   "decision": "no operar hoy",
-  "decision_motivo": "Las dos hipótesis nuevas tienen un valor esperado neto cercano a cero y confianza inferior a 55, y es mejor esperar al PCE y al PIB.",
+  "decision_motivo": "Revisión de actualización de solo observación; las decisiones se toman con los cierres de EE. UU.",
   "modelo": "claude-sonnet-5-5",
   "uso": {
-   "tokens_entrada": 9484,
-   "tokens_salida": 5616,
-   "coste_usd": 0.0751
+   "tokens_entrada": 9543,
+   "tokens_salida": 1914,
+   "coste_usd": 0.0382
   }
  },
  "calidad": {
   "ok": 3,
-  "sin_contraste": 25,
+  "sin_contraste": 26,
   "dudoso": 0,
-  "sin_dato": 1,
+  "sin_dato": 0,
   "fuentes": {
-   "Yahoo": 28
+   "Yahoo": 29
   }
  }
 }
