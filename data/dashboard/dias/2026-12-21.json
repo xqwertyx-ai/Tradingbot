@@ -12,5 +12,20 @@
    "Euro struggles near 21-month lows amid higher Oil prices, Fed hiking bets"
   ],
   "coste_usd": 0.0454
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-21T21:48:42+00:00",
+  "hora_madrid": "22:48",
+  "clima": "mixto",
+  "resumen": "Wall Street cierra su cuarta jornada al alza (S&P +0,7%, Nasdaq 100 +0,3%) mientras el 10 años recupera el 5% antes de los datos de inflación. Europa cierra con subidas claras (DAX +1,3%, IBEX +0,7%). Los semiconductores, el cripto, el oro y el Brent ceden, así que la jornada no es un risk-on limpio. Frente a la revisión anterior, el movimiento nuevo es la subida de tipos largos en EE. UU. y la debilidad del cripto con las bolsas al alza.",
+  "titulares": [
+   "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+   "PCE Inflation Report: Prices May Have Stopped Rising in November. The Fed Might Hike Anyway",
+   "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue"
+  ],
+  "coste_usd": 0.0751,
+  "resumen_dia": "Asia y Europa abrieron la semana de Navidad con subidas moderadas, apoyadas en el rally del viernes en Wall Street (Nikkei +1,6% en la apertura). Europa cerró con ganancias: DAX +1,3%, Euro Stoxx +0,6% e IBEX +0,7% por encima de 19.100 pese al hundimiento de Logista (Altria descarta una opa) y de Enagás. En EE. UU. el S&P 500 sumó su cuarta subida seguida (+0,7%), con el 10 años de nuevo en el 5% y el mercado descontando más subidas de la Fed. Los semiconductores (SMH -1,0%, ASML -1,8%), el Brent (-1,4%), el oro (-1,2%) y el cripto (BTC -3,4%, ETH -4,3%) cayeron. El dólar sigue en máximos de 52 semanas y la guerra de Irán/Hormuz continúa sin resolverse."
  }
 ]
