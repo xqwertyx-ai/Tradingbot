@@ -12,5 +12,20 @@
    "La bolsa japonesa cae lastrada por las restricciones de Estados Unidos a los chips en China y su impacto en la IA; el petróleo sube"
   ],
   "coste_usd": 0.0345
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-22T21:53:08+00:00",
+  "hora_madrid": "22:53",
+  "clima": "mixto",
+  "resumen": "Desde la apertura de Europa, Wall Street cierra a la baja por el castigo a los semiconductores (SMH -4,7%, NVDA -4,6%, ASML -4,2%), ligado al temor a una nueva guerra de chips con China. La confianza del consumidor cae y el 10 años sigue en el 5%, con el PCE aún por publicar. Bitcoin rebota un 6,7% con un titular narrativo (investigación de Anthropic sobre criptografía poscuántica), sin cambio fundamental claro.",
+  "titulares": [
+   "Threat of renewed US-China chip war hits stocks",
+   "U.S. Stocks Fall as AI, War Worries Return",
+   "Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely"
+  ],
+  "coste_usd": 0.0773,
+  "resumen_dia": "Asia y la apertura europea estuvieron dominadas por la espera al PCE de EE. UU., el 10 años sobre el 5% y las restricciones de EE. UU. a chips en China, que lastraron al Nikkei. Europa cerró con subidas moderadas (IBEX +0,8%, DAX +0,6%, Euro Stoxx +0,2%), con el crudo al alza. En EE. UU. dominó la venta de semiconductores y tecnología (NDX -1,3%, S&P -0,4%, Russell -0,7%) y cayó la confianza del consumidor por la inflación. El dólar se mantuvo firme, el oro tocó mínimos de tres semanas con el 10 años en el 5%, y el Brent subió un 0,9%. Bitcoin, ETH y SOL rebotaron con fuerza (+4-7%) tras la noticia de Anthropic, en un mercado fino por las fiestas."
  }
 ]

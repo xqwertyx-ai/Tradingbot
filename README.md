@@ -2,74 +2,82 @@
 
 # 📊 Radar de mercados
 
-**martes 22 dic 2026 · revisión de apertura Europa · 09:51 (Madrid)**
+**martes 22 dic 2026 · revisión de cierre EE. UU. · 22:53 (Madrid)**
 
 <sub>Proyecto de I+D · simulación (paper trading) · no es asesoramiento financiero</sub>
 
 </div>
 
 > **Clima:** 🟡 mixto  
-> Durante la sesión asiática y la apertura europea domina la espera al dato de inflación de EE. UU. (PCE): el 10 años sigue sobre el 5%, el dólar se mantiene firme y las apuestas de subida de la Fed pesan sobre el euro. Cripto bajo presión (BTC bajo 45.000 $, salidas de ETF), Nikkei a la baja por las restricciones de EE. UU. a chips en China y el crudo rebota en Asia. Europa abre con subidas moderadas.  
-> **Decisión:** no operar hoy — Revisión de apertura de Europa: solo observación, las decisiones se toman con los cierres de EE. UU. tras el dato de inflación.
+> Desde la apertura de Europa, Wall Street cierra a la baja por el castigo a los semiconductores (SMH -4,7%, NVDA -4,6%, ASML -4,2%), ligado al temor a una nueva guerra de chips con China. La confianza del consumidor cae y el 10 años sigue en el 5%, con el PCE aún por publicar. Bitcoin rebota un 6,7% con un titular narrativo (investigación de Anthropic sobre criptografía poscuántica), sin cambio fundamental claro.  
+> **Decisión:** no operar hoy — Las dos hipótesis nuevas tienen EV neto en torno a 0 con p ≈ 42, y el PCE pendiente aporta una incertidumbre binaria que no justifica operar.
 
 | Activo | Último | Día | 1 mes | Tendencia |
 |---|--:|--:|--:|---|
-| **S&P 500** | 7.349 | 🔵▲ +0.7% | 🔵▲ +2.4% | ➡️ lateral |
-| **Nasdaq 100** | 27.898 | 🔵▲ +0.3% | 🔵▲ +5.2% | ➡️ lateral |
-| **IBEX 35** | 19.336 | 🔵▲ +1.0% | 🔵▲ +0.8% | ↗️ alcista |
-| **Nikkei 225** | 61.014 | 🔴▼ -0.7% | 🔵▲ +8.1% | ➡️ lateral |
-| **Bono EE. UU. 10a (%)** | 5.01 | ▲ +3 pb | ▼ -4 pb | ➡️ lateral |
-| **EUR/USD** | 1.071 | 🔵▲ +0.3% | 🔴▼ -2.4% | ↘️ bajista |
-| **Brent** | 89.27 | 🔴▼ -1.5% | 🔴▼ -3.6% | ↘️ bajista |
-| **Oro** | 3.612 | 🔴▼ -0.7% | 🔵▲ +2.7% | ➡️ lateral |
-| **Bitcoin** | 45.432 | 🔵▲ +1.0% | 🔴▼ -23.8% | ↘️ bajista |
+| **S&P 500** | 7.318 | 🔴▼ -0.4% | 🔵▲ +5.9% | ➡️ lateral |
+| **Nasdaq 100** | 27.528 | 🔴▼ -1.3% | 🔵▲ +10.0% | ➡️ lateral |
+| **IBEX 35** | 19.300 | 🔵▲ +0.8% | 🔵▲ +0.6% | ↗️ alcista |
+| **Nikkei 225** | 61.439 | 🔵▲ +1.6% | 🔵▲ +3.4% | ➡️ lateral |
+| **Bono EE. UU. 10a (%)** | 5.011 | ▲ +0 pb | ▲ +10 pb | ↗️ alcista |
+| **EUR/USD** | 1.07 | 🔵▲ +0.2% | 🔴▼ -2.4% | ↘️ bajista |
+| **Brent** | 91.41 | 🔵▲ +0.9% | 🔴▼ -1.3% | ↘️ bajista |
+| **Oro** | 3.614 | 🔴▼ -0.6% | 🔵▲ +2.8% | ➡️ lateral |
+| **Bitcoin** ⚠️ | 48.015 | 🔵▲ +6.7% | 🔴▼ -19.5% | ↘️ bajista |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mapa-dark.png"><img alt="Cambio del día por activo" src="assets/mapa-light.png" width="100%"></picture>
 
 ## 🕒 Hoy, sesión a sesión
 
+> **Resumen del día:** Asia y la apertura europea estuvieron dominadas por la espera al PCE de EE. UU., el 10 años sobre el 5% y las restricciones de EE. UU. a chips en China, que lastraron al Nikkei. Europa cerró con subidas moderadas (IBEX +0,8%, DAX +0,6%, Euro Stoxx +0,2%), con el crudo al alza. En EE. UU. dominó la venta de semiconductores y tecnología (NDX -1,3%, S&P -0,4%, Russell -0,7%) y cayó la confianza del consumidor por la inflación. El dólar se mantuvo firme, el oro tocó mínimos de tres semanas con el 10 años en el 5%, y el Brent subió un 0,9%. Bitcoin, ETH y SOL rebotaron con fuerza (+4-7%) tras la noticia de Anthropic, en un mercado fino por las fiestas.
+
 - **09:51 · apertura Europa** 🟡 Durante la sesión asiática y la apertura europea domina la espera al dato de inflación de EE. UU. (PCE): el 10 años sigue sobre el 5%, el dólar se mantiene firme y las apuestas de subida de la Fed pesan sobre el euro. Cripto bajo presión (BTC bajo 45.000 $, salidas de ETF), Nikkei a la baja por las restricciones de EE. UU. a chips en China y el crudo rebota en Asia. Europa abre con subidas moderadas.
-- <sub>cierre EE. UU. · prevista ~22:15</sub>
+- **22:53 · cierre EE. UU.** 🟡 Desde la apertura de Europa, Wall Street cierra a la baja por el castigo a los semiconductores (SMH -4,7%, NVDA -4,6%, ASML -4,2%), ligado al temor a una nueva guerra de chips con China. La confianza del consumidor cae y el 10 años sigue en el 5%, con el PCE aún por publicar. Bitcoin rebota un 6,7% con un titular narrativo (investigación de Anthropic sobre criptografía poscuántica), sin cambio fundamental claro.
 
 ## 📰 Noticias clave
 
-- **[macro]** [10-year yield remains above 5% as investors look ahead to a key inflation gauge](https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html) <sub>CNBC · 22/12 09:42 · ●●●●</sub>  
-  El 10 años por encima del 5% ya se conocía; la novedad es la espera del dato de inflación clave. **Impacto:** Rendimientos altos presionan valoraciones de tecnología y small caps y son un lastre para el oro; un PCE por encima de lo esperado reforzaría al dólar.
-- **[macro]** [Euro Slips as Fed Hawkishness Weighs Ahead of U.S. Inflation Data](https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWGZBOXd5di15S05YbnA2TEFNaTE4NURpNGpkSWI3YUJLUjdvU0dUdkxnYnhaRENLYi1DazhTTlZKdzQ3TTN2VktOd0lqWEMxQTVmZWY3cWI0a04tUFpYYndkd0RYR1hOU253TDZXLW1iLTVoWUtIV1dodUJpek9QOXVWY2Q0V2dKa2YzYXBFSV9aNjQzMkRTN192RGhQSnNpbFVNVXBUSlA?oc=5) <sub>TradingPedia · 22/12 08:04 · ●●●</sub>  
-  Tono hawkish de la Fed ya descontado en parte, el EUR/USD está en mínimos de 52 semanas. **Impacto:** EURUSD=X presionado a la baja por el diferencial de tipos; con el rebote técnico de hoy (+0,3%) el movimiento a corto plazo es ambiguo.
-- **[geopolítica]** [La bolsa japonesa cae lastrada por las restricciones de Estados Unidos a los chips en China y su impacto en la IA; el petróleo sube](https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbVJSQ2duTmZaY0NBdWt6X0tJSmx3dkRJVEtNT0s0Yl9PWnprZGYtZHZCNHhqWEtPaGFUX1B2aE03WVotdDFsNlRPcEFicUVlWVJSc0FwZU1fWkZULUZMM1k2OWNUN0ZzNkE2M1J5bDNpXzh3SjFPMVlMT1hhaWp0d05DTzlCUEFqOTU3dzdmOXlRZ1JFU3NhRVlkVFpNQmFhSmY0Z1g4RFZOQkVONFhvZWd2WVR5b09GX2FhaWlMTjFGeTk4M19Vai1PNW5qQnVxWEZIOVFXX2FYT0xoZzVqTGtPQlpZS3dvRWp3RA?oc=5) <sub>MarketScreener España · 22/12 08:56 · ●●●</sub>  
-  Nueva restricción de EE. UU. a chips hacia China: sorpresa parcial para el Nikkei (-0,7%). **Impacto:** Semiconductores y equipos (ASML, SMH, NVDA) expuestos a ventas de China; el Nikkei ya lo refleja, el impacto en Europa es incierto.
-- **[sectorial]** [Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks](https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5) <sub>Bloomberg.com · 22/12 06:25 · ●●●</sub>  
-  El rebote del crudo revive el riesgo de inflación; el Brent cae -1,5% en el último cierre, así que la señal es mixta. **Impacto:** Petróleo al alza = más inflación y menos recortes, lo que penaliza al oro; apoya a XLE de forma indirecta.
-- **[cripto]** [Bitcoin slips under $45,000, ether down 4.6% before PCE](https://news.google.com/rss/articles/CBMickFVX3lxTE9waF9Zb193TmNVVUFUS0wxeVIwWVpkY25mV29MRUtNX0JfaUVlblJtanlNVmlFeWl4WnEwSUZ6WWdCTGxQNVo1eDA0dm1naElpQi0yT0Q3S3hDVjFKWmFpVkZGV0s1UEt6cFJjcUJBS18xdw?oc=5) <sub>Cryptonews · 22/12 09:10 · ●●●</sub>  
-  BTC bajo 45.000 $ y ETH -4,6% según titulares: continuación de una tendencia bajista (-24% en 1 mes), no una sorpresa. **Impacto:** Salidas de ETF (id 50) y pérdidas realizadas récord (id 59) indican capitulación; riesgo de más caída a corto plazo, pero un suelo técnico es posible.
-- **[política/regulación]** [Fate of Fed's rate-projection chart uncertain as Warsh retools public communications](https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5) <sub>Reuters · 21/12 23:58 · ●●</sub>  
-  Cambio de comunicación de la Fed bajo Warsh (posible fin del gráfico de tipos): más incertidumbre sobre la senda de tipos. **Impacto:** Menos guía implica más volatilidad ante datos; afecta a bonos, dólar y bolsa growth.
+- **[geopolítica]** [Threat of renewed US-China chip war hits stocks](https://news.google.com/rss/articles/CBMidkFVX3lxTE91dXdxUFdkc1pkSXNmSFhma3dYbS1CcEVUa2xwZXkxUFh2MkQ1S2JsMElJTm9MTjlWdWxYWG1qNWRxNWVSd3pxNFV4T0pBVEhuejZFTFhJcW1ialJzUGRTTjBCLUV5R1ZabFFCUWVTX24yZzFPNWc?oc=5) <sub>AFP.com · 22/12 18:02 · ●●●●●</sub>  
+  Sorpresa parcial: ya había restricciones de chips la mañana de hoy, pero 'amenaza de guerra de chips renovada' es una escalada por encima de lo descontado. **Impacto:** SMH, NVDA, ASML y XLK bajan por el riesgo de ventas a China y de represalias; también presiona al Nikkei y al NDX.
+- **[macro]** [Inflation Is Expected to Cool, but Another Fed Rate Hike Looks Likely](https://news.google.com/rss/articles/CBMiigFBVV95cUxNSWRoOE4zTzRjeHdORTJneTRIQnBwWm5TWUhEVFpiVEs2X2JqZ19waWJkTFBuR2hoNC13MkZCcDN4OUgzam5GWkc5Y1FHX3ZPTS1YcFpsRWs4VXMtT3RKZno4WGJlcXA3VlJzbEh6V3pPU0dLRmNHblQ5SjdWQVZ5Mk1aV1NYMmx0Q2c?oc=5) <sub>Barron's · 22/12 22:10 · ●●●●●</sub>  
+  Esperada: el mercado ya cuenta con otra subida de la Fed, aunque el PCE aún puede sorprender. **Impacto:** Un PCE de servicios más alto de lo previsto reforzaría al dólar y los tipos (negativo para NDX, RUT y oro); uno suave daría alivio.
+- **[macro]** [U.S. Stocks Fall as AI, War Worries Return](https://news.google.com/rss/articles/CBMijAFBVV95cUxOOW5VUlN4MHM5RTVVYXZ5WDhQSWN0MzZsQmE4TlEyOUpaNGtKMlFpcWFENW5nQk9pVU92YmtCS3dydU9kUUNBSDBzc1JxV2ZVc2VLNGdLQ01FVFJrRk8tc0RSSTgxb0I0WGhIMExURVNIdzFRT2lPYk9EcFI1ZWoxZko2MW10clJaUXpQMg?oc=5) <sub>WSJ · 22/12 22:25 · ●●●●</sub>  
+  Resumen del cierre: IA y guerra (Irán) vuelven a pesar, tras una semana de +6% en el S&P. **Impacto:** S&P y NDX a la baja con rotación fuera de tecnología; el castigo se concentra en semis y no en el conjunto del mercado.
+- **[macro]** [Gold hits more than three-week low as energy-driven inflation fears lift yields](https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5) <sub>Reuters · 22/12 20:42 · ●●●</sub>  
+  Esperada por el contexto: crudo al alza y 10 años en el 5% llevan tiempo restando atractivo al oro. **Impacto:** GC=F en mínimos de tres semanas por el mayor coste de oportunidad; consistente con la hipótesis bajista abierta.
+- **[cripto]** [Bitcoin Rallies After Anthropic Research on Quantum Threat](https://news.google.com/rss/articles/CBMisgFBVV95cUxPT25SN255SGROQ2NaSlJkZ1RTdUQxRENrWlNuWk11T2VUeFVURTU0bUowaVk4ZEk0Smloelp0aEU5cm1kZ0ozSWxuS3NjOEdNaXR2TlllcTR2a2RDYUQwYWM0UVUwRURFcDdFU2FTMFI1cWxNODdvbVZmTERrNko0dmVWeE1DVGZodjdPSGhUdzlvYkx4NmUwS0dBLWtqNGNpUE1EWXRNWnBtQjNsOGY3QkZ3?oc=5) <sub>Bloomberg.com · 22/12 22:14 · ●●●</sub>  
+  Sorpresa narrativa sin impacto fundamental directo: unas notas de investigación no cambian el protocolo, y la subida tiene poca base económica. **Impacto:** BTC, ETH, SOL y Zcash suben, probablemente por posicionamiento corto y liquidez baja de fiestas; movimiento frágil.
+- **[macro]** [U.S. consumer confidence slumps this month as anxiety over inflation, job market persist - ABC News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMm9NR2dHT0k1eWZxRzB1Zk9uYmNfQWZuOHgtWGxEZ3hBNnNYcS01UUdnZ0RWWktGOFNYSmwyNGU1dzRIMWJhQzFaaFh0bW12cFBiTWxXZEs2a3VCcml2OTFyYmxjZk1vSEFveFVLTVpVRWg4R19Fc29KU084VlNEUzBlWVNmN3FKZC1Hb3JfUS1yenE4aE95LXpMMm10c1JUTzNOVThFZHFfUdIBrwFBVV95cUxPTktQVUcyb0ZiaVJXYlNOMU8tRW4yanFvc2ppcjhCMzZTNm1zVUNkWEpqdFFXTHBkbmhBWkpyWlhBRG1iM21BZXE1bDB0a2M3YnNqcVpBaGNiSGpWNV9ZV1p2cFRndTVUdkFhTGlJRFM1TFc0UU9HdGcyYk1ZTzBMZVI0aVB3X0hZcFVBMTdQMXlLNjFUNE1Za3hVRDlIZGpxRkk0cjBlTHlBV3NJRlpn?oc=5) <sub>ABC News - Breaking News, Latest News and Videos · 22/12 17:17 · ●●●</sub>  
+  Sorpresa negativa: la confianza del consumidor cae con fuerza por la inflación y el empleo. **Impacto:** Presión sobre consumo y small caps (RUT); no ha bajado el 10 años, lo que indica que el mercado ve primar la inflación sobre el crecimiento.
 
-**Divergencias precio-noticia:** El precio de ETH en la tabla (-1,2% 1d) no cuadra con el titular de -4,6% (id 46): probable diferencia de horizonte temporal o de corte horario. · Brent -1,5% en el cierre pese a titulares de rebote del crudo y tensiones con Irán: el rebote asiático aún no está en el cierre registrado. · Bolsa europea y IBEX suben con el 10 años sobre el 5% y un dólar en máximos: apetito de riesgo selectivo, no generalizado.
+**Divergencias precio-noticia:** BTC sube un 6,7% con una noticia de investigación sin efecto fundamental, mientras el 10 años sigue en el 5%, el dólar está en máximos y hay salidas de ETF: movimiento de baja calidad, probablemente por posicionamiento. · Cae la confianza del consumidor y suben los titulares de inflación, pero el 10 años no se mueve (0,00): el mercado espera al PCE. · El Euro Stoxx y el IBEX suben mientras EE. UU. cae por chips: ASML (-4,2%) no arrastra al índice europeo, que ofrece mayor defensa por sectores (bancos, utilities). · Un titular habla de 'petróleo disparado', pero el Brent sube solo un 0,9% en el día (la mayor parte del movimiento, +9,9%, es de 5 días).
 
 ## 🎯 Hipótesis de hoy
 
-_Revisión de apertura Europa: solo observación. Las hipótesis se registran con precios de cierre de EE. UU. Estas son las registradas en el cierre del 2026-12-21._
-
 | Activo | Idea | Plazo | Objetivo / stop | Prob. | EV neto |
 |---|---|--:|--:|--:|--:|
-| 🔴▼ **Oro** | Con el 10 años por encima del 5%, el dólar en máximos y la Fed abierta a subir, el coste de oportunidad de mantener oro sigue aumentando. | 5 ses. | +2.7% / −1.8% | 42% | +0.0% 👀 |
-| 🔴▼ **Nasdaq 100** | Tras +7,5% en 5 días, el 10 años en el 5% y una Fed que podría subir tipos, el Nasdaq 100 es vulnerable a un dato de inflación que no sea suave. | 5 ses. | +3.0% / −2.0% | 40% | -0.1% 👀 |
+| 🔵▲ **IBEX 35** | Fortaleza relativa del IBEX (bancos, utilities y sin exposición a chips) mientras la corrección de EE. UU. se concentra en semiconductores. | 5 ses. | +2.0% / −1.3% | 42% | -0.0% 👀 |
+| 🔴▼ **Nikkei 225** | El último dato del Nikkei (21-dic, +1,6%) no recoge la caída de los semiconductores de EE. UU. de hoy, lo que sugiere un gap bajista por su peso en chips. | 3 ses. | +3.0% / −2.0% | 42% | -0.0% 👀 |
+
+<details><summary>Argumentos en contra</summary>
+
+- **IBEX 35** · Si el PCE sorprende al alza y el 10 años sube con fuerza, el IBEX seguiría a Wall Street a la baja; además el volumen navideño es bajo. Sesgos: Sesgo de continuación (extrapolar un día bueno) y de anclaje a la tendencia; la ventaja frente a la volatilidad es pequeña.
+- **Nikkei 225** · La revisión anterior ya mencionaba un Nikkei a la baja por los chips, así que parte del movimiento puede estar ya descontado, y el gap inicial puede revertirse. Sesgos: Sesgo de reciente (dato de Nikkei desfasado un día) y de narrativa; incertidumbre sobre el cierre real del 22-dic.
+
+</details>
 
 <sub>Prob.: probabilidad de tocar el objetivo antes que el stop · EV: valor esperado neto de costes · ✅ se opera en simulación (EV ≥ 1% y prob. ≥ 55%) · 👀 solo se mide</sub>
 
 ## 👀 Valores a vigilar
 
-- **Nasdaq 100** — Reacción al PCE con el 10 años sobre el 5% tras +7,5% en 5 días.
-- **Índice dólar** — Máximos de 52 semanas; una sorpresa de inflación puede romper o frenar el rally.
-- **Bitcoin** — Bajo 45.000 $ con salidas de ETF; vigilar si cae hacia 40.000 $ o rebota.
-- **ASML** — Restricciones de EE. UU. a chips en China tras +10,8% en 5 días.
-- **Brent** — Tensiones con Irán y rebote asiático del crudo.
+- **Bono EE. UU. 10a (%)** — El PCE puede mover el 10 años desde el 5% y condicionar a NDX, RUT, oro y dólar.
+- **Semiconductores (SMH)** — Tras -4,7% decide si la corrección de chips se extiende o rebota.
+- **Bitcoin** — Rebote de +6,7% con liquidez de fiestas y vencimiento de opciones el día de Navidad.
+- **Brent** — Riesgo de oferta por Irán y canal de inflación hacia tipos.
+- **Nikkei 225** — Su próxima sesión recogerá el castigo de los chips de EE. UU.
+- **Nasdaq 100** — cruza a la baja su media de 50 sesiones
 - **IBEX 35** — cruza al alza su media de 50 sesiones
-- **Nikkei 225** — cruza a la baja su media de 50 sesiones
-- **Bono EE. UU. 10a (%)** — cruza al alza su media de 50 sesiones
 - **EUR/USD** — en mínimos de 52 semanas
+- **Índice dólar** — en máximos de 52 semanas
+- **Iberdrola** — en máximos de 52 semanas
 
 ## 🧪 Test en vivo: deriva tras resultados
 
@@ -79,44 +87,44 @@ Regla congelada desde el 2026-10-15: comprar al cierre del día siguiente a una 
 
 | Empresa | Entrada | Sesiones | Resultado | SPY mismo periodo |
 |---|---|--:|--:|--:|
-| JBL | 2026-12-17 | 2/40 | +1.1% | +1.7% |
-| ORCL | 2026-12-16 | 3/40 | +7.6% | +5.1% |
-| SNPS | 2026-12-10 | 7/40 | +6.8% | +4.0% |
-| HPQ | 2026-11-27 | 16/40 | -3.3% | +0.4% |
-| DLTR | 2026-11-25 | 17/40 | -4.4% | +2.1% |
-| PANW | 2026-11-20 | 20/40 | +43.7% | +6.0% |
-| TJX | 2026-11-19 | 21/40 | -2.2% | +2.2% |
-| TSN | 2026-11-17 | 23/40 | -2.2% | -0.1% |
-| TTWO | 2026-11-11 | 27/40 | -9.2% | -3.7% |
-| FERG | 2026-11-10 | 28/40 | -7.9% | -2.5% |
-| ABNB | 2026-11-09 | 29/40 | -2.7% | -2.8% |
-| APP | 2026-11-06 | 30/40 | +26.8% | -0.5% |
-| CF | 2026-11-06 | 30/40 | -7.1% | -0.5% |
-| CPAY | 2026-11-06 | 30/40 | +0.8% | -0.5% |
-| TPR | 2026-11-06 | 30/40 | -7.3% | -0.5% |
-| VRSK | 2026-11-06 | 30/40 | +1.0% | -0.5% |
-| CDW | 2026-11-05 | 31/40 | +16.1% | -0.2% |
-| JKHY | 2026-11-05 | 31/40 | -16.0% | -0.2% |
-| MOS | 2026-11-05 | 31/40 | -1.6% | -0.2% |
-| SWK | 2026-11-05 | 31/40 | -13.4% | -0.2% |
-| XYZ | 2026-11-05 | 31/40 | -12.5% | -0.2% |
-| ZBH | 2026-11-05 | 31/40 | -3.7% | -0.2% |
-| FISV | 2026-11-04 | 32/40 | -21.5% | -4.6% |
-| IDXX | 2026-11-03 | 33/40 | +7.0% | -3.0% |
-| CBOE | 2026-11-02 | 34/40 | +5.4% | -2.7% |
-| GDDY | 2026-11-02 | 34/40 | -13.2% | -2.7% |
-| REGN | 2026-11-02 | 34/40 | +7.1% | -2.7% |
-| VLTO | 2026-11-02 | 34/40 | -0.0% | -2.7% |
-| CMG | 2026-10-30 | 35/40 | +13.1% | -3.2% |
-| CVNA | 2026-10-30 | 35/40 | +18.7% | -3.2% |
-| GEN | 2026-10-30 | 35/40 | +10.7% | -3.2% |
-| HII | 2026-10-30 | 35/40 | +0.3% | -3.2% |
-| NCLH | 2026-10-30 | 35/40 | +9.5% | -3.2% |
-| TXT | 2026-10-30 | 35/40 | -6.3% | -3.2% |
-| FLEX | 2026-10-29 | 36/40 | -6.0% | -4.9% |
-| LH | 2026-10-29 | 36/40 | +3.5% | -4.9% |
-| VRT | 2026-10-29 | 36/40 | -20.7% | -4.9% |
-| PNR | 2026-10-28 | 37/40 | +2.0% | -5.3% |
+| JBL | 2026-12-17 | 3/40 | -3.1% | +1.3% |
+| ORCL | 2026-12-16 | 4/40 | +5.0% | +4.7% |
+| SNPS | 2026-12-10 | 8/40 | -4.6% | +3.6% |
+| HPQ | 2026-11-27 | 17/40 | -1.2% | +0.1% |
+| DLTR | 2026-11-25 | 18/40 | -3.4% | +1.7% |
+| PANW | 2026-11-20 | 21/40 | +43.6% | +5.6% |
+| TJX | 2026-11-19 | 22/40 | -1.4% | +1.8% |
+| TSN | 2026-11-17 | 24/40 | -2.2% | -0.5% |
+| TTWO | 2026-11-11 | 28/40 | -8.3% | -4.1% |
+| FERG | 2026-11-10 | 29/40 | -8.4% | -2.8% |
+| ABNB | 2026-11-09 | 30/40 | -3.0% | -3.2% |
+| APP | 2026-11-06 | 31/40 | +27.2% | -0.9% |
+| CF | 2026-11-06 | 31/40 | -7.6% | -0.9% |
+| CPAY | 2026-11-06 | 31/40 | +2.0% | -0.9% |
+| TPR | 2026-11-06 | 31/40 | -7.8% | -0.9% |
+| VRSK | 2026-11-06 | 31/40 | +3.0% | -0.9% |
+| CDW | 2026-11-05 | 32/40 | +15.7% | -0.6% |
+| JKHY | 2026-11-05 | 32/40 | -14.4% | -0.6% |
+| MOS | 2026-11-05 | 32/40 | -2.6% | -0.6% |
+| SWK | 2026-11-05 | 32/40 | -12.9% | -0.6% |
+| XYZ | 2026-11-05 | 32/40 | -11.6% | -0.6% |
+| ZBH | 2026-11-05 | 32/40 | -2.9% | -0.6% |
+| FISV | 2026-11-04 | 33/40 | -20.7% | -5.0% |
+| IDXX | 2026-11-03 | 34/40 | +7.9% | -3.4% |
+| CBOE | 2026-11-02 | 35/40 | +6.5% | -3.1% |
+| GDDY | 2026-11-02 | 35/40 | -10.0% | -3.1% |
+| REGN | 2026-11-02 | 35/40 | +7.4% | -3.1% |
+| VLTO | 2026-11-02 | 35/40 | +0.2% | -3.1% |
+| CMG | 2026-10-30 | 36/40 | +15.4% | -3.6% |
+| CVNA | 2026-10-30 | 36/40 | +18.6% | -3.6% |
+| GEN | 2026-10-30 | 36/40 | +11.5% | -3.6% |
+| HII | 2026-10-30 | 36/40 | +0.2% | -3.6% |
+| NCLH | 2026-10-30 | 36/40 | +4.7% | -3.6% |
+| TXT | 2026-10-30 | 36/40 | -5.3% | -3.6% |
+| FLEX | 2026-10-29 | 37/40 | -9.2% | -5.3% |
+| LH | 2026-10-29 | 37/40 | +3.1% | -5.3% |
+| VRT | 2026-10-29 | 37/40 | -26.1% | -5.3% |
+| PNR | 2026-10-28 | 38/40 | +2.0% | -5.6% |
 
 ## 📈 Tendencias (6 meses)
 
@@ -126,41 +134,42 @@ Regla congelada desde el 2026-10-15: comprar al cierre del día siguiente a una 
 
 | Activo | Último | Día | Semana | 1 mes | 3 meses | RSI | Tendencia | Señales |
 |---|--:|--:|--:|--:|--:|--:|---|---|
-| S&P 500 | 7.349 | 🔵▲ +0.7% | 🔵▲ +5.2% | 🔵▲ +2.4% | 🔴▼ -5.4% | 54 | ➡️ lateral | — |
-| Nasdaq 100 | 27.898 | 🔵▲ +0.3% | 🔵▲ +7.5% | 🔵▲ +5.2% | 🔴▼ -9.2% | 56 | ➡️ lateral | cruza al alza su media de 50 sesiones |
-| IBEX 35 | 19.336 | 🔵▲ +1.0% | 🔵▲ +2.4% | 🔵▲ +0.8% | 🔴▼ -1.2% | 53 | ↗️ alcista | cruza al alza su media de 50 sesiones |
-| Euro Stoxx 50 | 6.193 | 🔵▲ +0.5% | 🔵▲ +3.1% | 🔵▲ +2.0% | 🔴▼ -1.3% | 55 | ↗️ alcista | — |
-| Russell 2000 | 2.696 | 🔵▲ +0.3% | 🔵▲ +2.9% | 🔵▲ +1.5% | 🔴▼ -6.7% | 49 | ➡️ lateral | — |
-| DAX | 26.012 | 🔵▲ +0.9% | 🔵▲ +3.5% | 🔵▲ +2.7% | 🔵▲ +3.0% | 57 | ↗️ alcista | — |
-| Nikkei 225 | 61.014 | 🔴▼ -0.7% | 🔵▲ +4.8% | 🔵▲ +8.1% | 🔴▼ -4.6% | 54 | ➡️ lateral | cruza a la baja su media de 50 sesiones |
-| Hang Seng | 22.231 | 🔵▲ +0.1% | 🔵▲ +0.5% | 🔴▼ -0.7% | 🔴▼ -11.4% | 43 | ↘️ bajista | — |
-| Shanghái Compuesto | 3.603 | 🔴▼ -0.6% | 🔴▼ -0.7% | 🔵▲ +1.8% | 🔴▼ -7.4% | 45 | ➡️ lateral | — |
-| Bono EE. UU. 10a (%) | 5.01 | ▲ +3 pb | ▲ +15 pb | ▼ -4 pb | ▲ +4 pb | 54 | ➡️ lateral | cruza al alza su media de 50 sesiones |
-| EUR/USD | 1.071 | 🔵▲ +0.3% | 🔴▼ -0.3% | 🔴▼ -2.4% | 🔴▼ -5.9% | 35 | ↘️ bajista | en mínimos de 52 semanas |
+| S&P 500 | 7.318 | 🔴▼ -0.4% | 🔵▲ +6.2% | 🔵▲ +5.9% | 🔴▼ -5.0% | 52 | ➡️ lateral | — |
+| Nasdaq 100 | 27.528 | 🔴▼ -1.3% | 🔵▲ +7.0% | 🔵▲ +10.0% | 🔴▼ -9.7% | 53 | ➡️ lateral | cruza a la baja su media de 50 sesiones |
+| IBEX 35 | 19.300 | 🔵▲ +0.8% | 🔵▲ +2.2% | 🔵▲ +0.6% | 🔴▼ -1.4% | 52 | ↗️ alcista | cruza al alza su media de 50 sesiones |
+| Euro Stoxx 50 | 6.173 | 🔵▲ +0.2% | 🔵▲ +2.7% | 🔵▲ +1.6% | 🔴▼ -1.6% | 53 | ↗️ alcista | — |
+| Russell 2000 | 2.677 | 🔴▼ -0.7% | 🔵▲ +3.5% | 🔵▲ +3.7% | 🔴▼ -5.7% | 46 | ➡️ lateral | — |
+| DAX | 25.940 | 🔵▲ +0.6% | 🔵▲ +3.2% | 🔵▲ +2.4% | 🔵▲ +2.7% | 56 | ↗️ alcista | — |
+| Nikkei 225 | 61.439 | 🔵▲ +1.6% | 🔵▲ +4.7% | 🔵▲ +3.4% | 🔴▼ -3.2% | 56 | ➡️ lateral | cruza al alza su media de 50 sesiones |
+| Hang Seng | 22.215 | 🔵▲ +0.9% | 🔴▼ -0.5% | 🔴▼ -0.9% | 🔴▼ -11.3% | 42 | ↘️ bajista | — |
+| Shanghái Compuesto | 3.624 | 🔵▲ +0.1% | 🔴▼ -0.2% | 🔵▲ +2.6% | 🔴▼ -6.2% | 49 | ➡️ lateral | — |
+| Bono EE. UU. 10a (%) | 5.011 | ▲ +0 pb | ▲ +17 pb | ▲ +10 pb | ▼ -10 pb | 54 | ↗️ alcista | — |
+| EUR/USD | 1.07 | 🔵▲ +0.2% | 🔴▼ -0.4% | 🔴▼ -2.4% | 🔴▼ -6.0% | 34 | ↘️ bajista | en mínimos de 52 semanas |
 | Índice dólar | 106.13 | 🔴▼ -0.0% | 🔵▲ +0.4% | 🔵▲ +2.2% | 🔵▲ +5.0% | 66 | ↗️ alcista | en máximos de 52 semanas |
-| Brent | 89.27 | 🔴▼ -1.5% | 🔵▲ +7.3% | 🔴▼ -3.6% | 🔴▼ -13.4% | 45 | ↘️ bajista | — |
-| Oro | 3.612 | 🔴▼ -0.7% | 🔴▼ -3.4% | 🔵▲ +2.7% | 🔴▼ -16.4% | 40 | ➡️ lateral | — |
-| Bitcoin | 45.432 | 🔵▲ +1.0% | 🔵▲ +1.5% | 🔴▼ -23.8% | 🔴▼ -45.2% | 35 | ↘️ bajista | — |
-| Ethereum | 1.468 | 🔴▼ -1.2% | 🔵▲ +2.3% | 🔴▼ -11.7% | 🔴▼ -40.0% | 43 | ↘️ bajista | — |
-| Solana | 57.35 | 🔴▼ -1.1% | 🔵▲ +2.4% | 🔴▼ -20.8% | 🔴▼ -46.1% | 39 | ↘️ bajista | — |
-| Semiconductores (SMH) | 465.93 | 🔴▼ -1.0% | 🔵▲ +12.3% | 🔵▲ +4.1% | 🔴▼ -23.3% | 53 | ➡️ lateral | — |
-| Financieras (XLF) | 54.95 | 🔵▲ +0.1% | 🔵▲ +2.4% | 🔴▼ -1.1% | 🔵▲ +0.3% | 46 | ➡️ lateral | — |
-| Energía (XLE) | 60.55 | 🔵▲ +0.8% | 🔵▲ +3.9% | 🔴▼ -0.6% | 🔴▼ -2.0% | 47 | ➡️ lateral | — |
-| Tecnología (XLK) | 168.59 | 🔵▲ +0.2% | 🔵▲ +10.1% | 🔵▲ +4.9% | 🔴▼ -14.1% | 55 | ➡️ lateral | — |
-| NVIDIA | 141.44 | 🔵▲ +0.2% | 🔵▲ +14.4% | 🔴▼ -3.1% | 🔴▼ -38.2% | 46 | ↘️ bajista | — |
-| Microsoft | 458.76 | 🔵▲ +1.5% | 🔵▲ +7.1% | 🔴▼ -7.9% | 🔴▼ -7.9% | 46 | ➡️ lateral | — |
-| ASML | 1.409 | 🔴▼ -1.8% | 🔵▲ +10.8% | 🔵▲ +3.9% | 🔴▼ -19.4% | 53 | ➡️ lateral | — |
-| Banco Santander | 10.61 | 🔵▲ +1.7% | 🔵▲ +4.6% | 🔵▲ +0.3% | 🔴▼ -15.3% | 51 | ➡️ lateral | — |
-| BBVA | 21.58 | 🔵▲ +1.4% | 🔵▲ +4.4% | 🔴▼ -4.1% | 🔴▼ -13.3% | 48 | ↘️ bajista | — |
-| Inditex | 59.40 | 🔵▲ +0.8% | 🔵▲ +1.8% | 🔵▲ +1.2% | 🔵▲ +12.3% | 56 | ↗️ alcista | — |
-| Iberdrola | 23.64 | 🔵▲ +0.7% | 🔵▲ +1.2% | 🔵▲ +3.5% | 🔵▲ +16.7% | 60 | ↗️ alcista | — |
+| Brent | 91.41 | 🔵▲ +0.9% | 🔵▲ +9.9% | 🔴▼ -1.3% | 🔴▼ -11.3% | 49 | ↘️ bajista | — |
+| Oro | 3.614 | 🔴▼ -0.6% | 🔴▼ -3.3% | 🔵▲ +2.8% | 🔴▼ -16.3% | 40 | ➡️ lateral | — |
+| Bitcoin | 48.015 | 🔵▲ +6.7% | 🔵▲ +7.2% | 🔴▼ -19.5% | 🔴▼ -42.1% | 43 | ↘️ bajista | — |
+| Ethereum | 1.548 | 🔵▲ +4.2% | 🔵▲ +7.9% | 🔴▼ -6.8% | 🔴▼ -36.7% | 50 | ↘️ bajista | — |
+| Solana | 61.13 | 🔵▲ +5.4% | 🔵▲ +9.2% | 🔴▼ -15.6% | 🔴▼ -42.6% | 47 | ↘️ bajista | — |
+| Semiconductores (SMH) | 443.85 | 🔴▼ -4.7% | 🔵▲ +8.4% | 🔵▲ +10.9% | 🔴▼ -26.2% | 48 | ➡️ lateral | — |
+| Financieras (XLF) | 55.25 | 🔵▲ +0.5% | 🔵▲ +4.6% | 🔵▲ +1.2% | 🔵▲ +1.3% | 48 | ➡️ lateral | — |
+| Energía (XLE) | 61.45 | 🔵▲ +1.5% | 🔵▲ +7.9% | 🔵▲ +1.6% | 🔴▼ -1.5% | 51 | ➡️ lateral | — |
+| Tecnología (XLK) | 164.74 | 🔴▼ -2.3% | 🔵▲ +8.4% | 🔵▲ +10.6% | 🔴▼ -15.7% | 51 | ➡️ lateral | — |
+| NVIDIA | 134.93 | 🔴▼ -4.6% | 🔵▲ +13.2% | 🔵▲ +7.5% | 🔴▼ -40.2% | 43 | ➡️ lateral | — |
+| Apple | 341.54 | 🔴▼ -0.1% | 🔵▲ +4.2% | 🔴▼ -0.3% | 🔵▲ +1.3% | 49 | ➡️ lateral | — |
+| Microsoft | 458.91 | 🔵▲ +0.0% | 🔵▲ +8.7% | 🔴▼ -5.3% | 🔴▼ -8.3% | 46 | ➡️ lateral | — |
+| ASML | 1.350 | 🔴▼ -4.2% | 🔵▲ +6.1% | 🔵▲ +6.6% | 🔴▼ -22.6% | 48 | ➡️ lateral | — |
+| Banco Santander | 10.54 | 🔵▲ +1.1% | 🔵▲ +4.0% | 🔴▼ -0.3% | 🔴▼ -15.9% | 49 | ↘️ bajista | — |
+| BBVA | 21.49 | 🔵▲ +0.9% | 🔵▲ +4.0% | 🔴▼ -4.5% | 🔴▼ -13.6% | 47 | ↘️ bajista | — |
+| Inditex | 59.26 | 🔵▲ +0.5% | 🔵▲ +1.6% | 🔵▲ +1.0% | 🔵▲ +12.0% | 55 | ↗️ alcista | — |
+| Iberdrola | 23.72 | 🔵▲ +1.1% | 🔵▲ +1.5% | 🔵▲ +3.9% | 🔵▲ +17.1% | 61 | ↗️ alcista | en máximos de 52 semanas |
 
 </details>
 
 ## ✅ Historial de hipótesis
 
-Registradas: **124** · abiertas: **8** · cerradas: **116**
-- Acierto (todas): **50%** (IC 95%: 41–59%, n = 116) · retorno neto medio +0.18%
+Registradas: **126** · abiertas: **8** · cerradas: **118**
+- Acierto (todas): **50%** (IC 95%: 41–59%, n = 118) · retorno neto medio +0.20%
 - Acierto (operadas): **0%** (IC 95%: 0–79%, n = 1) · retorno neto medio -0.55%
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/historial-dark.png"><img alt="Acierto acumulado" src="assets/historial-light.png" width="100%"></picture>
@@ -171,8 +180,8 @@ Registro completo: [`data/dashboard/hipotesis.csv`](data/dashboard/hipotesis.csv
 
 <details><summary>Fuentes y calidad de datos</summary>
 
-- Precios: 3 contrastados, 25 sin segunda fuente, 0 dudosos (⚠️, difieren > 0,5%), 1 sin dato.
-- Fuentes de precio usadas: Yahoo (28).
+- Precios: 2 contrastados, 26 sin segunda fuente, 1 dudosos (⚠️, difieren > 0,5%), 0 sin dato.
+- Fuentes de precio usadas: Yahoo (29).
 - Titulares: Google News · mercados ES: ok (100); Google News · markets: ok (100); Google News · crypto: ok (100); CNBC: ok (30); MarketWatch: ok (10); CoinDesk: ok (15); Expansión: ok (52).
 - Análisis: claude-sonnet-5-5.
 - Reglas de tendencia: alcista si el precio está sobre sus medias de 50 y 200 sesiones y sube en el mes; bajista al revés; si no, lateral.
