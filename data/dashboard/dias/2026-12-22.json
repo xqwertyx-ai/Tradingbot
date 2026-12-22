@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-22T08:51:45+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Durante la sesión asiática y la apertura europea domina la espera al dato de inflación de EE. UU. (PCE): el 10 años sigue sobre el 5%, el dólar se mantiene firme y las apuestas de subida de la Fed pesan sobre el euro. Cripto bajo presión (BTC bajo 45.000 $, salidas de ETF), Nikkei a la baja por las restricciones de EE. UU. a chips en China y el crudo rebota en Asia. Europa abre con subidas moderadas.",
+  "titulares": [
+   "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "Euro Slips as Fed Hawkishness Weighs Ahead of U.S. Inflation Data",
+   "La bolsa japonesa cae lastrada por las restricciones de Estados Unidos a los chips en China y su impacto en la IA; el petróleo sube"
+  ],
+  "coste_usd": 0.0345
+ }
+]
