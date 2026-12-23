@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-23T08:51:43+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "En la apertura de Europa los índices del IBEX, el DAX y el Euro Stoxx suben pese a que Asia cierra dividida: Taiwán se desploma un 3,6% y el Nikkei cae un 2,0% por las restricciones a los chips de EE. UU. y China. El petróleo corrige con fuerza (Brent -4,6%), el dólar sigue cerca de máximos y todo el mercado espera el PCE de EE. UU. Los datos de EE. UU. de la tabla son del 21-dic y no recogen la caída del 22-dic que describen los titulares.",
+  "titulares": [
+   "Las bolsas de Asia se dividen ante la guerra de los chips entre EEUU y China y Taiwán se desploma un 3,6%",
+   "Trump warns chip export bill could drive stocks down ‘substantially’",
+   "US Core PCE inflation expected to cool slightly, but not sway hawkish Fed"
+  ],
+  "coste_usd": 0.0441
+ }
+]
