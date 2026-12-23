@@ -12,5 +12,20 @@
    "US Core PCE inflation expected to cool slightly, but not sway hawkish Fed"
   ],
   "coste_usd": 0.0441
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-23T21:53:01+00:00",
+  "hora_madrid": "22:53",
+  "clima": "mixto",
+  "resumen": "En el cierre de EE. UU. el PCE de noviembre confirma una inflación general en 3,8% anual y un núcleo en máximos de tres años. El mercado descuenta ya una posible subida de la Fed en enero: el 10 años roza el 5,03% y el dólar sube. La reacción es contenida: NDX -0,1% y RUT -0,3%, con los semiconductores débiles (SMH -3,1%) por la oposición de Trump al proyecto de ley de chips de IA y el riesgo de guerra comercial con China.",
+  "titulares": [
+   "The Fed's Preferred Core Inflation Metric Just Hit a Three-Year High, Increasing the Odds of a Rate Hike in January",
+   "Trump Signals Opposition To AI Chips Bill, Warns Of China Trade War",
+   "MP Materials, USA Rare Earth Stocks Surge as China Weighs Rare-Earth Export Ban"
+  ],
+  "coste_usd": 0.0936,
+  "resumen_dia": "Asia cerró dividida, según la revisión anterior: Taiwán -3,6% y Nikkei -2,0% por las restricciones a los chips entre EE. UU. y China. Los datos asiáticos de la tabla son del 21-dic y están desfasados. Europa avanzó con claridad (DAX +2,0%, IBEX +1,7%, Euro Stoxx +1,3%), ayudada por el desplome del Brent (-5,9%), que alivia el temor inflacionista. En EE. UU. el PCE con núcleo en máximos de tres años elevó las apuestas de subida en enero (10 años 5,03%, dólar en máximos de 52 semanas, EUR/USD en mínimos), pero los índices apenas se movieron. Todo el castigo fue para los chips (SMH -3,1%, ASML -3,1%), y el cripto siguió débil (BTC -2,3%, -20% en un mes). Jornada mixta, con liquidez fina ante la Navidad."
  }
 ]
