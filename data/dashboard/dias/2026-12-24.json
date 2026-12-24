@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-24T08:51:41+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Desde la revisión anterior no hay datos macro nuevos: el mercado sigue digiriendo el PCE de noviembre (3,8% general, subyacente en máximos de 3 años), que refuerza las apuestas de subida de la Fed en enero. Europa abre plana (Euro Stoxx 50 0,0%, IBEX +0,2%) tras un Wall Street al alza liderado por Nvidia, con el Brent cayendo un 3% y el oro rebotando pese al tono duro de la Fed.",
+  "titulares": [
+   "PCE inflation: Prices rose 3.8% last month, cementing January rate hike odds",
+   "Markets Expect Fed To Hike Again On Jan 28",
+   "Chip export restrictions could trigger trade war and rattle stocks, Trump warns"
+  ],
+  "coste_usd": 0.0409
+ }
+]
