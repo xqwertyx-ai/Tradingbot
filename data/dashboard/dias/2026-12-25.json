@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-25T08:51:37+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Revisión de solo observación en la apertura de Europa. Asia cierra floja por el riesgo de nuevas restricciones de EE. UU. a chips hacia China (Nikkei -0,6%, Shanghái -0,7%) y por la inflación de Tokio por encima del 3%, que refuerza las subidas del BOJ. El rebote navideño de cripto (BTC cerca de 50.000 $, con entradas en ETF) y el consenso de que la Fed subirá tipos en enero y marzo marcan el tono. Los índices de EE. UU. y Europa de la tabla cerraron en verde el 24-dic.",
+  "titulares": [
+   "Tokyo Inflation Exceeds 3%, Keeping BOJ on Track for Hikes",
+   "Economists say Fed on track to raise rates in January and March",
+   "La Bolsa japonesa cae lastrada por la tecnología y la IA ante la posibilidad de que Trump limite la venta de chips a China"
+  ],
+  "coste_usd": 0.0453
+ }
+]
