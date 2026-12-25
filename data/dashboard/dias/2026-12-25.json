@@ -12,5 +12,20 @@
    "La Bolsa japonesa cae lastrada por la tecnología y la IA ante la posibilidad de que Trump limite la venta de chips a China"
   ],
   "coste_usd": 0.0453
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-25T21:52:54+00:00",
+  "hora_madrid": "22:52",
+  "clima": "mixto",
+  "resumen": "Revisión de cierre sin catalizadores nuevos de peso: el 25-dic es festivo y los datos de EE. UU. y Europa son del 24-dic (media sesión). Los titulares nuevos son sobre todo retrospectivas anuales y cripto en un mercado fino. Lo relevante de fondo es la Fed subiendo tipos con dos subidas más previstas en 2027 y el rebote de BTC sobre 50.000 $ con miedo extremo.",
+  "titulares": [
+   "Federal Reserve raises rates again, with 2 more hikes expected in 2027 - ABC News",
+   "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
+   "3 Semiconductor Stocks to Watch as US China Chip Export Rules Tighten"
+  ],
+  "coste_usd": 0.0763,
+  "resumen_dia": "Asia cerró floja por el riesgo de nuevas restricciones de EE. UU. a chips hacia China y por la inflación subyacente de Tokio, que refuerza las subidas del BOJ. Europa y EE. UU. cerraron el 24-dic en verde en una sesión corta: S&P 500 +0,7% (cruza al alza su media de 50 sesiones), Nasdaq 100 +0,5%, Euro Stoxx 50 y IBEX +0,3%. Por sectores, las financieras (+1,0%), la energía (+0,9%) y Microsoft (+1,4%) subieron, mientras los semiconductores (SMH -0,7%, ASML -1,5%) se quedaron rezagados. El 10 años quedó plano en 5,03%, el dólar cedió un 0,3% desde máximos y el oro subió un 0,8%. En cripto, BTC recuperó los 50.000 $ con entradas en ETF y un índice de miedo aún extremo (15), con poca liquidez por la festividad."
  }
 ]
