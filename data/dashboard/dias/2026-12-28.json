@@ -12,5 +12,20 @@
    "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year"
   ],
   "coste_usd": 0.0446
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-28T21:54:34+00:00",
+  "hora_madrid": "22:54",
+  "clima": "mixto",
+  "resumen": "En esta revisión de cierre, EE. UU. termina ligeramente a la baja (S&P -0,2%, Nasdaq 100 -0,3%, Russell -0,3%) y Europa cierra con ganancias (Euro Stoxx +0,8%, DAX +0,6%, IBEX plano). El dominio del día lo marcan la Fed (el PCE en 3,8% y la presión de Trump para bajar tipos con apuestas de subidas), un dólar en máximos de 52 semanas, y las caídas del Brent (-3,0%), el oro (-1,1%) y el cripto (BTC -1,3%). Strategy pausa sus compras de bitcoin y llegan nuevos titulares sobre chips/China y Cuba.",
+  "titulares": [
+   "Fed’s favored inflation measure shows prices climbed 3.8% last month, above central bank’s target",
+   "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "Stock Market Update: Asian Stocks Rally as Bank of Japan Raises Rates to 1.5%"
+  ],
+  "coste_usd": 0.0808,
+  "resumen_dia": "Asia cerró mixta por la mañana (Nikkei -0,5%, Hang Seng -1,4%, Shanghái -0,1% según la revisión anterior), con titulares sobre chips y China y la acción militar de EE. UU. en Cuba. Europa, en un día festivo de poca liquidez, abrió plana y cerró con ganancias claras en Euro Stoxx 50 (+0,8%) y DAX (+0,6%), mientras el IBEX quedó plano. En EE. UU. los índices cierran con ligeras caídas (S&P -0,2%, Nasdaq 100 -0,3%, Russell 2000 -0,3%), con los semiconductores aguantando (SMH +0,7%, ASML +4,3%). El hilo macro es el dólar en máximos de 52 semanas, el 10 años en 5,04%, un PCE de 3,8% y apuestas de subida de la Fed. Eso presiona al oro (-1,1%), al Brent (-3,0%) y al cripto (BTC -1,3%, ETH -1,5%)."
  }
 ]
