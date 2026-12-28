@@ -1,4 +1,4 @@
-Resultados: refrescando 6 empresas
+Resultados: refrescando 67 empresas
   resultados: 50/503 (fallos 0)
   resultados: 100/503 (fallos 0)
   resultados: 150/503 (fallos 0)
@@ -17,7 +17,7 @@ Precios...
   precios: 400/504
   precios: 500/504
   precios: 504/504
-  última sesión: 2026-12-24
+  última sesión: 2026-12-28
 Anuncios desde 2026-10-12 en los datos: 994 (con fecha pasada: 494)
 Eventos con reacción reciente: 491; señales de compra: 41
 ticker    anuncio           hora   reaccion    entrada       ra    ra_hi  sig_ra
@@ -37,4 +37,4 @@ ticker    anuncio           hora   reaccion    entrada       ra    ra_hi  sig_ra
   ALLE 2026-10-22 antes_apertura 2026-10-22 2026-10-23 0.121998 0.085256       1
   FISV 2026-11-03 antes_apertura 2026-11-03 2026-11-04 0.121599 0.084703       1
 Precios: 0 de 498 sin dato en la última sesión
-{"abiertas": 37, "cerradas": 7, "neto_medio": 0.013759111026726842, "ic": 0.034136789537883086, "acierto": 0.7142857142857143, "frente_spy": 0.06205351015700849} pendientes: 0, abiertas: 37
+{"abiertas": 34, "cerradas": 10, "neto_medio": -0.018560468464097823, "ic": 0.05697249211941808, "acierto": 0.6, "frente_spy": 0.027547782412917} pendientes: 0, abiertas: 34
