@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-28T08:51:57+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Desde la revisión anterior, Asia cierra mixta (Nikkei -0,5%, Hang Seng -1,4%, Shanghái -0,1%) con titulares sobre el proyecto de ley de chips y China, y con una acción militar de EE. UU. contra Cuba. El dólar está en máximos de 52 semanas y el oro y el crudo caen por apuestas de subida de tipos de la Fed. Europa abre plana o ligeramente al alza (Euro Stoxx +0,3%, DAX +0,4%, IBEX 0,0%) en un día festivo de baja liquidez. Es solo observación.",
+  "titulares": [
+   "Firm dollar, Fed rate hike bets keep gold under pressure",
+   "Trump calls Fed US’ ‘biggest and most dangerous enemy’ over interest rates",
+   "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year"
+  ],
+  "coste_usd": 0.0446
+ }
+]
