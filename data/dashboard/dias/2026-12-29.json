@@ -12,5 +12,20 @@
    "Gold rises on bargain-hunting; Fed minutes in focus"
   ],
   "coste_usd": 0.0357
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-29T21:53:15+00:00",
+  "hora_madrid": "22:53",
+  "clima": "risk-off",
+  "resumen": "Cierre de EE. UU. con tono risk-off moderado: el S&P 500 acumula dos caídas seguidas (-0,3%) y pierde su media de 50 sesiones, con el 10 años por encima del 5% y el dólar en máximos de 22 meses a la espera de las actas de la Fed. Europa aguantó cerca de máximos (DAX, Euro Stoxx e IBEX +0,1%) y los semiconductores, el oro y el cripto cedieron. El Brent cae un 3,6% pese al ataque a Cuba, mientras XLE sube.",
+  "titulares": [
+   "Fed Minutes Will Offer Clues on Possible January Rate Hike",
+   "Dollar reaches 22-month high as Fed minutes loom",
+   "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears"
+  ],
+  "coste_usd": 0.0739,
+  "resumen_dia": "Asia, con datos del día 28, cerró floja: Hang Seng -1,4%, Nikkei -0,5% y Shanghai -0,1%. Europa abrió risk-on por el sentimiento sobre IA y cerró casi plana pero cerca de récords (DAX +4% en 5 sesiones). En EE. UU. dominaron los tipos: el 10 años superó el 5% y el mercado descuenta la posibilidad de una subida de la Fed en enero. El S&P 500 y el Nasdaq 100 cayeron con volumen escaso, los semis lideraron las pérdidas (SMH -1,7%) y el dólar subió a máximos de 22 meses. Oro (-1,3%), Brent (-3,6%) y cripto (BTC -1,9%, ETH -2,2%) cedieron; la energía bursátil fue la excepción (XLE +1,3%)."
  }
 ]
