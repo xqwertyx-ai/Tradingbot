@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-30T08:51:18+00:00",
+  "hora_madrid": "09:51",
+  "clima": "mixto",
+  "resumen": "Europa abre con tono ligeramente positivo: el IPC español baja a mínimos de nueve meses por menores precios de combustibles y el Brent cae por debajo de 90 dólares. El foco está en las actas de la Fed (mercado descuenta posible subida en enero), con el dólar cerca de máximos de 22 meses, el 10 años en torno al 5% y futuros de EE. UU. planos.",
+  "titulares": [
+   "Spanish Inflation Slows to Nine-Month Low in Final Take of 2026",
+   "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+   "Dollar near 22-month high before Fed minutes; yen firms in thin trade"
+  ],
+  "coste_usd": 0.0347
+ }
+]
