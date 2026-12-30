@@ -12,5 +12,20 @@
    "Dollar near 22-month high before Fed minutes; yen firms in thin trade"
   ],
   "coste_usd": 0.0347
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-30T21:53:06+00:00",
+  "hora_madrid": "22:53",
+  "clima": "risk-off",
+  "resumen": "Las actas de la Fed (publicadas ya con Europa cerrada) han sido claramente duras: todos los miembros apoyaron la subida de diciembre, ven la inflación 'estancada' y algunos contemplan subidas de 50 pb en 2027. Wall Street cae por tercera sesión (S&P -0,8%, Russell -1,5%), el dólar aguanta y el Brent se hunde un 4,8% por el aumento de inventarios en EE. UU.",
+  "titulares": [
+   "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+   "La Fed endurece su discurso para 2027 y algunos de sus miembros ya contemplan subidas de tipos de 50 puntos básicos"
+  ],
+  "coste_usd": 0.0693,
+  "resumen_dia": "Asia cerró con ligeras alzas (Nikkei +1,3%, Hang Seng +0,5%, Shanghái +0,2%), aunque con el último dato del 29-dic y sin haber digerido las actas. Europa abrió con tono positivo por el IPC español en mínimos de nueve meses y el Brent bajo 90 dólares, y cerró con pequeñas alzas (DAX en máximos de 52 semanas). En EE. UU. la sesión fue a menos: las actas de la Fed, con sesgo claro a más subidas en 2027, llevaron al Nasdaq a mínimos de sesión y hundieron a las small caps (Russell -1,5%). El dólar mantuvo máximos, el oro cayó a mínimos de 52 semanas y el Brent perdió un 4,8% por inventarios. Las criptos rebotaron algo (BTC +1,7%, ETH +2,2%) en un contexto de salidas récord de ETF."
  }
 ]
