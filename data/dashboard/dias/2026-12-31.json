@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2026-12-31T08:51:34+00:00",
+  "hora_madrid": "09:51",
+  "clima": "risk-off",
+  "resumen": "Desde el cierre de EE. UU. las actas de la Fed, duras (casi todos ven más subidas en 2027 y se habló de una subida grande), dominan el tono. Europa abre tras un recorte en Asia/EE. UU. y con el Brent y las cripto rebotando. Es una revisión de solo observación, así que no se proponen hipótesis.",
+  "titulares": [
+   "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
+   "Fed Officials Worried This Month That Inflation Progress Has Stalled",
+   "Data center buildout fuels Fed’s inflation worries, minutes show"
+  ],
+  "coste_usd": 0.0341
+ }
+]
