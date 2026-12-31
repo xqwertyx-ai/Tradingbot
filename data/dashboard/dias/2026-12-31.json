@@ -12,5 +12,20 @@
    "Data center buildout fuels Fed’s inflation worries, minutes show"
   ],
   "coste_usd": 0.0341
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2026-12-31T21:52:57+00:00",
+  "hora_madrid": "22:52",
+  "clima": "risk-off",
+  "resumen": "Cierre de EE. UU. en risk-off. Desde la revisión de apertura de Europa se han sumado el arancel del 15% de Trump al cobre, el repunte del crudo por el riesgo de que EE. UU. reanude ataques a Irán y un nuevo salto del bono a 10 años hasta el 5,2% (+2,6σ). El mercado ya descuenta unas tres subidas de la Fed antes de junio, y el S&P cae un 0,9% y el Nasdaq 100 un 1,1%.",
+  "titulares": [
+   "Traders expect three Fed rate hikes by June as inflation risks rise",
+   "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+   "Iran warns it is ready for return to war as Trump said to mull resuming strikes"
+  ],
+  "coste_usd": 0.0784,
+  "resumen_dia": "Asia llegó con avances moderados (Nikkei +0,5%, Hang Seng +1,0%, según el último dato disponible, del 30-dic) y sin gran señal propia. Europa abrió con tono defensivo por unas actas de la Fed duras, con el Brent y las cripto rebotando, y cerró con ligeros descensos (IBEX -0,2%, Euro Stoxx -0,2%) en el último día de un año que dejó al IBEX con un +12,8%. En EE. UU. se sumaron el arancel al cobre, el riesgo de ataques sobre Irán y el salto del 10 años al 5,2%, con el S&P en -0,9%, el Nasdaq 100 en -1,1%, el Russell en -0,9% y los semiconductores en -1,4%. El Brent subió un 3,6%, el dólar volvió a máximos de 52 semanas y el EUR/USD cayó un 0,8%. El oro subió un 1,4% pese a los rendimientos, lo que no cuadra con el dólar fuerte. Cierre de año ilíquido, con sesgo hacia la inflación y las subidas de tipos."
  }
 ]
