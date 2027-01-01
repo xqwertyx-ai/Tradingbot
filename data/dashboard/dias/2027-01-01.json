@@ -12,5 +12,20 @@
    "Traders expect three Fed rate hikes by June as inflation risks rise"
   ],
   "coste_usd": 0.0376
+ },
+ {
+  "id": "usa-cierre",
+  "etiqueta": "cierre EE. UU.",
+  "hora": "2027-01-01T21:52:47+00:00",
+  "hora_madrid": "22:52",
+  "clima": "risk-off",
+  "resumen": "Cierre de EE. UU. del 31-dic con el 1-ene festivo y sin sesión en las bolsas. Desde la revisión de la mañana, los titulares nuevos son sobre todo de cripto (Bitcoin por debajo de 48.000 $, salidas récord de ETF, normas chinas sobre transferencias cripto). También hay un aviso geopolítico: el Reino Unido retira personal de su embajada en Irán mientras Trump sopesa ataques. El tono risk-off se mantiene, con los tipos y la inflación como telón de fondo.",
+  "titulares": [
+   "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+   "El IPC de la eurozona abre 2027 estancado en el 3,7% y da margen al BCE para más subidas de tipos",
+   "If the Fed Hikes Again in January, Here's What History Says Is Coming for the Stock Market"
+  ],
+  "coste_usd": 0.0689,
+  "resumen_dia": "Asia cerró con ligeras subidas (Nikkei +0,5%, Shanghái +0,8%, Hang Seng +0,2%), sin una tendencia clara. Europa cerró casi plana (Euro Stoxx 50 y IBEX -0,2%), con el DAX en máximos de 52 semanas según su último dato del 30-dic. EE. UU. cerró con caídas (S&P 500 -0,9%, Nasdaq 100 -1,1%, Russell 2000 -0,9%, semiconductores -1,4%). El rendimiento del bono a 10 años subió 0,14 puntos hasta el 5,2%, con un movimiento anómalo de +2,6σ, y el dólar alcanzó máximos de 52 semanas. El Brent subió un 3,8% y el oro un 1,8%, lo que apunta a demanda de cobertura. El Bitcoin perdió un 3,4% y terminó 2026 con caída de doble dígito, con liquidez muy baja por el festivo. Clima risk-off."
  }
 ]
