@@ -1,0 +1,16 @@
+[
+ {
+  "id": "europa-apertura",
+  "etiqueta": "apertura Europa",
+  "hora": "2027-01-01T08:51:55+00:00",
+  "hora_madrid": "09:51",
+  "clima": "risk-off",
+  "resumen": "Apertura de Europa del 1 de enero de 2027 (día festivo, con liquidez muy baja). Lo nuevo desde el cierre de EE. UU. son titulares de cripto (Bitcoin cierra 2026 por debajo de 50.000 $, Strategy pausa compras), la amenaza de represalias de China por la ley que veta sus coches y los análisis de 2027 que prevén subidas de la Fed. Los precios de la tabla son del último cierre, así que se mantiene el tono risk-off de la víspera: petróleo y cobre al alza, bonos a 10 años por encima del 5% y Wall Street a la baja.",
+  "titulares": [
+   "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+   "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+   "Traders expect three Fed rate hikes by June as inflation risks rise"
+  ],
+  "coste_usd": 0.0376
+ }
+]

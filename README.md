@@ -2,55 +2,55 @@
 
 # 📊 Radar de mercados
 
-**viernes 1 ene 2027 · revisión de actualización · 02:55 (Madrid)**
+**viernes 1 ene 2027 · revisión de apertura Europa · 09:51 (Madrid)**
 
 <sub>Proyecto de I+D · simulación (paper trading) · no es asesoramiento financiero</sub>
 
 </div>
 
 > **Clima:** 🔴 risk-off (aversión al riesgo)  
-> Desde la revisión anterior, Wall Street ha cerrado el último día de 2026 a la baja (S&P -0,9%, Nasdaq 100 -1,1%, Russell -0,9%) por un doble impulso inflacionista: arancel del 15% al cobre, petróleo +3,7% por el riesgo de reanudar ataques sobre Irán y un 10 años en 5,2% (+2,6σ). Tras el cierre, Trump sube los aranceles a los autos canadienses al 35%. Europa y Asia cerraron antes de este movimiento, por lo que puede haber ajuste a la baja en la próxima apertura.  
-> **Decisión:** no operar hoy — Revisión de actualización, solo observación: las decisiones se toman con los cierres de EE. UU.
+> Apertura de Europa del 1 de enero de 2027 (día festivo, con liquidez muy baja). Lo nuevo desde el cierre de EE. UU. son titulares de cripto (Bitcoin cierra 2026 por debajo de 50.000 $, Strategy pausa compras), la amenaza de represalias de China por la ley que veta sus coches y los análisis de 2027 que prevén subidas de la Fed. Los precios de la tabla son del último cierre, así que se mantiene el tono risk-off de la víspera: petróleo y cobre al alza, bonos a 10 años por encima del 5% y Wall Street a la baja.  
+> **Decisión:** no operar hoy — Revisión de apertura de Europa en día festivo: solo observación, sin hipótesis nuevas.
 
 | Activo | Último | Día | 1 mes | Tendencia |
 |---|--:|--:|--:|---|
 | **S&P 500** | 7.266 | 🔴▼ -0.9% | 🔴▼ -1.9% | ↘️ bajista |
 | **Nasdaq 100** | 27.264 | 🔴▼ -1.1% | 🔴▼ -0.9% | ↘️ bajista |
-| **IBEX 35** | 19.568 | 🔵▲ +0.1% | 🔵▲ +0.9% | ↗️ alcista |
+| **IBEX 35** | 19.522 | 🔴▼ -0.2% | 🔵▲ +0.3% | ↗️ alcista |
 | **Nikkei 225** | 61.060 | 🔵▲ +0.5% | 🔵▲ +1.2% | ➡️ lateral |
 | **Bono EE. UU. 10a (%)** | 5.2 | ▲ +14 pb | ▲ +15 pb | ↗️ alcista |
-| **EUR/USD** | 1.06 | 🔴▼ -0.3% | 🔴▼ -2.6% | ↘️ bajista |
-| **Brent** | 90.26 | 🔵▲ +3.7% | 🔴▼ -4.8% | ↘️ bajista |
-| **Oro** | 3.589 | 🔵▲ +1.6% | 🔴▼ -1.1% | ↘️ bajista |
-| **Bitcoin** | 49.133 | 🔴▼ -1.6% | 🔵▲ +4.8% | ➡️ lateral |
+| **EUR/USD** | 1.055 | 🔴▼ -0.4% | 🔴▼ -2.8% | ↘️ bajista |
+| **Brent** | 90.33 | 🔵▲ +3.8% | 🔴▼ -4.7% | ↘️ bajista |
+| **Oro** | 3.597 | 🔵▲ +1.8% | 🔴▼ -0.9% | ↘️ bajista |
+| **Bitcoin** | 49.340 | 🔵▲ +0.0% | 🔵▲ +5.1% | ➡️ lateral |
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/mapa-dark.png"><img alt="Cambio del día por activo" src="assets/mapa-light.png" width="100%"></picture>
 
 ## 🕒 Hoy, sesión a sesión
 
-- <sub>apertura Europa · prevista ~09:15</sub>
+- **09:51 · apertura Europa** 🔴 Apertura de Europa del 1 de enero de 2027 (día festivo, con liquidez muy baja). Lo nuevo desde el cierre de EE. UU. son titulares de cripto (Bitcoin cierra 2026 por debajo de 50.000 $, Strategy pausa compras), la amenaza de represalias de China por la ley que veta sus coches y los análisis de 2027 que prevén subidas de la Fed. Los precios de la tabla son del último cierre, así que se mantiene el tono risk-off de la víspera: petróleo y cobre al alza, bonos a 10 años por encima del 5% y Wall Street a la baja.
 - <sub>cierre EE. UU. · prevista ~22:15</sub>
 
 ## 📰 Noticias clave
 
 - **[macro]** ['NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes](https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5) <sub>CoinDesk · 31/12 22:40 · ●●●●●</sub>  
-  Sorpresa parcial: el movimiento del bono (+2,6σ) es anómalo y se suma a aranceles al cobre y a la tensión con Irán. **Impacto:** Un 10 años en 5,2% endurece las condiciones financieras: presiona a Nasdaq, semiconductores, small caps y cripto, y apoya al dólar.
-- **[política/regulación]** [Copper prices jump the most since July 2025 after Trump’s 15% tariff](https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html) <sub>CNBC · 31/12 20:21 · ●●●●</sub>  
-  Sorpresa: el arancel del 15% al cobre provoca la mayor subida del metal desde julio de 2025. **Impacto:** Eleva costes industriales y expectativas de inflación, lo que favorece subidas de la Fed y perjudica a los cíclicos y a las small caps.
+  Sorpresa parcial: el repunte del 10 años (+2,6σ) y el arancel al cobre son nuevos, y el nuevo riesgo sobre Irán se suma a ellos. **Impacto:** Un 10 años en 5,2% comprime valoraciones de tecnología y small caps (RUT, NDX, SMH) y afecta a BTC; el dólar se refuerza.
 - **[geopolítica]** [Iran warns it is ready for return to war as Trump said to mull resuming strikes](https://www.cnbc.com/2026/12/31/trump-mulls-resuming-iran-strikes.html) <sub>CNBC · 31/12 13:29 · ●●●● · ⚠️ rumor</sub>  
-  Rumor: Trump estaría valorando reanudar ataques; Irán dice estar listo para volver a la guerra. **Impacto:** Brent +3,7% por la prima de riesgo; da algo de respaldo al oro y a la energía, y penaliza a los importadores de crudo.
+  Sorpresa: Irán avisa de que está listo para volver a la guerra y se habla de que Trump estudia reanudar ataques; es una posibilidad, no un hecho. **Impacto:** Sube la prima de riesgo del Brent (+3,8% en 1d) y del oro; presiona a las bolsas por el riesgo de inflación.
 - **[macro]** [Traders expect three Fed rate hikes by June as inflation risks rise](https://news.google.com/rss/articles/CBMirgFBVV95cUxPTFRvOTJDZmJIemJfN0M3OHNkaWNsZmExUklvWUxuRGN2RmNnNmpTVzVjQUVORE54UnNkN0tsZHRoejhkYjdGWnJjT2ZvRFlJZDJ3Z1Y1S1lNS3F1OElTX3Qzc0pmcmttMmF5NHhkand4MHFlR1UxOWwwcXdtbzRqV0ljMVctYlRES2Q2ZEttMnVpdmVWTXBqd2JwalFtN2RuY1JnbXd4cUhZWGpYVFE?oc=5) <sub>Reuters · 31/12 20:20 · ●●●●</sub>  
-  Ya descontada en parte: el mercado espera tres subidas de la Fed hasta junio. **Impacto:** Refuerza al dólar (máximos de 52 semanas) y pesa sobre el EUR/USD, el oro y los activos de larga duración.
-- **[política/regulación]** [Trump Raises Tariffs on Canadian Autos to 35%](https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5) <sub>WSJ · 01/01 00:16 · ●●●</sub>  
-  Nuevo tras el cierre: arancel del 35% a los autos canadienses, sin descontar en precios. **Impacto:** Negativo para los fabricantes y proveedores con cadena en Norteamérica; refuerza el tono inflacionista y el riesgo de represalias.
-- **[macro]** [Wall Street despide su peor año desde 2022 entre las dudas sobre la IA y el regreso de las subidas de tipos](https://news.google.com/rss/articles/CBMilAJBVV95cUxQVDc4S2FEcGpNRTFFdnRaYXlLRnJCZFhYcDZRSXF6Rzdoa3NKOG92TEZUOHdOc2lRNjRMUlhJM2JIVS01MktkZE1QWFpCam5EQV9QSVdqWTIyckVVU1ZQbGlUb0RMaTllbnNKRkdfcFhvYm1Cc1FmTTdNSHJDbjhMM201Z2dkMTIyV0JVSnRESEQwT1JXZzVHdHcxRTU4VHBhaWVjY1A4RDFPUzUxVFhybzdZZDdZak1BNWYzT01ual9XZ3RRQjVpQTYtdng0d3FTVnlVSFBBbmt0Z0pxTk1uNGtHMFYzUjc3X2toMmhMLUdTdTVPWUJ1OFlxT1FOQmNPam51a0k1Y2dBaGdERzl4UnhfY0rSAf8BQVVfeXFMUGlHekU1MWZGNHNSWTYtSV9IWE1CcFk5RTV5ZDd1anU5N1QwLU5rMmkxelhhUGhZMG00akRVd20tZk9GT0tad0FyaFhrclo4cHZBWDAwZXdmTWNBdUs5WUVCT0lnUmhnamJ2c01PazRGQnE5UW9SWEZ5dkpuZXQ4X1RFSFpJMDVhaDZuRENMMjRfck9NQzNfejBsTVdaTTE4cDE1dk9hRG4wS2hVVjFnQmp5ZkIxMGVrVWVKNHlLZGktUXFDcnVTZGVIci0tdFBSU3NGUlFBUm5TR1lYVklZV280RnQxY1A2ZnhRalFnQXlZWWdhOFJHMzhMM1RJSEZR?oc=5) <sub>El Economista · 31/12 22:05 · ●●</sub>  
-  Esperada: resumen de un año flojo (peor desde 2022) por las dudas sobre la IA y las subidas de tipos. **Impacto:** Confirma el régimen de tipos al alza y de IA con menos impulso; sin efecto inmediato nuevo.
+  Parcialmente descontada: el mercado ya espera tres subidas de la Fed hasta junio, aunque la magnitud es alta. **Impacto:** Refuerza el dólar (DXY en máximos de 52 semanas) y penaliza a los activos de larga duración (SMH, NDX, RUT) y al euro.
+- **[macro]** [El IPC de la eurozona abre 2027 estancado en el 3,7% y da margen al BCE para más subidas de tipos](https://news.google.com/rss/articles/CBMihAJBVV95cUxNM2ZsOUo5aHVJQlVIbkVSa0NfX2ltX0cxODRsV0MxMEpzeWVjc2hCdzZ0QTlLSDNCcmYxdEMwc3EzdG1VakVZZDRnMmotWU5SM0VTdTlvMUhGZFFsVHgtSlFGcTJOTWlhVjljZ21XR2U5TnV4bUpPLXI3LUt6TEFjYU9sSEtoemZocENEeHkzc09oTU5Hbk5iS0xyY3ZwZzZweUtxYy1uSmQyYVB6U1ZENjVwSHdIcF9pN0kzcU9ySWdFZjdpcmY1NVgydEM1dm1iOV9UeWJrTEs3YXQ3c3A2cG1oOFRTNURXNDYzaHcwYkMweWhicUYyNVZYQzRPd2Jtb0UyNdIB7wFBVV95cUxPQ3hqbVU2ajYzdVFfbFhNcXhRZU14TVRfRnk0NVpZaDk2V1RaREdaU0ZVSWRKMFpLV3dJQktpWnpPN044Q3BPMVd3bHFjcFVQQ2E4UHI4T0lVNzl3bTQ4bHFxbHFVMGE1YUkxSHVxWVFjVHBIdUd0Zy1uM2R2Ymh1ckp3VHkyY0VDcGZoVURreVVHWnQ4cUFhaWRqaUJCQWFvQmJFWi1VZWhwTHJwQklVUGlfNzJDRUJXaUhpN0V0UzJseWZGcUEzTW9TclpSM05LTXdkek5vRDNKXzdtSm5TUjlUOEVORkdCU2huQ3Zraw?oc=5) <sub>El Economista · 01/01 06:00 · ●●●</sub>  
+  Esperada: el IPC de la eurozona sigue estancado en el 3,7%, lo que deja margen al BCE para más subidas. **Impacto:** Tipos europeos más altos penalizan a utilities y sectores de duración larga, pero respaldan a los bancos del Euro Stoxx; el efecto sobre el euro es ambiguo.
+- **[política/regulación]** [China promete represalias a EEUU por la nueva ley que veta sus coches](https://news.google.com/rss/articles/CBMi4gFBVV95cUxPLU9DX1dhZkdVeV9ScXZsanpUZFZNaHRXeEFuNTZKT21vdG9kU1Jodjh1NlFiZEZhbGxaQjFnblZ0cDZFaXljc0ZSdXljWXowdzdmZFVDRDBKVUtZNnFXR3dCUU56U1p4cndlZjQtVUVVeE5iRUY2TmlNU1pXU1pUOWE2ejh2aWFqcmpfQnNHZDBId1FWOS15SDF1eHlhdndITnRMRWVTWWcxRlYwd0lKQVZ2V3hveFdBSWxBQ0Z0bVNqNXRfd0UyT1B4TWtiMERNSGl1NWowNzR1ei1mYlBiTjhR0gHMAUFVX3lxTFBCbVJXbGpGdm1yRFF4NHlfeXo5LW9LTUNLbzVXLXFoRl9md3lGRnJzQnQ1Uko1LVdBa2V0RVVBU3Y5WVp1N1lvNkFMVDJvekFrZ1B3VDZabmw5US1pUWkyYUxoYmEyZkhGeEhmZC1uc0VFa1dDZGFPVmVOQWlDZHk0X2ZLNDdEQVlfcUd4VUxYZzd6NXJscjI2TFZIbUpBU1JMT2NmSVNZdWhEWnV0bTJSZDc5RnYyYjlFb1RPcUNGVzlwYWlLbFBYbjNBLQ?oc=5) <sub>El Economista · 01/01 09:43 · ●●●</sub>  
+  Nueva: China promete represalias a EE. UU. por la ley que veta sus coches, añadiéndose a la tensión arancelaria. **Impacto:** Riesgo para automoción y cadenas de suministro; podría pesar en el Hang Seng y en cotizadas europeas expuestas a China.
+- **[cripto]** [Bitcoin Closed 2026 Below $50,000! A First in the Annual Chart](https://news.google.com/rss/articles/CBMiWEFVX3lxTE82dWU5RWZibTVjc1VYT2ZRcnZCbXl2Ukc5dWhubVJnN0NpNFBFZHpPbjV2TUpKbGdWNEpnSFRlak1TN01pQWhpTzNMT2hfZXRaM2RUYU9xVGg?oc=5) <sub>Cryptonews.net · 01/01 09:46 · ●●</sub>  
+  Hecho simbólico: BTC cierra 2026 por debajo de 50.000 $, aunque el precio apenas se ha movido hoy (+0,0%). **Impacto:** Sentimiento cripto débil, con pausa de compras de Strategy; sin catalizador claro a corto plazo para BTC, ETH y SOL.
 
-**Divergencias precio-noticia:** El oro sube un 1,6% pese a un dólar en máximos y un 10 años en 5,2%; parece una compra de refugio por Irán, en contra de la hipótesis bajista abierta. · El Euro Stoxx 50, el DAX y el IBEX aún no reflejan la caída de Wall Street, porque varios cierres son del día 30 o anteriores a la caída. · El bono sube 14 pb con el dólar al alza, pero el Brent y el oro también suben: mezcla de inflación y riesgo geopolítico, no un movimiento limpio de tipos reales. · El XLE (cierre del día 30) no recoge aún el repunte del Brent, lo que reduce la divergencia que motivaba la hipótesis bajista abierta.
+**Divergencias precio-noticia:** El oro sube un 1,8% pese a un dólar en máximos de 52 semanas y un 10 años por encima del 5%: domina la cobertura geopolítica sobre el coste de oportunidad. · XLE apenas sube (+0,1%) con el Brent al +3,8%: la energía bursátil no sigue al crudo. · Bitcoin se mantiene plano (+0,0%) tras el 'NYE day massacre' del bono; quizá por la liquidez festiva, el mercado cripto no ha reaccionado todavía. · Europa cede poco (Euro Stoxx -0,2%) y el DAX (+0,3%, cierre del 30-dic) aún no refleja la caída de Wall Street.
 
 ## 🎯 Hipótesis de hoy
 
-_Revisión de actualización: solo observación. Las hipótesis se registran con precios de cierre de EE. UU. Estas son las registradas en el cierre del 2026-12-31._
+_Revisión de apertura Europa: solo observación. Las hipótesis se registran con precios de cierre de EE. UU. Estas son las registradas en el cierre del 2026-12-31._
 
 | Activo | Idea | Plazo | Objetivo / stop | Prob. | EV neto |
 |---|---|--:|--:|--:|--:|
@@ -61,13 +61,12 @@ _Revisión de actualización: solo observación. Las hipótesis se registran con
 
 ## 👀 Valores a vigilar
 
-- **DAX** — En máximos de 52 semanas y con cierre previo a la caída de EE. UU.; riesgo de gap bajista en la apertura.
-- **Brent** — El rebote del 3,7% depende de si Trump reanuda los ataques sobre Irán; si no, la prima puede deshacerse.
-- **Oro** — Sube un 1,6% contra dólar y tipos al alza; si la subida se mantiene, debilita la hipótesis bajista abierta.
-- **Russell 2000** — Sensible al 10 años en 5,2% y a los costes de los aranceles; en tendencia bajista.
-- **EUR/USD** — En mínimos de 52 semanas y sobrevendido (RSI 28); posible rebote técnico frente a la presión fundamental.
+- **DAX** — Cerró antes del castigo de Wall Street y está en máximos de 52 semanas; riesgo de ajuste a la baja en la siguiente sesión.
+- **Brent** — Depende de si se confirman los ataques a Irán; el precio ya ha subido un 3,8%.
+- **Bono EE. UU. 10a (%)** — El 10 años en 5,2% tras un movimiento de +2,6σ marca el tono para tecnología y small caps.
+- **EUR/USD** — Mínimos de 52 semanas y sobreventa (RSI 26): el riesgo de rebote técnico compensa la tendencia bajista.
+- **Oro** — Sube con la geopolítica mientras el dólar y los tipos suben; conviene ver cuál de las dos fuerzas domina.
 - **Nasdaq 100** — cruza a la baja su media de 50 sesiones
-- **Bono EE. UU. 10a (%)** — movimiento anómalo hoy (+2.6σ)
 - **Índice dólar** — en máximos de 52 semanas, sobrecompra (RSI 73)
 - **Iberdrola** — en máximos de 52 semanas
 
@@ -113,32 +112,33 @@ Regla congelada desde el 2026-10-15: comprar al cierre del día siguiente a una 
 |---|--:|--:|--:|--:|--:|--:|---|---|
 | S&P 500 | 7.266 | 🔴▼ -0.9% | 🔴▼ -1.5% | 🔴▼ -1.9% | 🔴▼ -5.2% | 48 | ↘️ bajista | — |
 | Nasdaq 100 | 27.264 | 🔴▼ -1.1% | 🔴▼ -2.2% | 🔴▼ -0.9% | 🔴▼ -10.6% | 49 | ↘️ bajista | cruza a la baja su media de 50 sesiones |
-| IBEX 35 | 19.568 | 🔵▲ +0.1% | 🔵▲ +1.4% | 🔵▲ +0.9% | 🔵▲ +3.0% | 58 | ↗️ alcista | — |
+| IBEX 35 | 19.522 | 🔴▼ -0.2% | 🔵▲ +0.3% | 🔵▲ +0.3% | 🔵▲ +2.3% | 56 | ↗️ alcista | — |
 | Euro Stoxx 50 | 6.301 | 🔴▼ -0.2% | 🔵▲ +2.1% | 🔵▲ +3.4% | 🔵▲ +2.0% | 61 | ↗️ alcista | — |
 | Russell 2000 | 2.621 | 🔴▼ -0.9% | 🔴▼ -2.5% | 🔴▼ -5.2% | 🔴▼ -6.6% | 39 | ↘️ bajista | — |
 | DAX | 26.585 | 🔵▲ +0.3% | 🔵▲ +3.1% | 🔵▲ +4.5% | 🔵▲ +5.5% | 64 | ↗️ alcista | en máximos de 52 semanas |
 | Nikkei 225 | 61.060 | 🔵▲ +0.5% | 🔵▲ +1.4% | 🔵▲ +1.2% | 🔴▼ -6.8% | 54 | ➡️ lateral | — |
-| Hang Seng | 22.724 | 🔵▲ +1.0% | 🔵▲ +2.2% | 🔴▼ -0.8% | 🔴▼ -7.3% | 53 | ↘️ bajista | — |
-| Shanghái Compuesto | 3.584 | 🔵▲ +0.6% | 🔵▲ +0.1% | 🔴▼ -1.9% | 🔴▼ -7.8% | 45 | ↘️ bajista | — |
+| Hang Seng | 22.773 | 🔵▲ +0.2% | 🔵▲ +0.8% | 🔴▼ -0.1% | 🔴▼ -7.5% | 54 | ↘️ bajista | — |
+| Shanghái Compuesto | 3.611 | 🔵▲ +0.8% | 🔵▲ +0.8% | 🔴▼ -1.5% | 🔴▼ -5.6% | 51 | ↘️ bajista | — |
 | Bono EE. UU. 10a (%) | 5.2 | ▲ +14 pb | ▲ +17 pb | ▲ +15 pb | ▼ -4 pb | 70 | ↗️ alcista | movimiento anómalo hoy (+2.6σ) |
-| EUR/USD | 1.06 | 🔴▼ -0.3% | 🔴▼ -1.0% | 🔴▼ -2.6% | 🔴▼ -5.8% | 28 | ↘️ bajista | en mínimos de 52 semanas, sobreventa (RSI 28) |
-| Índice dólar | 107.45 | 🔵▲ +0.4% | 🔵▲ +1.0% | 🔵▲ +2.6% | 🔵▲ +5.2% | 73 | ↗️ alcista | en máximos de 52 semanas, sobrecompra (RSI 73) |
-| Brent | 90.26 | 🔵▲ +3.7% | 🔴▼ -0.4% | 🔴▼ -4.8% | 🔴▼ -11.8% | 48 | ↘️ bajista | — |
-| Oro | 3.589 | 🔵▲ +1.6% | 🔴▼ -0.8% | 🔴▼ -1.1% | 🔴▼ -14.6% | 41 | ↘️ bajista | — |
-| Bitcoin | 49.133 | 🔴▼ -1.6% | 🔴▼ -0.3% | 🔵▲ +4.8% | 🔴▼ -36.8% | 48 | ➡️ lateral | — |
-| Ethereum | 1.587 | 🔴▼ -0.5% | 🔵▲ +0.5% | 🔵▲ +9.6% | 🔴▼ -29.5% | 53 | ➡️ lateral | — |
-| Solana | 59.54 | 🔴▼ -1.4% | 🔴▼ -0.6% | 🔵▲ +2.9% | 🔴▼ -37.7% | 45 | ➡️ lateral | — |
-| Semiconductores (SMH) | 437.14 | 🔴▼ -1.6% | 🔴▼ -1.5% | 🔴▼ -2.7% | 🔴▼ -28.2% | 46 | ↘️ bajista | — |
-| Financieras (XLF) | 55.43 | 🔴▼ -1.0% | 🔵▲ +0.3% | 🔴▼ -2.5% | 🔵▲ +3.8% | 49 | ➡️ lateral | — |
-| Energía (XLE) | 62.67 | 🔴▼ -0.7% | 🔵▲ +2.0% | 🔵▲ +0.7% | 🔵▲ +1.9% | 56 | ➡️ lateral | — |
-| Tecnología (XLK) | 165.25 | 🔴▼ -0.6% | 🔵▲ +0.3% | 🔵▲ +2.1% | 🔴▼ -15.6% | 51 | ➡️ lateral | — |
-| NVIDIA | 136.67 | 🔴▼ -2.5% | 🔵▲ +1.3% | 🔴▼ -10.4% | 🔴▼ -40.2% | 44 | ↘️ bajista | — |
-| Apple | 339.98 | 🔴▼ -1.0% | 🔴▼ -0.5% | 🔴▼ -4.0% | 🔵▲ +2.1% | 47 | ➡️ lateral | — |
-| Microsoft | 462.17 | 🔵▲ +0.1% | 🔵▲ +0.7% | 🔴▼ -5.1% | 🔴▼ -9.9% | 48 | ➡️ lateral | — |
-| ASML | 1.368 | 🔴▼ -0.6% | 🔵▲ +1.3% | 🔵▲ +3.9% | 🔴▼ -24.5% | 49 | ➡️ lateral | — |
-| Banco Santander | 10.80 | 🔵▲ +0.2% | 🔵▲ +2.4% | 🔴▼ -0.5% | 🔴▼ -8.6% | 55 | ➡️ lateral | — |
-| BBVA | 21.89 | 🔵▲ +0.1% | 🔵▲ +1.9% | 🔴▼ -1.2% | 🔴▼ -8.1% | 52 | ↘️ bajista | — |
-| Iberdrola | 23.82 | 🔵▲ +0.0% | 🔵▲ +0.4% | 🔵▲ +1.3% | 🔵▲ +14.9% | 61 | ↗️ alcista | en máximos de 52 semanas |
+| EUR/USD | 1.055 | 🔴▼ -0.4% | 🔴▼ -1.2% | 🔴▼ -2.8% | 🔴▼ -6.2% | 26 | ↘️ bajista | en mínimos de 52 semanas, sobreventa (RSI 26) |
+| Índice dólar | 107.44 | 🔵▲ +0.4% | 🔵▲ +1.0% | 🔵▲ +2.6% | 🔵▲ +5.2% | 73 | ↗️ alcista | en máximos de 52 semanas, sobrecompra (RSI 73) |
+| Brent | 90.33 | 🔵▲ +3.8% | 🔴▼ -0.4% | 🔴▼ -4.7% | 🔴▼ -11.7% | 48 | ↘️ bajista | — |
+| Oro | 3.597 | 🔵▲ +1.8% | 🔴▼ -0.6% | 🔴▼ -0.9% | 🔴▼ -14.4% | 42 | ↘️ bajista | — |
+| Bitcoin | 49.340 | 🔵▲ +0.0% | 🔵▲ +0.2% | 🔵▲ +5.1% | 🔴▼ -36.1% | 49 | ➡️ lateral | — |
+| Ethereum | 1.600 | 🔵▲ +0.1% | 🔵▲ +1.4% | 🔵▲ +10.4% | 🔴▼ -28.6% | 54 | ➡️ lateral | — |
+| Solana | 60.20 | 🔵▲ +0.7% | 🔵▲ +0.8% | 🔵▲ +5.1% | 🔴▼ -37.4% | 47 | ➡️ lateral | — |
+| Semiconductores (SMH) | 431.04 | 🔴▼ -1.4% | 🔴▼ -4.6% | 🔴▼ -7.7% | 🔴▼ -30.2% | 44 | ↘️ bajista | — |
+| Financieras (XLF) | 54.90 | 🔴▼ -1.0% | 🔴▼ -1.1% | 🔴▼ -3.4% | 🔵▲ +2.7% | 45 | ➡️ lateral | — |
+| Energía (XLE) | 62.74 | 🔵▲ +0.1% | 🔵▲ +1.9% | 🔴▼ -0.6% | 🔵▲ +0.1% | 56 | ➡️ lateral | — |
+| Tecnología (XLK) | 162.99 | 🔴▼ -1.4% | 🔴▼ -2.3% | 🔴▼ -1.5% | 🔴▼ -17.6% | 48 | ↘️ bajista | — |
+| NVIDIA | 134.85 | 🔴▼ -1.3% | 🔴▼ -4.2% | 🔴▼ -13.9% | 🔴▼ -41.6% | 43 | ↘️ bajista | — |
+| Apple | 337.33 | 🔴▼ -0.8% | 🔴▼ -1.5% | 🔴▼ -3.9% | 🔵▲ +2.1% | 44 | ➡️ lateral | — |
+| Microsoft | 457.31 | 🔴▼ -1.1% | 🔴▼ -0.6% | 🔴▼ -3.8% | 🔴▼ -10.8% | 45 | ➡️ lateral | — |
+| ASML | 1.354 | 🔴▼ -1.0% | 🔴▼ -0.8% | 🔵▲ +1.6% | 🔴▼ -25.1% | 48 | ➡️ lateral | — |
+| Banco Santander | 10.78 | 🔴▼ -0.2% | 🔵▲ +1.4% | 🔴▼ -1.5% | 🔴▼ -8.7% | 54 | ➡️ lateral | — |
+| BBVA | 21.90 | 🔵▲ +0.0% | 🔵▲ +1.0% | 🔴▼ -1.7% | 🔴▼ -7.7% | 52 | ↘️ bajista | — |
+| Inditex | 59.40 | 🔴▼ -0.5% | 🔴▼ -0.1% | 🔵▲ +2.9% | 🔵▲ +11.6% | 54 | ↗️ alcista | — |
+| Iberdrola | 23.75 | 🔴▼ -0.3% | 🔴▼ -0.5% | 🔵▲ +1.5% | 🔵▲ +14.1% | 59 | ↗️ alcista | en máximos de 52 semanas |
 
 </details>
 
@@ -156,8 +156,8 @@ Registro completo: [`data/dashboard/hipotesis.csv`](data/dashboard/hipotesis.csv
 
 <details><summary>Fuentes y calidad de datos</summary>
 
-- Precios: 3 contrastados, 25 sin segunda fuente, 0 dudosos (⚠️, difieren > 0,5%), 1 sin dato.
-- Fuentes de precio usadas: Yahoo (28).
+- Precios: 3 contrastados, 26 sin segunda fuente, 0 dudosos (⚠️, difieren > 0,5%), 0 sin dato.
+- Fuentes de precio usadas: Yahoo (29).
 - Titulares: Google News · mercados ES: ok (100); Google News · markets: ok (100); Google News · crypto: ok (100); CNBC: ok (30); MarketWatch: ok (10); CoinDesk: ok (15); Expansión: ok (52).
 - Análisis: claude-sonnet-5-5.
 - Reglas de tendencia: alcista si el precio está sobre sus medias de 50 y 200 sesiones y sube en el mes; bajista al revés; si no, lateral.
